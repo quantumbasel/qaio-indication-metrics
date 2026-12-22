@@ -1,0 +1,30 @@
+{
+ "model": "Window_Mean",
+ "config": "GenesioTesi/ppp15/clean",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {},
+ "val_metrics": {
+  "MASE": 0.5321764161839977,
+  "CRPS": 3.078867892252483,
+  "sMAPE": 1.5945063086249154,
+  "MSE": 0.047274794652487497,
+  "MAE": 0.20201180028573926
+ },
+ "test_metrics": {
+  "MASE": 1.3214927811389396,
+  "CRPS": 0.9239035616999236,
+  "sMAPE": 1.2900567526097042,
+  "MSE": 0.23292335149411514,
+  "MAE": 0.41693305162092054
+ },
+ "status": "ok",
+ "secs_total": 0.0
+}

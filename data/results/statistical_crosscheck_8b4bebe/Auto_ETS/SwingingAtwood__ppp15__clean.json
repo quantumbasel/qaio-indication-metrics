@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ETS",
+ "config": "SwingingAtwood/ppp15/clean",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 2.24059298717926,
+  "CRPS": 0.5114161834502423,
+  "sMAPE": 0.9894747765733342,
+  "MSE": 0.005430016757299208,
+  "MAE": 0.069533027059293
+ },
+ "test_metrics": {
+  "MASE": 0.8308866347176977,
+  "CRPS": 0.21127885787095982,
+  "sMAPE": 0.25737023128829445,
+  "MSE": 0.0008849390059186081,
+  "MAE": 0.020616162320703603
+ },
+ "status": "ok",
+ "secs_total": 0.2
+}

@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ARIMA",
+ "config": "jena_weather/H/short",
+ "family": "real_world",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 1,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.8455946069788721,
+  "CRPS": 0.10371519273741014,
+  "sMAPE": 0.675558538746858,
+  "MSE": 3430.1074577185786,
+  "MAE": 22.346979613353586
+ },
+ "test_metrics": {
+  "MASE": 0.6785272846233029,
+  "CRPS": 0.08604923435414837,
+  "sMAPE": 0.6461741040918342,
+  "MSE": 2114.419951976104,
+  "MAE": 16.09204950354814
+ },
+ "status": "ok",
+ "secs_total": 219.0
+}

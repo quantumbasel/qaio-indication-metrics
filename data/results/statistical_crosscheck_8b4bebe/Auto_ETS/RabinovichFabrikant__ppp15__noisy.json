@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ETS",
+ "config": "RabinovichFabrikant/ppp15/noisy",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 1.4362023844703495,
+  "CRPS": 0.4157568184351575,
+  "sMAPE": 0.5073094948401249,
+  "MSE": 0.3623114373124467,
+  "MAE": 0.5269304176885342
+ },
+ "test_metrics": {
+  "MASE": 1.0905084665813258,
+  "CRPS": 0.2982012037311564,
+  "sMAPE": 0.3981072831485069,
+  "MSE": 0.3169716893699401,
+  "MAE": 0.4447980790032905
+ },
+ "status": "ok",
+ "secs_total": 0.1
+}

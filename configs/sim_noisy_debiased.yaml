@@ -1,0 +1,9 @@
+# Noisy simulation arm (decided 2026-11-19): IonQ's simulator with its noise model of our device
+# (forte-enterprise-1, fixed seed), same pipeline as the hardware jobs (qaio.qpu, target simulator).
+# IonQ's simulator cannot debias; if the hardware runs are debiased, this arm is not (stated limitation).
+name: sim_noisy_ionq
+readout: z_zz
+backend: {kind: noisy_sim, shots: 1000, noise_model: ionq:forte-enterprise-1}
+mitigation:
+  debias: {mode: none}
+  aggregation: {method: average}

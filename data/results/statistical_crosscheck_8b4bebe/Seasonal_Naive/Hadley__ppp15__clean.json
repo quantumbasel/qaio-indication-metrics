@@ -1,0 +1,32 @@
+{
+ "model": "Seasonal_Naive",
+ "config": "Hadley/ppp15/clean",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 1.0035546792727792,
+  "CRPS": 0.5013827700042144,
+  "sMAPE": 0.7533809671497562,
+  "MSE": 0.8375813519072997,
+  "MAE": 0.7701410114765167
+ },
+ "test_metrics": {
+  "MASE": 1.0982122091397486,
+  "CRPS": 0.5105218066322071,
+  "sMAPE": 0.9860983894496665,
+  "MSE": 1.1683126979883256,
+  "MAE": 0.9349634687105814
+ },
+ "status": "ok",
+ "secs_total": 0.0
+}

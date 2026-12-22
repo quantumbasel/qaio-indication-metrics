@@ -1,0 +1,33 @@
+{
+ "model": "Seasonal_Naive",
+ "config": "RabinovichFabrikant/ppp15/clean",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 1.3451508655603783,
+  "CRPS": 0.39607270558551116,
+  "sMAPE": 0.4496535936192941,
+  "MSE": 0.38062885788651535,
+  "MAE": 0.4724802960952123
+ },
+ "test_metrics": {
+  "MASE": 0.37698712511240046,
+  "CRPS": 0.13647549578436152,
+  "sMAPE": 0.1270528748996068,
+  "MSE": 0.02677801292082312,
+  "MAE": 0.14805917342503866
+ },
+ "status": "ok",
+ "secs_total": 0.0
+}

@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ARIMA",
+ "config": "PiecewiseCircuit/ppp15/noisy",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 1.024237019320821,
+  "CRPS": 0.6362006312576597,
+  "sMAPE": 1.317091781476706,
+  "MSE": 2.8832777290869105,
+  "MAE": 1.409134570843643
+ },
+ "test_metrics": {
+  "MASE": 1.0977003046238498,
+  "CRPS": 0.8027993085738027,
+  "sMAPE": 1.6359795183619026,
+  "MSE": 3.7198306417013858,
+  "MAE": 1.6200905911944354
+ },
+ "status": "ok",
+ "secs_total": 11.6
+}

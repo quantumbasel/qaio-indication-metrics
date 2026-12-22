@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ETS",
+ "config": "MacArthur/ppp15/noisy",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 2.067297005216164,
+  "CRPS": 0.2701156016853276,
+  "sMAPE": 0.44779429749861177,
+  "MSE": 26.85972755842013,
+  "MAE": 4.665296417290999
+ },
+ "test_metrics": {
+  "MASE": 0.9599913941369559,
+  "CRPS": 0.17913740007538478,
+  "sMAPE": 0.20746010741267984,
+  "MSE": 7.497660566375067,
+  "MAE": 2.2625977724502357
+ },
+ "status": "ok",
+ "secs_total": 0.2
+}

@@ -1,0 +1,32 @@
+{
+ "model": "Seasonal_Naive",
+ "config": "SwingingAtwood/ppp15/clean",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 1.431305585419547,
+  "CRPS": 0.32889106171204396,
+  "sMAPE": 0.4566677195903627,
+  "MSE": 0.0029486681799705877,
+  "MAE": 0.0444181565195322
+ },
+ "test_metrics": {
+  "MASE": 0.7547167607102225,
+  "CRPS": 0.16971032458086857,
+  "sMAPE": 0.254336307345999,
+  "MSE": 0.0004998243100717712,
+  "MAE": 0.01872621678436796
+ },
+ "status": "ok",
+ "secs_total": 0.0
+}

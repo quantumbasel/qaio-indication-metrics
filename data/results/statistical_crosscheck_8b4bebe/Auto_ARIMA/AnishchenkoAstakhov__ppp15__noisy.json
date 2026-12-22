@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ARIMA",
+ "config": "AnishchenkoAstakhov/ppp15/noisy",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.7015245893423916,
+  "CRPS": 0.8448735714235056,
+  "sMAPE": 1.724135788909828,
+  "MSE": 1.4844920760679325,
+  "MAE": 1.0142060439887475
+ },
+ "test_metrics": {
+  "MASE": 0.8424192335756153,
+  "CRPS": 0.69823094457134,
+  "sMAPE": 1.4868043733302574,
+  "MSE": 2.1118784600288425,
+  "MAE": 1.0974204999369093
+ },
+ "status": "ok",
+ "secs_total": 4.7
+}

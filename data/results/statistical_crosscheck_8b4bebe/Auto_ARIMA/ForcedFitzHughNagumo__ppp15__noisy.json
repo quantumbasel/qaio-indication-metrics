@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ARIMA",
+ "config": "ForcedFitzHughNagumo/ppp15/noisy",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.9819606105251022,
+  "CRPS": 0.625782033764863,
+  "sMAPE": 1.5810101386942301,
+  "MSE": 1.3193417857913114,
+  "MAE": 1.057927328709411
+ },
+ "test_metrics": {
+  "MASE": 0.795939591156423,
+  "CRPS": 0.5306207829418591,
+  "sMAPE": 1.1666072905238585,
+  "MSE": 1.1016492351409934,
+  "MAE": 0.8921217426067449
+ },
+ "status": "ok",
+ "secs_total": 10.3
+}

@@ -1,0 +1,86 @@
+{
+ "model": "matched_twin_M4_echo_state_network",
+ "config": "hospital/M/short",
+ "family": "real_world",
+ "provenance": {
+  "commit": "83367d920157e3ab3e2268bd4ba954fba9645dbd",
+  "dirty": [
+   "configs/hardware_dnl.yaml",
+   "configs/hardware_primary.yaml",
+   "configs/qpu/probe_qpu.yaml",
+   "configs/qpu/probe_sim_ideal.yaml",
+   "configs/qpu/smoke_sim_ideal.yaml",
+   "configs/qpu/smoke_sim_noisy.yaml",
+   "configs/qpu/study1_qpu.yaml",
+   "configs/qpu/study1_sim_ideal.yaml",
+   "configs/qpu/study1_sim_noisy.yaml",
+   "configs/qpu/study2_qpu.yaml",
+   "configs/qpu/study2_sim_ideal.yaml",
+   "configs/qpu/study2_sim_noisy.yaml",
+   "configs/qpu/study3_qpu.yaml",
+   "configs/qpu/study3_sim_ideal.yaml",
+   "configs/qpu/study3_sim_noisy.yaml",
+   "src/qaio/analysis.py",
+   "src/qaio/execution.py",
+   "src/qaio/qpu.py",
+   "src/qaio/step3.py"
+  ],
+  "frozen": false,
+  "tag_commit": null,
+  "frozen_paths_changed_since_tag": null,
+  "python": "3.11.17",
+  "dry_run": true,
+  "dry_trials": 2
+ },
+ "hp": {
+  "rho": 0.5,
+  "in_scale": 0.25,
+  "lam": 0.001,
+  "seed": 0
+ },
+ "trials": [
+  {
+   "hp": {
+    "rho": 0.5,
+    "in_scale": 0.25,
+    "lam": 0.001,
+    "seed": 0
+   },
+   "score": 1.0033603051029585,
+   "criterion": "blocked_cv",
+   "secs": 0.007
+  },
+  {
+   "hp": {
+    "rho": 1.2,
+    "in_scale": 0.25,
+    "lam": 0.0001,
+    "seed": 1
+   },
+   "score": 1.0077453273584498,
+   "criterion": "blocked_cv",
+   "secs": 0.006
+  }
+ ],
+ "val_mse_std": 0.9778136178034825,
+ "n_tune": 5000,
+ "n_val": 300,
+ "n_final": 5300,
+ "secs_final_fit": 0.0,
+ "val_metrics": {
+  "MASE": 0.8574186082860451,
+  "CRPS": 0.08032163027132726,
+  "sMAPE": 0.18208106063577342,
+  "MSE": 6280.252498003518,
+  "MAE": 23.03470406390312
+ },
+ "test_metrics": {
+  "MASE": 0.8446950753122786,
+  "CRPS": 0.08542992785625476,
+  "sMAPE": 0.18059626157425177,
+  "MSE": 7337.970144423109,
+  "MAE": 24.186399102881506
+ },
+ "status": "ok",
+ "secs_total": 0.2
+}

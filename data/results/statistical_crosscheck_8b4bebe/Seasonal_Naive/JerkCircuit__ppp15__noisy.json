@@ -1,0 +1,32 @@
+{
+ "model": "Seasonal_Naive",
+ "config": "JerkCircuit/ppp15/noisy",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.942848484460816,
+  "CRPS": 0.45572541419378276,
+  "sMAPE": 0.7771735221348327,
+  "MSE": 0.2492924176259382,
+  "MAE": 0.3865470338612795
+ },
+ "test_metrics": {
+  "MASE": 0.6750122900081652,
+  "CRPS": 0.42127437971532716,
+  "sMAPE": 0.8008850663455379,
+  "MSE": 0.1648161513349446,
+  "MAE": 0.3078203933313489
+ },
+ "status": "ok",
+ "secs_total": 0.0
+}

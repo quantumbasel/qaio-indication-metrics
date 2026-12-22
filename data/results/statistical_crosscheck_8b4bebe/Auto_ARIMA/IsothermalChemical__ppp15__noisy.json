@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ARIMA",
+ "config": "IsothermalChemical/ppp15/noisy",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.6761850623958731,
+  "CRPS": 0.04929817087660002,
+  "sMAPE": 0.0681663244437774,
+  "MSE": 0.0012687868378393737,
+  "MAE": 0.028699793075784304
+ },
+ "test_metrics": {
+  "MASE": 0.6216636715540805,
+  "CRPS": 0.046237104635337645,
+  "sMAPE": 0.06281642618280293,
+  "MSE": 0.001215290808674299,
+  "MAE": 0.02736492955350413
+ },
+ "status": "ok",
+ "secs_total": 3.8
+}

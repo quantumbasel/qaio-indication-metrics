@@ -1,0 +1,55 @@
+{
+ "model": "Auto_ETS",
+ "config": "car_parts/M/short",
+ "family": "real_world",
+ "provenance": {
+  "commit": "83367d920157e3ab3e2268bd4ba954fba9645dbd",
+  "dirty": [
+   "configs/hardware_dnl.yaml",
+   "configs/hardware_primary.yaml",
+   "configs/qpu/probe_qpu.yaml",
+   "configs/qpu/probe_sim_ideal.yaml",
+   "configs/qpu/smoke_sim_ideal.yaml",
+   "configs/qpu/smoke_sim_noisy.yaml",
+   "configs/qpu/study1_qpu.yaml",
+   "configs/qpu/study1_sim_ideal.yaml",
+   "configs/qpu/study1_sim_noisy.yaml",
+   "configs/qpu/study2_qpu.yaml",
+   "configs/qpu/study2_sim_ideal.yaml",
+   "configs/qpu/study2_sim_noisy.yaml",
+   "configs/qpu/study3_qpu.yaml",
+   "configs/qpu/study3_sim_ideal.yaml",
+   "configs/qpu/study3_sim_noisy.yaml",
+   "src/qaio/analysis.py",
+   "src/qaio/execution.py",
+   "src/qaio/qpu.py",
+   "src/qaio/step3.py"
+  ],
+  "frozen": false,
+  "tag_commit": null,
+  "frozen_paths_changed_since_tag": null,
+  "python": "3.11.17",
+  "dry_run": true,
+  "dry_trials": 2
+ },
+ "hp": {
+  "season_length": 12,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 1.3763781150248728,
+  "CRPS": 1.3977959745643984,
+  "sMAPE": 1.771779336300313,
+  "MSE": 1.400483155117493,
+  "MAE": 0.6763922432634196
+ },
+ "test_metrics": {
+  "MASE": 1.1949701511557598,
+  "CRPS": 1.3183397786741469,
+  "sMAPE": 1.8088603426403684,
+  "MSE": 1.370590032082466,
+  "MAE": 0.6113562517641862
+ },
+ "status": "ok",
+ "secs_total": 4.2
+}

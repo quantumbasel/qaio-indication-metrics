@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ETS",
+ "config": "Blasius/ppp15/noisy",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 2.6123600231947512,
+  "CRPS": 0.4647402320490268,
+  "sMAPE": 0.504757878281229,
+  "MSE": 28.084778173741448,
+  "MAE": 4.401530306107073
+ },
+ "test_metrics": {
+  "MASE": 1.752532693919665,
+  "CRPS": 0.341551246995529,
+  "sMAPE": 0.4219671339621647,
+  "MSE": 16.28642167973786,
+  "MAE": 3.5588935059797824
+ },
+ "status": "ok",
+ "secs_total": 0.2
+}

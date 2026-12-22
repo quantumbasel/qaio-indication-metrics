@@ -1,0 +1,33 @@
+{
+ "model": "Seasonal_Naive",
+ "config": "Halvorsen/ppp15/clean",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 1.1536587436024652,
+  "CRPS": 0.6256731065218477,
+  "sMAPE": 1.048719138957621,
+  "MSE": 21.529454433379822,
+  "MAE": 4.003927465155721
+ },
+ "test_metrics": {
+  "MASE": 0.7232544144412578,
+  "CRPS": 0.47455633933817826,
+  "sMAPE": 0.7547848652071031,
+  "MSE": 9.708759823278065,
+  "MAE": 2.535098542024692
+ },
+ "status": "ok",
+ "secs_total": 0.0
+}

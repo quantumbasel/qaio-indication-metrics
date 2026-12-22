@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ETS",
+ "config": "temperature_rain/D/short",
+ "family": "real_world",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 1,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 2.4654906623528046,
+  "CRPS": 0.6255939442357235,
+  "sMAPE": 1.3559948151510326,
+  "MSE": 210.2542798523056,
+  "MAE": 7.862970777749446
+ },
+ "test_metrics": {
+  "MASE": 1.9713181317493562,
+  "CRPS": 0.7835474411575939,
+  "sMAPE": 1.4227559381000388,
+  "MSE": 193.08777774133043,
+  "MAE": 6.739154379658475
+ },
+ "status": "ok",
+ "secs_total": 7.0
+}

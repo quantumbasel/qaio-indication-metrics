@@ -1,0 +1,24 @@
+# data (large, re-downloadable)
+data/raw/
+data/processed/*
+!data/processed/synthetic/
+!data/processed/dysts_noisy/
+# python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.ipynb_checkpoints/
+# latex build
+paper/*.aux
+paper/*.bbl
+paper/*.blg
+paper/*.log
+paper/*.out
+paper/*.fls
+paper/*.fdb_latexmk
+.DS_Store
+# IonQ runs: keep plans, job logs and results; ignore offline fake runs and locks
+runs/*__fake/
+runs/*/.submit.lock
+

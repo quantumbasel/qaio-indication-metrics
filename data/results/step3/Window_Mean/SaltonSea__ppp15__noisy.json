@@ -1,0 +1,30 @@
+{
+ "model": "Window_Mean",
+ "config": "SaltonSea/ppp15/noisy",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {},
+ "val_metrics": {
+  "MASE": 0.8764398994076686,
+  "CRPS": 0.2606620189761881,
+  "sMAPE": 0.2630317132511985,
+  "MSE": 4018.99372799356,
+  "MAE": 55.59477518717449
+ },
+ "test_metrics": {
+  "MASE": 0.5674792191643553,
+  "CRPS": 0.20057387386704542,
+  "sMAPE": 0.20632108526814238,
+  "MSE": 3629.9805334593443,
+  "MAE": 49.58466260274252
+ },
+ "status": "ok",
+ "secs_total": 0.0
+}

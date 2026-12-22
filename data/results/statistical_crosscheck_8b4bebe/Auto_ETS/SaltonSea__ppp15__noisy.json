@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ETS",
+ "config": "SaltonSea/ppp15/noisy",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 1.1172897510119335,
+  "CRPS": 0.2673102827300618,
+  "sMAPE": 0.353998671584333,
+  "MSE": 7967.186827773797,
+  "MAE": 70.87248374751375
+ },
+ "test_metrics": {
+  "MASE": 1.2103256386032362,
+  "CRPS": 0.29311337007055427,
+  "sMAPE": 0.5165118474651184,
+  "MSE": 13934.83043439576,
+  "MAE": 105.75468916370833
+ },
+ "status": "ok",
+ "secs_total": 0.2
+}

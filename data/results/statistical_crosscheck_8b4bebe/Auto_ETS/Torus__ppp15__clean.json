@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ETS",
+ "config": "Torus/ppp15/clean",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 4.352347079724183,
+  "CRPS": 0.08250079077339913,
+  "sMAPE": 0.10769457224360669,
+  "MSE": 3.7428471894055355,
+  "MAE": 1.780427506103998
+ },
+ "test_metrics": {
+  "MASE": 1.909913760288185,
+  "CRPS": 0.04213106048797897,
+  "sMAPE": 0.05013701435213056,
+  "MSE": 0.9389074989942625,
+  "MAE": 0.781364019824564
+ },
+ "status": "ok",
+ "secs_total": 0.1
+}

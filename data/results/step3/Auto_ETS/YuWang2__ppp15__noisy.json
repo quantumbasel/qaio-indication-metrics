@@ -1,0 +1,33 @@
+{
+ "model": "Auto_ETS",
+ "config": "YuWang2/ppp15/noisy",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.5596703522623852,
+  "CRPS": 0.7739518003499805,
+  "sMAPE": 0.9762245467225645,
+  "MSE": 1.6747486516980998,
+  "MAE": 1.0509166872035098
+ },
+ "test_metrics": {
+  "MASE": 1.0559399887236423,
+  "CRPS": 1.2387718569181008,
+  "sMAPE": 1.5367867136437292,
+  "MSE": 4.685306467679834,
+  "MAE": 1.9061524007122237
+ },
+ "status": "ok",
+ "secs_total": 0.1
+}

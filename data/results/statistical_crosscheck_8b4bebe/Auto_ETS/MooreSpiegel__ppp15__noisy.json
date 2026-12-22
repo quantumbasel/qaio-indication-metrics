@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ETS",
+ "config": "MooreSpiegel/ppp15/noisy",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 2.3282084167407002,
+  "CRPS": 1.2598630249663856,
+  "sMAPE": 1.3474225399198247,
+  "MSE": 39.420962998627196,
+  "MAE": 5.111919235699686
+ },
+ "test_metrics": {
+  "MASE": 4.262181833347015,
+  "CRPS": 2.2184923016517737,
+  "sMAPE": 1.6684655518218703,
+  "MSE": 103.61405278057916,
+  "MAE": 9.519984631312132
+ },
+ "status": "ok",
+ "secs_total": 0.1
+}

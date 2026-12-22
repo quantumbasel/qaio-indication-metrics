@@ -1,0 +1,55 @@
+{
+ "model": "Auto_ARIMA",
+ "config": "PiecewiseCircuit/ppp15/clean",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "83367d920157e3ab3e2268bd4ba954fba9645dbd",
+  "dirty": [
+   "configs/hardware_dnl.yaml",
+   "configs/hardware_primary.yaml",
+   "configs/qpu/probe_qpu.yaml",
+   "configs/qpu/probe_sim_ideal.yaml",
+   "configs/qpu/smoke_sim_ideal.yaml",
+   "configs/qpu/smoke_sim_noisy.yaml",
+   "configs/qpu/study1_qpu.yaml",
+   "configs/qpu/study1_sim_ideal.yaml",
+   "configs/qpu/study1_sim_noisy.yaml",
+   "configs/qpu/study2_qpu.yaml",
+   "configs/qpu/study2_sim_ideal.yaml",
+   "configs/qpu/study2_sim_noisy.yaml",
+   "configs/qpu/study3_qpu.yaml",
+   "configs/qpu/study3_sim_ideal.yaml",
+   "configs/qpu/study3_sim_noisy.yaml",
+   "src/qaio/analysis.py",
+   "src/qaio/execution.py",
+   "src/qaio/qpu.py",
+   "src/qaio/step3.py"
+  ],
+  "frozen": false,
+  "tag_commit": null,
+  "frozen_paths_changed_since_tag": null,
+  "python": "3.11.17",
+  "dry_run": true,
+  "dry_trials": 2
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 1.0556334232342002,
+  "CRPS": 0.6220402354037461,
+  "sMAPE": 1.1346604491720536,
+  "MSE": 2.63004210152476,
+  "MAE": 1.302312075804817
+ },
+ "test_metrics": {
+  "MASE": 1.1407168048705145,
+  "CRPS": 0.7787460027755518,
+  "sMAPE": 1.43917704716921,
+  "MSE": 3.204982337207069,
+  "MAE": 1.539485606029878
+ },
+ "status": "ok",
+ "secs_total": 9.6
+}

@@ -1,0 +1,338 @@
+family,config,use_case,seasonal_lags,rationale,median_fit_len,dropped_seasonal,lags,log1p
+gift_eval,m4_yearly/A/short,M4 yearly business/economic indicators,[],no seasonality; recent years,23,[],"[1, 2, 3, 4, 5, 6]",False
+gift_eval,m4_quarterly/Q/short,M4 quarterly indicators,[4],same quarter last year,80,[],"[1, 2, 3, 4, 5, 6]",False
+gift_eval,m4_monthly/M/short,M4 monthly indicators,[12],same month last year,184,[],"[1, 2, 3, 4, 5, 12]",False
+gift_eval,m4_weekly/W/short,M4 weekly indicators,[52],same week last year (if history allows),921,[],"[1, 2, 3, 4, 5, 52]",False
+gift_eval,m4_daily/D/short,M4 daily indicators,[7],same weekday last week,2926,[],"[1, 2, 3, 4, 5, 7]",False
+gift_eval,m4_hourly/H/short,M4 hourly indicators,"[24, 168]",same hour yesterday and last week,912,[],"[1, 2, 3, 4, 24, 168]",False
+gift_eval,electricity/15T/short,electricity consumption of individual clients,"[96, 672]",same quarter-hour yesterday and last week (daily and weekly load cycles),139248,[],"[1, 2, 3, 4, 96, 672]",False
+gift_eval,electricity/H/short,electricity consumption of individual clients,"[24, 168]",same hour yesterday and last week (daily and weekly load cycles),34056,[],"[1, 2, 3, 4, 24, 168]",False
+gift_eval,electricity/D/short,electricity consumption of individual clients,"[7, 364]",same weekday last week and last year (weekly and annual cycles),1281,[],"[1, 2, 3, 4, 7, 364]",False
+gift_eval,electricity/W/short,electricity consumption of individual clients,[52],same week last year,176,[],"[1, 2, 3, 4, 5, 52]",False
+gift_eval,solar/10T/short,photovoltaic plant output,[144],same time yesterday (diurnal cycle; no weekly human cycle),51552,[],"[1, 2, 3, 4, 5, 144]",False
+gift_eval,solar/H/short,photovoltaic plant output,[24],same hour yesterday (diurnal cycle),7800,[],"[1, 2, 3, 4, 5, 24]",False
+gift_eval,solar/D/short,photovoltaic plant output,[],"no weekly cycle; one year of history only, so recent days",275,[],"[1, 2, 3, 4, 5, 6]",False
+gift_eval,solar/W/short,photovoltaic plant output,[],"one year of history only, so recent weeks",36,[],"[1, 2, 3, 4, 5, 6]",False
+gift_eval,hospital/M/short,monthly patient counts for medical products,[12],same month last year,60,[],"[1, 2, 3, 4, 5, 12]",True
+gift_eval,covid_deaths/D/short,daily (cumulative) COVID-19 deaths per region,[7],weekly reporting cycle,152,[],"[1, 2, 3, 4, 5, 7]",True
+gift_eval,us_births/D/short,daily US births,"[7, 364]",weekday effect (scheduled deliveries) and annual cycle,6675,[],"[1, 2, 3, 4, 7, 364]",True
+gift_eval,us_births/M/short,monthly US births,[12],same month last year,204,[],"[1, 2, 3, 4, 5, 12]",True
+gift_eval,us_births/W/short,weekly US births,[52],same week last year,923,[],"[1, 2, 3, 4, 5, 52]",True
+gift_eval,saugeen/D/short,daily river flow,[365],same day last year (annual hydrological cycle); no weekday effect,23111,[],"[1, 2, 3, 4, 5, 365]",False
+gift_eval,saugeen/M/short,monthly river flow,[12],same month last year,684,[],"[1, 2, 3, 4, 5, 12]",False
+gift_eval,saugeen/W/short,weekly river flow,[52],same week last year,3223,[],"[1, 2, 3, 4, 5, 52]",False
+gift_eval,temperature_rain/D/short,daily temperature and rainfall observations,[],"no weekly cycle; under three years of history, so recent days",605,[],"[1, 2, 3, 4, 5, 6]",False
+gift_eval,kdd_cup_2018/H/short,hourly air-quality (pollutant) concentrations,"[24, 168]",same hour yesterday and last week (diurnal and traffic-driven weekly cycles),9890,[],"[1, 2, 3, 4, 24, 168]",False
+gift_eval,kdd_cup_2018/D/short,daily air-quality concentrations,[7],same weekday last week,365,[],"[1, 2, 3, 4, 5, 7]",False
+gift_eval,car_parts/M/short,monthly car-part demand (intermittent),[12],same month last year,27,[],"[1, 2, 3, 4, 5, 12]",True
+gift_eval,restaurant/D/short,daily restaurant visitors,"[7, 14]",same weekday one and two weeks ago,236,[],"[1, 2, 3, 4, 7, 14]",True
+gift_eval,hierarchical_sales/D/short,daily product sales,"[7, 364]",same weekday last week and last year,1585,[],"[1, 2, 3, 4, 7, 364]",True
+gift_eval,hierarchical_sales/W/short,weekly product sales,[52],same week last year,220,[],"[1, 2, 3, 4, 5, 52]",True
+gift_eval,loop_seattle/5T/short,freeway loop-detector speeds,"[288, 2016]",same time yesterday and last week,104112,[],"[1, 2, 3, 4, 288, 2016]",False
+gift_eval,loop_seattle/H/short,freeway loop-detector speeds,"[24, 168]",same hour yesterday and last week,7800,[],"[1, 2, 3, 4, 24, 168]",False
+gift_eval,loop_seattle/D/short,freeway loop-detector speeds,[7],same weekday last week,275,[],"[1, 2, 3, 4, 5, 7]",False
+gift_eval,sz_taxi/15T/short,taxi speeds on urban roads,"[96, 672]",same time yesterday and last week,2592,[],"[1, 2, 3, 4, 96, 672]",False
+gift_eval,sz_taxi/H/short,taxi speeds on urban roads,"[24, 168]",same hour yesterday and last week,600,[],"[1, 2, 3, 4, 24, 168]",False
+gift_eval,m_dense/H/short,urban traffic density,"[24, 168]",same hour yesterday and last week,16512,[],"[1, 2, 3, 4, 24, 168]",False
+gift_eval,m_dense/D/short,urban traffic density,[7],same weekday last week,610,[],"[1, 2, 3, 4, 5, 7]",False
+gift_eval,ett1/15T/short,transformer oil temperature (follows load and ambient temperature),"[96, 672]",same time yesterday and last week,68672,[],"[1, 2, 3, 4, 96, 672]",False
+gift_eval,ett1/H/short,transformer oil temperature,"[24, 168]",same hour yesterday and last week,16412,[],"[1, 2, 3, 4, 24, 168]",False
+gift_eval,ett1/D/short,transformer oil temperature,[7],same weekday last week,605,[],"[1, 2, 3, 4, 5, 7]",False
+gift_eval,ett1/W/short,transformer oil temperature,[52],same week last year (if history allows),79,[52],"[1, 2, 3, 4, 5, 6]",False
+gift_eval,ett2/15T/short,transformer oil temperature (follows load and ambient temperature),"[96, 672]",same time yesterday and last week,68672,[],"[1, 2, 3, 4, 96, 672]",False
+gift_eval,ett2/H/short,transformer oil temperature,"[24, 168]",same hour yesterday and last week,16412,[],"[1, 2, 3, 4, 24, 168]",False
+gift_eval,ett2/D/short,transformer oil temperature,[7],same weekday last week,605,[],"[1, 2, 3, 4, 5, 7]",False
+gift_eval,ett2/W/short,transformer oil temperature,[52],same week last year (if history allows),79,[52],"[1, 2, 3, 4, 5, 6]",False
+gift_eval,jena_weather/10T/short,meteorological measurements,[144],same time yesterday (diurnal cycle),51696,[],"[1, 2, 3, 4, 5, 144]",False
+gift_eval,jena_weather/H/short,meteorological measurements,[24],same hour yesterday (diurnal cycle),7824,[],"[1, 2, 3, 4, 5, 24]",False
+gift_eval,jena_weather/D/short,meteorological measurements,[],"one year of history only, so recent days",276,[],"[1, 2, 3, 4, 5, 6]",False
+gift_eval,bitbrains_fast_storage/5T/short,VM resource utilisation,"[288, 2016]",same time yesterday and last week,7728,[],"[1, 2, 3, 4, 288, 2016]",False
+gift_eval,bitbrains_fast_storage/H/short,VM resource utilisation,"[24, 168]",same hour yesterday and last week,577,[],"[1, 2, 3, 4, 24, 168]",False
+gift_eval,bitbrains_rnd/5T/short,VM resource utilisation,"[288, 2016]",same time yesterday and last week,7728,[],"[1, 2, 3, 4, 288, 2016]",False
+gift_eval,bitbrains_rnd/H/short,VM resource utilisation,"[24, 168]",same hour yesterday and last week,576,[],"[1, 2, 3, 4, 24, 168]",False
+gift_eval,bizitobs_application/10S/short,application KPIs and IT metrics (about one day of data),"[6, 360]",one minute and one hour ago (no full day of history),7874,[],"[1, 2, 3, 4, 6, 360]",False
+gift_eval,bizitobs_service/10S/short,service KPIs and IT metrics (about one day of data),"[6, 360]",one minute and one hour ago (no full day of history),7875,[],"[1, 2, 3, 4, 6, 360]",False
+gift_eval,bizitobs_l2c/5T/short,lead-to-cash process KPIs and IT metrics,"[288, 2016]",same time yesterday and last week,30960,[],"[1, 2, 3, 4, 288, 2016]",False
+gift_eval,bizitobs_l2c/H/short,lead-to-cash process KPIs and IT metrics,"[24, 168]",same hour yesterday and last week,2328,[],"[1, 2, 3, 4, 24, 168]",False
+dysts,Aizawa/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,Aizawa/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,AnishchenkoAstakhov/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,AnishchenkoAstakhov/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,Arneodo/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,Arneodo/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,ArnoldBeltramiChildress/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,ArnoldBeltramiChildress/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,ArnoldWeb/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,ArnoldWeb/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,BeerRNN/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,BeerRNN/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,BelousovZhabotinsky/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,BelousovZhabotinsky/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,BickleyJet/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,BickleyJet/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,Blasius/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,Blasius/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,BlinkingRotlet/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,BlinkingRotlet/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,BlinkingVortex/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,BlinkingVortex/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,Bouali/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,Bouali/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,Bouali2/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,Bouali2/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,BurkeShaw/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,BurkeShaw/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,CaTwoPlus/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,CaTwoPlus/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,CaTwoPlusQuasiperiodic/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,CaTwoPlusQuasiperiodic/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,CellCycle/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,CellCycle/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,CellularNeuralNetwork/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,CellularNeuralNetwork/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,Chen/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,Chen/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,ChenLee/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,ChenLee/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,Chua/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,Chua/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,CircadianRhythm/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,CircadianRhythm/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,CoevolvingPredatorPrey/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,CoevolvingPredatorPrey/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,Colpitts/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,Colpitts/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,Coullet/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,Coullet/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,Dadras/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,Dadras/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,DequanLi/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,DequanLi/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,DoubleGyre/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,DoubleGyre/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,DoublePendulum/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,DoublePendulum/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,Duffing/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,Duffing/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,ExcitableCell/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,ExcitableCell/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,Finance/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,Finance/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,FluidTrampoline/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,FluidTrampoline/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,ForcedBrusselator/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,ForcedBrusselator/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,ForcedFitzHughNagumo/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,ForcedFitzHughNagumo/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,ForcedVanDerPol/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,ForcedVanDerPol/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,GenesioTesi/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,GenesioTesi/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,GuckenheimerHolmes/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,GuckenheimerHolmes/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,Hadley/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,Hadley/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,Halvorsen/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,Halvorsen/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,HastingsPowell/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,HastingsPowell/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,HenonHeiles/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,HenonHeiles/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,HindmarshRose/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,HindmarshRose/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,Hopfield/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,Hopfield/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,HyperBao/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,HyperBao/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,HyperCai/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,HyperCai/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,HyperJha/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,HyperJha/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,HyperLorenz/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,HyperLorenz/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,HyperLu/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,HyperLu/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,HyperPang/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,HyperPang/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,HyperQi/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,HyperQi/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,HyperRossler/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,HyperRossler/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,HyperWang/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,HyperWang/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,HyperXu/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,HyperXu/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,HyperYan/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,HyperYan/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,HyperYangChen/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,HyperYangChen/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,IkedaDelay/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,IkedaDelay/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,IsothermalChemical/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,IsothermalChemical/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,ItikBanksTumor/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,ItikBanksTumor/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,JerkCircuit/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,JerkCircuit/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,KawczynskiStrizhak/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,KawczynskiStrizhak/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,Laser/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,Laser/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,LiuChen/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,LiuChen/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,Lorenz/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,Lorenz/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,Lorenz84/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,Lorenz84/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,Lorenz96/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,Lorenz96/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,LorenzBounded/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,LorenzBounded/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,LorenzCoupled/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,LorenzCoupled/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,LorenzStenflo/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,LorenzStenflo/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,LuChen/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,LuChen/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,LuChenCheng/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,LuChenCheng/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,MacArthur/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,MacArthur/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,MackeyGlass/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,MackeyGlass/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,MooreSpiegel/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,MooreSpiegel/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,MultiChua/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,MultiChua/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,NewtonLiepnik/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,NewtonLiepnik/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,NoseHoover/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,NoseHoover/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,NuclearQuadrupole/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,NuclearQuadrupole/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,OscillatingFlow/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,OscillatingFlow/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,PanXuZhou/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,PanXuZhou/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,PehlivanWei/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,PehlivanWei/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,PiecewiseCircuit/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,PiecewiseCircuit/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,Qi/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,Qi/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,QiChen/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,QiChen/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,RabinovichFabrikant/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,RabinovichFabrikant/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,RayleighBenard/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,RayleighBenard/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,RikitakeDynamo/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,RikitakeDynamo/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,Rossler/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,Rossler/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,Rucklidge/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,Rucklidge/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,Sakarya/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,Sakarya/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,SaltonSea/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,SaltonSea/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,SanUmSrisuchinwong/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,SanUmSrisuchinwong/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,ScrollDelay/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,ScrollDelay/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,ShimizuMorioka/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,ShimizuMorioka/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,SprottA/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,SprottA/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,SprottB/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,SprottB/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,SprottC/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,SprottC/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,SprottD/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,SprottD/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,SprottDelay/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,SprottDelay/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,SprottE/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,SprottE/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,SprottF/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,SprottF/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,SprottG/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,SprottG/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,SprottH/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,SprottH/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,SprottI/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,SprottI/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,SprottJ/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,SprottJ/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,SprottJerk/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,SprottJerk/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,SprottK/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,SprottK/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,SprottL/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,SprottL/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,SprottM/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,SprottM/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,SprottMore/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,SprottMore/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,SprottN/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,SprottN/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,SprottO/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,SprottO/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,SprottP/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,SprottP/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,SprottQ/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,SprottQ/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,SprottR/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,SprottR/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,SprottS/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,SprottS/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,SprottTorus/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,SprottTorus/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,StickSlipOscillator/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,StickSlipOscillator/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,SwingingAtwood/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,SwingingAtwood/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,Thomas/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,Thomas/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,ThomasLabyrinth/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,ThomasLabyrinth/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,Torus/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,Torus/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,Tsucs2/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,Tsucs2/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,TurchinHanski/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,TurchinHanski/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,VallisElNino/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,VallisElNino/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,VossDelay/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,VossDelay/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,WangSun/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,WangSun/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,WindmiReduced/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,WindmiReduced/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,YuWang/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,YuWang/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,YuWang2/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,YuWang2/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,ZhouChen/ppp15/clean,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+dysts,ZhouChen/ppp15/noisy,chaotic dynamical system (15 points per dominant period),[15],one dominant period,150,[],"[1, 2, 3, 4, 5, 15]",False
+synthetic,white_noise,synthetic process (nominal hourly),[24],nominal daily period,936,[],"[1, 2, 3, 4, 5, 24]",False
+synthetic,random_walk,synthetic process (nominal hourly),[24],nominal daily period,936,[],"[1, 2, 3, 4, 5, 24]",False
+synthetic,ar1_phi0.3,synthetic process (nominal hourly),[24],nominal daily period,936,[],"[1, 2, 3, 4, 5, 24]",False
+synthetic,ar1_phi0.6,synthetic process (nominal hourly),[24],nominal daily period,936,[],"[1, 2, 3, 4, 5, 24]",False
+synthetic,ar1_phi0.9,synthetic process (nominal hourly),[24],nominal daily period,936,[],"[1, 2, 3, 4, 5, 24]",False
+synthetic,ar1_phi0.99,synthetic process (nominal hourly),[24],nominal daily period,936,[],"[1, 2, 3, 4, 5, 24]",False
+synthetic,ar2_P12,synthetic process (nominal hourly),[24],nominal daily period,936,[],"[1, 2, 3, 4, 5, 24]",False
+synthetic,ar2_P50,synthetic process (nominal hourly),[24],nominal daily period,936,[],"[1, 2, 3, 4, 5, 24]",False
+synthetic,sines_K1_snr10.0,synthetic process (nominal hourly),[24],nominal daily period,936,[],"[1, 2, 3, 4, 5, 24]",False
+synthetic,sines_K1_snr1.0,synthetic process (nominal hourly),[24],nominal daily period,936,[],"[1, 2, 3, 4, 5, 24]",False
+synthetic,sines_K3_snr10.0,synthetic process (nominal hourly),[24],nominal daily period,936,[],"[1, 2, 3, 4, 5, 24]",False
+synthetic,sines_K3_snr1.0,synthetic process (nominal hourly),[24],nominal daily period,936,[],"[1, 2, 3, 4, 5, 24]",False
+synthetic,msar_p0.95,synthetic process (nominal hourly),[24],nominal daily period,936,[],"[1, 2, 3, 4, 5, 24]",False
+synthetic,msar_p0.99,synthetic process (nominal hourly),[24],nominal daily period,936,[],"[1, 2, 3, 4, 5, 24]",False
+synthetic,setar_a,synthetic process (nominal hourly),[24],nominal daily period,936,[],"[1, 2, 3, 4, 5, 24]",False
+synthetic,setar_b,synthetic process (nominal hourly),[24],nominal daily period,936,[],"[1, 2, 3, 4, 5, 24]",False
+synthetic,garch_a,synthetic process (nominal hourly),[24],nominal daily period,936,[],"[1, 2, 3, 4, 5, 24]",False
+synthetic,garch_b,synthetic process (nominal hourly),[24],nominal daily period,936,[],"[1, 2, 3, 4, 5, 24]",False
+synthetic,arfima_d0.2,synthetic process (nominal hourly),[24],nominal daily period,936,[],"[1, 2, 3, 4, 5, 24]",False
+synthetic,arfima_d0.4,synthetic process (nominal hourly),[24],nominal daily period,936,[],"[1, 2, 3, 4, 5, 24]",False

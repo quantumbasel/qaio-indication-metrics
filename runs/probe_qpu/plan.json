@@ -1,0 +1,1629 @@
+{
+ "run": "probe_qpu",
+ "plan_hash": "b99a40dfa9011734b2480ea8f1b967a881c37855c7e1790075a0bf38b1262fa1",
+ "target": "qpu.forte-enterprise-1",
+ "noise_model": null,
+ "execution_config": "configs/hardware_primary.yaml",
+ "overrides": {},
+ "shots": 1000,
+ "n_circuits": 7,
+ "n_variants": 25,
+ "max_two_qubit_gates": 15,
+ "total_shots": 3220,
+ "estimated_qpu_minutes": 2.0,
+ "circuits": [
+  {
+   "id": "probe00/M3_qelm/w0000/v00/s100",
+   "qubits": 6,
+   "gates": [
+    {
+     "gate": "ry",
+     "target": 0,
+     "rotation": 0.19707466073752553
+    },
+    {
+     "gate": "ry",
+     "target": 1,
+     "rotation": 0.43912397977753054
+    },
+    {
+     "gate": "ry",
+     "target": 2,
+     "rotation": 0.6140345622989999
+    },
+    {
+     "gate": "ry",
+     "target": 3,
+     "rotation": 0.9202254982657014
+    },
+    {
+     "gate": "ry",
+     "target": 4,
+     "rotation": 0.758899545642612
+    },
+    {
+     "gate": "ry",
+     "target": 5,
+     "rotation": 0.4854427836229176
+    },
+    {
+     "gate": "rz",
+     "target": 0,
+     "rotation": 0.25744424357926987
+    },
+    {
+     "gate": "ry",
+     "target": 0,
+     "rotation": 1.6951199159934147
+    },
+    {
+     "gate": "rz",
+     "target": 0,
+     "rotation": 4.002148315014479
+    },
+    {
+     "gate": "rz",
+     "target": 1,
+     "rotation": 2.5934197786078093
+    },
+    {
+     "gate": "ry",
+     "target": 1,
+     "rotation": 1.173257689470007
+    },
+    {
+     "gate": "rz",
+     "target": 1,
+     "rotation": -3.03774645687452
+    },
+    {
+     "gate": "rz",
+     "target": 2,
+     "rotation": 0.27410390540137963
+    },
+    {
+     "gate": "ry",
+     "target": 2,
+     "rotation": 1.6996232335668902
+    },
+    {
+     "gate": "rz",
+     "target": 2,
+     "rotation": 0.6700123395200416
+    },
+    {
+     "gate": "rz",
+     "target": 3,
+     "rotation": -3.1243861495570098
+    },
+    {
+     "gate": "ry",
+     "target": 3,
+     "rotation": 1.1570262431129301
+    },
+    {
+     "gate": "rz",
+     "target": 3,
+     "rotation": 2.7336406607023154
+    },
+    {
+     "gate": "rz",
+     "target": 4,
+     "rotation": -1.6986249268674005
+    },
+    {
+     "gate": "ry",
+     "target": 4,
+     "rotation": 0.2110243932924671
+    },
+    {
+     "gate": "rz",
+     "target": 4,
+     "rotation": -0.895955354211629
+    },
+    {
+     "gate": "rz",
+     "target": 5,
+     "rotation": 0.2605085298868296
+    },
+    {
+     "gate": "ry",
+     "target": 5,
+     "rotation": 0.8596721848036702
+    },
+    {
+     "gate": "rz",
+     "target": 5,
+     "rotation": -2.0379158390962826
+    },
+    {
+     "gate": "zz",
+     "targets": [
+      0,
+      1
+     ],
+     "rotation": 1.8831453470115125
+    },
+    {
+     "gate": "zz",
+     "targets": [
+      1,
+      2
+     ],
+     "rotation": 2.6558221377616955
+    },
+    {
+     "gate": "zz",
+     "targets": [
+      2,
+      3
+     ],
+     "rotation": 0.17793774164533058
+    },
+    {
+     "gate": "zz",
+     "targets": [
+      3,
+      4
+     ],
+     "rotation": 0.7808948568301981
+    },
+    {
+     "gate": "zz",
+     "targets": [
+      4,
+      5
+     ],
+     "rotation": 4.213657469038928
+    },
+    {
+     "gate": "zz",
+     "targets": [
+      0,
+      5
+     ],
+     "rotation": 4.066411630084061
+    },
+    {
+     "gate": "ry",
+     "target": 0,
+     "rotation": -1.5707963267948966
+    },
+    {
+     "gate": "ry",
+     "target": 1,
+     "rotation": -1.5707963267948966
+    },
+    {
+     "gate": "ry",
+     "target": 2,
+     "rotation": -1.5707963267948966
+    },
+    {
+     "gate": "ry",
+     "target": 3,
+     "rotation": -1.5707963267948966
+    },
+    {
+     "gate": "ry",
+     "target": 4,
+     "rotation": -1.5707963267948966
+    },
+    {
+     "gate": "ry",
+     "target": 5,
+     "rotation": -1.5707963267948966
+    }
+   ],
+   "meta": {
+    "kind": "probe",
+    "model": "M3_qelm",
+    "window": 0,
+    "variant": 0,
+    "perm": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "shots": 100,
+    "ionq_debiasing": false
+   }
+  },
+  {
+   "id": "probe01/M3_qelm/w0000/v00/s1000",
+   "qubits": 6,
+   "gates": [
+    {
+     "gate": "ry",
+     "target": 0,
+     "rotation": 0.19707466073752553
+    },
+    {
+     "gate": "ry",
+     "target": 1,
+     "rotation": 0.43912397977753054
+    },
+    {
+     "gate": "ry",
+     "target": 2,
+     "rotation": 0.6140345622989999
+    },
+    {
+     "gate": "ry",
+     "target": 3,
+     "rotation": 0.9202254982657014
+    },
+    {
+     "gate": "ry",
+     "target": 4,
+     "rotation": 0.758899545642612
+    },
+    {
+     "gate": "ry",
+     "target": 5,
+     "rotation": 0.4854427836229176
+    },
+    {
+     "gate": "rz",
+     "target": 0,
+     "rotation": 0.25744424357926987
+    },
+    {
+     "gate": "ry",
+     "target": 0,
+     "rotation": 1.6951199159934147
+    },
+    {
+     "gate": "rz",
+     "target": 0,
+     "rotation": 4.002148315014479
+    },
+    {
+     "gate": "rz",
+     "target": 1,
+     "rotation": 2.5934197786078093
+    },
+    {
+     "gate": "ry",
+     "target": 1,
+     "rotation": 1.173257689470007
+    },
+    {
+     "gate": "rz",
+     "target": 1,
+     "rotation": -3.03774645687452
+    },
+    {
+     "gate": "rz",
+     "target": 2,
+     "rotation": 0.27410390540137963
+    },
+    {
+     "gate": "ry",
+     "target": 2,
+     "rotation": 1.6996232335668902
+    },
+    {
+     "gate": "rz",
+     "target": 2,
+     "rotation": 0.6700123395200416
+    },
+    {
+     "gate": "rz",
+     "target": 3,
+     "rotation": -3.1243861495570098
+    },
+    {
+     "gate": "ry",
+     "target": 3,
+     "rotation": 1.1570262431129301
+    },
+    {
+     "gate": "rz",
+     "target": 3,
+     "rotation": 2.7336406607023154
+    },
+    {
+     "gate": "rz",
+     "target": 4,
+     "rotation": -1.6986249268674005
+    },
+    {
+     "gate": "ry",
+     "target": 4,
+     "rotation": 0.2110243932924671
+    },
+    {
+     "gate": "rz",
+     "target": 4,
+     "rotation": -0.895955354211629
+    },
+    {
+     "gate": "rz",
+     "target": 5,
+     "rotation": 0.2605085298868296
+    },
+    {
+     "gate": "ry",
+     "target": 5,
+     "rotation": 0.8596721848036702
+    },
+    {
+     "gate": "rz",
+     "target": 5,
+     "rotation": -2.0379158390962826
+    },
+    {
+     "gate": "zz",
+     "targets": [
+      0,
+      1
+     ],
+     "rotation": 1.8831453470115125
+    },
+    {
+     "gate": "zz",
+     "targets": [
+      1,
+      2
+     ],
+     "rotation": 2.6558221377616955
+    },
+    {
+     "gate": "zz",
+     "targets": [
+      2,
+      3
+     ],
+     "rotation": 0.17793774164533058
+    },
+    {
+     "gate": "zz",
+     "targets": [
+      3,
+      4
+     ],
+     "rotation": 0.7808948568301981
+    },
+    {
+     "gate": "zz",
+     "targets": [
+      4,
+      5
+     ],
+     "rotation": 4.213657469038928
+    },
+    {
+     "gate": "zz",
+     "targets": [
+      0,
+      5
+     ],
+     "rotation": 4.066411630084061
+    },
+    {
+     "gate": "ry",
+     "target": 0,
+     "rotation": -1.5707963267948966
+    },
+    {
+     "gate": "ry",
+     "target": 1,
+     "rotation": -1.5707963267948966
+    },
+    {
+     "gate": "ry",
+     "target": 2,
+     "rotation": -1.5707963267948966
+    },
+    {
+     "gate": "ry",
+     "target": 3,
+     "rotation": -1.5707963267948966
+    },
+    {
+     "gate": "ry",
+     "target": 4,
+     "rotation": -1.5707963267948966
+    },
+    {
+     "gate": "ry",
+     "target": 5,
+     "rotation": -1.5707963267948966
+    }
+   ],
+   "meta": {
+    "kind": "probe",
+    "model": "M3_qelm",
+    "window": 0,
+    "variant": 0,
+    "perm": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "shots": 1000,
+    "ionq_debiasing": false
+   }
+  },
+  {
+   "id": "probe02/M1_reupload_per_qubit/w0000/v00/s1000",
+   "qubits": 6,
+   "gates": [
+    {
+     "gate": "ry",
+     "target": 0,
+     "rotation": 0.19707466073752553
+    },
+    {
+     "gate": "ry",
+     "target": 1,
+     "rotation": 0.43912397977753054
+    },
+    {
+     "gate": "ry",
+     "target": 2,
+     "rotation": 0.6140345622989999
+    },
+    {
+     "gate": "ry",
+     "target": 3,
+     "rotation": 0.9202254982657014
+    },
+    {
+     "gate": "ry",
+     "target": 4,
+     "rotation": 0.758899545642612
+    },
+    {
+     "gate": "ry",
+     "target": 5,
+     "rotation": 0.4854427836229176
+    },
+    {
+     "gate": "rx",
+     "target": 0,
+     "rotation": -0.2684766176801426
+    },
+    {
+     "gate": "ry",
+     "target": 0,
+     "rotation": 0.29055905209817656
+    },
+    {
+     "gate": "rz",
+     "target": 0,
+     "rotation": 0.18228619809303787
+    },
+    {
+     "gate": "rx",
+     "target": 1,
+     "rotation": 0.147066248327763
+    },
+    {
+     "gate": "ry",
+     "target": 1,
+     "rotation": 0.014211120657898394
+    },
+    {
+     "gate": "rz",
+     "target": 1,
+     "rotation": 0.27335649330622347
+    },
+    {
+     "gate": "rx",
+     "target": 2,
+     "rotation": -0.36822704350083346
+    },
+    {
+     "gate": "ry",
+     "target": 2,
+     "rotation": -0.08145497399652639
+    },
+    {
+     "gate": "rz",
+     "target": 2,
+     "rotation": -0.24105965633998913
+    },
+    {
+     "gate": "rx",
+     "target": 3,
+     "rotation": 0.2994231063173138
+    },
+    {
+     "gate": "ry",
+     "target": 3,
+     "rotation": 0.019861053740829495
+    },
+    {
+     "gate": "rz",
+     "target": 3,
+     "rotation": -0.1462283754825443
+    },
+    {
+     "gate": "rx",
+     "target": 4,
+     "rotation": -0.39095423117842104
+    },
+    {
+     "gate": "ry",
+     "target": 4,
+     "rotation": -0.12859612030943535
+    },
+    {
+     "gate": "rz",
+     "target": 4,
+     "rotation": 0.004071090259171754
+    },
+    {
+     "gate": "rx",
+     "target": 5,
+     "rotation": -0.1378014526496852
+    },
+    {
+     "gate": "ry",
+     "target": 5,
+     "rotation": 0.6470319071991036
+    },
+    {
+     "gate": "rz",
+     "target": 5,
+     "rotation": 0.5033621576528972
+    },
+    {
+     "gate": "zz",
+     "targets": [
+      0,
+      1
+     ],
+     "rotation": -1.3555812394829843
+    },
+    {
+     "gate": "zz",
+     "targets": [
+      0,
+      2
+     ],
+     "rotation": -0.9445066229838364
+    },
+    {
+     "gate": "zz",
+     "targets": [
+      0,
+      3
+     ],
+     "rotation": -0.08738604602758097
+    },
+    {
+     "gate": "zz",
+     "targets": [
+      0,
+      4
+     ],
+     "rotation": -0.21109520578817678
+    },
+    {
+     "gate": "zz",
+     "targets": [
+      0,
+      5
+     ],
+     "rotation": 0.10682149874930555
+    },
+    {
+     "gate": "zz",
+     "targets": [
+      1,
+      2
+     ],
+     "rotation": 0.10866096551128179
+    },
+    {
+     "gate": "zz",
+     "targets": [
+      1,
+      3
+     ],
+     "rotation": 1.0589193775255241
+    },
+    {
+     "gate": "zz",
+     "targets": [
+      1,
+      4
+     ],
+     "rotation": -0.5560103813461407
+    },
+    {
+     "gate": "zz",
+     "targets": [
+      1,
+      5
+     ],
+     "rotation": -0.18880250356349904
+    },
+    {
+     "gate": "zz",
+     "targets": [
+      2,
+      3
+     ],
+     "rotation": 1.0213858037461652
+    },
+    {
+     "gate": "zz",
+     "targets": [
+      2,
+      4
+     ],
+     "rotation": 0.32335149810092345
+    },
+    {
+     "gate": "zz",
+     "targets": [
+      2,
+      5
+     ],
+     "rotation": 0.33153168618813084
+    },
+    {
+     "gate": "zz",
+     "targets": [
+      3,
+      4
+     ],
+     "rotation": -0.25700318584373144
+    },
+    {
+     "gate": "zz",
+     "targets": [
+      3,
+      5
+     ],
+     "rotation": -0.8240375854278263
+    },
+    {
+     "gate": "zz",
+     "targets": [
+      4,
+      5
+     ],
+     "rotation": 0.08373237211137056
+    },
+    {
+     "gate": "ry",
+     "target": 0,
+     "rotation": -1.5707963267948966
+    },
+    {
+     "gate": "ry",
+     "target": 1,
+     "rotation": -1.5707963267948966
+    },
+    {
+     "gate": "ry",
+     "target": 2,
+     "rotation": -1.5707963267948966
+    },
+    {
+     "gate": "ry",
+     "target": 3,
+     "rotation": -1.5707963267948966
+    },
+    {
+     "gate": "ry",
+     "target": 4,
+     "rotation": -1.5707963267948966
+    },
+    {
+     "gate": "ry",
+     "target": 5,
+     "rotation": -1.5707963267948966
+    }
+   ],
+   "meta": {
+    "kind": "probe",
+    "model": "M1_reupload_per_qubit",
+    "window": 0,
+    "variant": 0,
+    "perm": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "shots": 1000,
+    "ionq_debiasing": false
+   }
+  },
+  {
+   "id": "probe03/M3_qelm/w0000/v00/s1000/ionqdb",
+   "qubits": 6,
+   "gates": [
+    {
+     "gate": "ry",
+     "target": 0,
+     "rotation": 0.19707466073752553
+    },
+    {
+     "gate": "ry",
+     "target": 1,
+     "rotation": 0.43912397977753054
+    },
+    {
+     "gate": "ry",
+     "target": 2,
+     "rotation": 0.6140345622989999
+    },
+    {
+     "gate": "ry",
+     "target": 3,
+     "rotation": 0.9202254982657014
+    },
+    {
+     "gate": "ry",
+     "target": 4,
+     "rotation": 0.758899545642612
+    },
+    {
+     "gate": "ry",
+     "target": 5,
+     "rotation": 0.4854427836229176
+    },
+    {
+     "gate": "rz",
+     "target": 0,
+     "rotation": 0.25744424357926987
+    },
+    {
+     "gate": "ry",
+     "target": 0,
+     "rotation": 1.6951199159934147
+    },
+    {
+     "gate": "rz",
+     "target": 0,
+     "rotation": 4.002148315014479
+    },
+    {
+     "gate": "rz",
+     "target": 1,
+     "rotation": 2.5934197786078093
+    },
+    {
+     "gate": "ry",
+     "target": 1,
+     "rotation": 1.173257689470007
+    },
+    {
+     "gate": "rz",
+     "target": 1,
+     "rotation": -3.03774645687452
+    },
+    {
+     "gate": "rz",
+     "target": 2,
+     "rotation": 0.27410390540137963
+    },
+    {
+     "gate": "ry",
+     "target": 2,
+     "rotation": 1.6996232335668902
+    },
+    {
+     "gate": "rz",
+     "target": 2,
+     "rotation": 0.6700123395200416
+    },
+    {
+     "gate": "rz",
+     "target": 3,
+     "rotation": -3.1243861495570098
+    },
+    {
+     "gate": "ry",
+     "target": 3,
+     "rotation": 1.1570262431129301
+    },
+    {
+     "gate": "rz",
+     "target": 3,
+     "rotation": 2.7336406607023154
+    },
+    {
+     "gate": "rz",
+     "target": 4,
+     "rotation": -1.6986249268674005
+    },
+    {
+     "gate": "ry",
+     "target": 4,
+     "rotation": 0.2110243932924671
+    },
+    {
+     "gate": "rz",
+     "target": 4,
+     "rotation": -0.895955354211629
+    },
+    {
+     "gate": "rz",
+     "target": 5,
+     "rotation": 0.2605085298868296
+    },
+    {
+     "gate": "ry",
+     "target": 5,
+     "rotation": 0.8596721848036702
+    },
+    {
+     "gate": "rz",
+     "target": 5,
+     "rotation": -2.0379158390962826
+    },
+    {
+     "gate": "zz",
+     "targets": [
+      0,
+      1
+     ],
+     "rotation": 1.8831453470115125
+    },
+    {
+     "gate": "zz",
+     "targets": [
+      1,
+      2
+     ],
+     "rotation": 2.6558221377616955
+    },
+    {
+     "gate": "zz",
+     "targets": [
+      2,
+      3
+     ],
+     "rotation": 0.17793774164533058
+    },
+    {
+     "gate": "zz",
+     "targets": [
+      3,
+      4
+     ],
+     "rotation": 0.7808948568301981
+    },
+    {
+     "gate": "zz",
+     "targets": [
+      4,
+      5
+     ],
+     "rotation": 4.213657469038928
+    },
+    {
+     "gate": "zz",
+     "targets": [
+      0,
+      5
+     ],
+     "rotation": 4.066411630084061
+    },
+    {
+     "gate": "ry",
+     "target": 0,
+     "rotation": -1.5707963267948966
+    },
+    {
+     "gate": "ry",
+     "target": 1,
+     "rotation": -1.5707963267948966
+    },
+    {
+     "gate": "ry",
+     "target": 2,
+     "rotation": -1.5707963267948966
+    },
+    {
+     "gate": "ry",
+     "target": 3,
+     "rotation": -1.5707963267948966
+    },
+    {
+     "gate": "ry",
+     "target": 4,
+     "rotation": -1.5707963267948966
+    },
+    {
+     "gate": "ry",
+     "target": 5,
+     "rotation": -1.5707963267948966
+    }
+   ],
+   "meta": {
+    "kind": "probe",
+    "model": "M3_qelm",
+    "window": 0,
+    "variant": 0,
+    "perm": [
+     0,
+     1,
+     2,
+     3,
+     4,
+     5
+    ],
+    "shots": 1000,
+    "ionq_debiasing": true
+   }
+  },
+  {
+   "id": "probe04/M3_qelm/w0000/v01/s40",
+   "qubits": 6,
+   "gates": [
+    {
+     "gate": "ry",
+     "target": 3,
+     "rotation": 0.19707466073752553
+    },
+    {
+     "gate": "ry",
+     "target": 2,
+     "rotation": 0.43912397977753054
+    },
+    {
+     "gate": "ry",
+     "target": 5,
+     "rotation": 0.6140345622989999
+    },
+    {
+     "gate": "ry",
+     "target": 4,
+     "rotation": 0.9202254982657014
+    },
+    {
+     "gate": "ry",
+     "target": 0,
+     "rotation": 0.758899545642612
+    },
+    {
+     "gate": "ry",
+     "target": 1,
+     "rotation": 0.4854427836229176
+    },
+    {
+     "gate": "rz",
+     "target": 3,
+     "rotation": 0.25744424357926987
+    },
+    {
+     "gate": "ry",
+     "target": 3,
+     "rotation": 1.6951199159934147
+    },
+    {
+     "gate": "rz",
+     "target": 3,
+     "rotation": 4.002148315014479
+    },
+    {
+     "gate": "rz",
+     "target": 2,
+     "rotation": 2.5934197786078093
+    },
+    {
+     "gate": "ry",
+     "target": 2,
+     "rotation": 1.173257689470007
+    },
+    {
+     "gate": "rz",
+     "target": 2,
+     "rotation": -3.03774645687452
+    },
+    {
+     "gate": "rz",
+     "target": 5,
+     "rotation": 0.27410390540137963
+    },
+    {
+     "gate": "ry",
+     "target": 5,
+     "rotation": 1.6996232335668902
+    },
+    {
+     "gate": "rz",
+     "target": 5,
+     "rotation": 0.6700123395200416
+    },
+    {
+     "gate": "rz",
+     "target": 4,
+     "rotation": -3.1243861495570098
+    },
+    {
+     "gate": "ry",
+     "target": 4,
+     "rotation": 1.1570262431129301
+    },
+    {
+     "gate": "rz",
+     "target": 4,
+     "rotation": 2.7336406607023154
+    },
+    {
+     "gate": "rz",
+     "target": 0,
+     "rotation": -1.6986249268674005
+    },
+    {
+     "gate": "ry",
+     "target": 0,
+     "rotation": 0.2110243932924671
+    },
+    {
+     "gate": "rz",
+     "target": 0,
+     "rotation": -0.895955354211629
+    },
+    {
+     "gate": "rz",
+     "target": 1,
+     "rotation": 0.2605085298868296
+    },
+    {
+     "gate": "ry",
+     "target": 1,
+     "rotation": 0.8596721848036702
+    },
+    {
+     "gate": "rz",
+     "target": 1,
+     "rotation": -2.0379158390962826
+    },
+    {
+     "gate": "zz",
+     "targets": [
+      3,
+      2
+     ],
+     "rotation": 1.8831453470115125
+    },
+    {
+     "gate": "zz",
+     "targets": [
+      2,
+      5
+     ],
+     "rotation": 2.6558221377616955
+    },
+    {
+     "gate": "zz",
+     "targets": [
+      5,
+      4
+     ],
+     "rotation": 0.17793774164533058
+    },
+    {
+     "gate": "zz",
+     "targets": [
+      4,
+      0
+     ],
+     "rotation": 0.7808948568301981
+    },
+    {
+     "gate": "zz",
+     "targets": [
+      0,
+      1
+     ],
+     "rotation": 4.213657469038928
+    },
+    {
+     "gate": "zz",
+     "targets": [
+      3,
+      1
+     ],
+     "rotation": 4.066411630084061
+    },
+    {
+     "gate": "ry",
+     "target": 3,
+     "rotation": -1.5707963267948966
+    },
+    {
+     "gate": "ry",
+     "target": 2,
+     "rotation": -1.5707963267948966
+    },
+    {
+     "gate": "ry",
+     "target": 5,
+     "rotation": -1.5707963267948966
+    },
+    {
+     "gate": "ry",
+     "target": 4,
+     "rotation": -1.5707963267948966
+    },
+    {
+     "gate": "ry",
+     "target": 0,
+     "rotation": -1.5707963267948966
+    },
+    {
+     "gate": "ry",
+     "target": 1,
+     "rotation": -1.5707963267948966
+    }
+   ],
+   "meta": {
+    "kind": "probe",
+    "model": "M3_qelm",
+    "window": 0,
+    "variant": 1,
+    "perm": [
+     3,
+     2,
+     5,
+     4,
+     0,
+     1
+    ],
+    "shots": 40,
+    "ionq_debiasing": false
+   }
+  },
+  {
+   "id": "probe05/M3_qelm/w0000/v02/s40",
+   "qubits": 6,
+   "gates": [
+    {
+     "gate": "ry",
+     "target": 4,
+     "rotation": 0.19707466073752553
+    },
+    {
+     "gate": "ry",
+     "target": 5,
+     "rotation": 0.43912397977753054
+    },
+    {
+     "gate": "ry",
+     "target": 1,
+     "rotation": 0.6140345622989999
+    },
+    {
+     "gate": "ry",
+     "target": 2,
+     "rotation": 0.9202254982657014
+    },
+    {
+     "gate": "ry",
+     "target": 0,
+     "rotation": 0.758899545642612
+    },
+    {
+     "gate": "ry",
+     "target": 3,
+     "rotation": 0.4854427836229176
+    },
+    {
+     "gate": "rz",
+     "target": 4,
+     "rotation": 0.25744424357926987
+    },
+    {
+     "gate": "ry",
+     "target": 4,
+     "rotation": 1.6951199159934147
+    },
+    {
+     "gate": "rz",
+     "target": 4,
+     "rotation": 4.002148315014479
+    },
+    {
+     "gate": "rz",
+     "target": 5,
+     "rotation": 2.5934197786078093
+    },
+    {
+     "gate": "ry",
+     "target": 5,
+     "rotation": 1.173257689470007
+    },
+    {
+     "gate": "rz",
+     "target": 5,
+     "rotation": -3.03774645687452
+    },
+    {
+     "gate": "rz",
+     "target": 1,
+     "rotation": 0.27410390540137963
+    },
+    {
+     "gate": "ry",
+     "target": 1,
+     "rotation": 1.6996232335668902
+    },
+    {
+     "gate": "rz",
+     "target": 1,
+     "rotation": 0.6700123395200416
+    },
+    {
+     "gate": "rz",
+     "target": 2,
+     "rotation": -3.1243861495570098
+    },
+    {
+     "gate": "ry",
+     "target": 2,
+     "rotation": 1.1570262431129301
+    },
+    {
+     "gate": "rz",
+     "target": 2,
+     "rotation": 2.7336406607023154
+    },
+    {
+     "gate": "rz",
+     "target": 0,
+     "rotation": -1.6986249268674005
+    },
+    {
+     "gate": "ry",
+     "target": 0,
+     "rotation": 0.2110243932924671
+    },
+    {
+     "gate": "rz",
+     "target": 0,
+     "rotation": -0.895955354211629
+    },
+    {
+     "gate": "rz",
+     "target": 3,
+     "rotation": 0.2605085298868296
+    },
+    {
+     "gate": "ry",
+     "target": 3,
+     "rotation": 0.8596721848036702
+    },
+    {
+     "gate": "rz",
+     "target": 3,
+     "rotation": -2.0379158390962826
+    },
+    {
+     "gate": "zz",
+     "targets": [
+      4,
+      5
+     ],
+     "rotation": 1.8831453470115125
+    },
+    {
+     "gate": "zz",
+     "targets": [
+      5,
+      1
+     ],
+     "rotation": 2.6558221377616955
+    },
+    {
+     "gate": "zz",
+     "targets": [
+      1,
+      2
+     ],
+     "rotation": 0.17793774164533058
+    },
+    {
+     "gate": "zz",
+     "targets": [
+      2,
+      0
+     ],
+     "rotation": 0.7808948568301981
+    },
+    {
+     "gate": "zz",
+     "targets": [
+      0,
+      3
+     ],
+     "rotation": 4.213657469038928
+    },
+    {
+     "gate": "zz",
+     "targets": [
+      4,
+      3
+     ],
+     "rotation": 4.066411630084061
+    },
+    {
+     "gate": "ry",
+     "target": 4,
+     "rotation": -1.5707963267948966
+    },
+    {
+     "gate": "ry",
+     "target": 5,
+     "rotation": -1.5707963267948966
+    },
+    {
+     "gate": "ry",
+     "target": 1,
+     "rotation": -1.5707963267948966
+    },
+    {
+     "gate": "ry",
+     "target": 2,
+     "rotation": -1.5707963267948966
+    },
+    {
+     "gate": "ry",
+     "target": 0,
+     "rotation": -1.5707963267948966
+    },
+    {
+     "gate": "ry",
+     "target": 3,
+     "rotation": -1.5707963267948966
+    }
+   ],
+   "meta": {
+    "kind": "probe",
+    "model": "M3_qelm",
+    "window": 0,
+    "variant": 2,
+    "perm": [
+     4,
+     5,
+     1,
+     2,
+     0,
+     3
+    ],
+    "shots": 40,
+    "ionq_debiasing": false
+   }
+  },
+  {
+   "id": "probe06/M3_qelm/w0000/v03/s40",
+   "qubits": 6,
+   "gates": [
+    {
+     "gate": "ry",
+     "target": 3,
+     "rotation": 0.19707466073752553
+    },
+    {
+     "gate": "ry",
+     "target": 2,
+     "rotation": 0.43912397977753054
+    },
+    {
+     "gate": "ry",
+     "target": 0,
+     "rotation": 0.6140345622989999
+    },
+    {
+     "gate": "ry",
+     "target": 5,
+     "rotation": 0.9202254982657014
+    },
+    {
+     "gate": "ry",
+     "target": 4,
+     "rotation": 0.758899545642612
+    },
+    {
+     "gate": "ry",
+     "target": 1,
+     "rotation": 0.4854427836229176
+    },
+    {
+     "gate": "rz",
+     "target": 3,
+     "rotation": 0.25744424357926987
+    },
+    {
+     "gate": "ry",
+     "target": 3,
+     "rotation": 1.6951199159934147
+    },
+    {
+     "gate": "rz",
+     "target": 3,
+     "rotation": 4.002148315014479
+    },
+    {
+     "gate": "rz",
+     "target": 2,
+     "rotation": 2.5934197786078093
+    },
+    {
+     "gate": "ry",
+     "target": 2,
+     "rotation": 1.173257689470007
+    },
+    {
+     "gate": "rz",
+     "target": 2,
+     "rotation": -3.03774645687452
+    },
+    {
+     "gate": "rz",
+     "target": 0,
+     "rotation": 0.27410390540137963
+    },
+    {
+     "gate": "ry",
+     "target": 0,
+     "rotation": 1.6996232335668902
+    },
+    {
+     "gate": "rz",
+     "target": 0,
+     "rotation": 0.6700123395200416
+    },
+    {
+     "gate": "rz",
+     "target": 5,
+     "rotation": -3.1243861495570098
+    },
+    {
+     "gate": "ry",
+     "target": 5,
+     "rotation": 1.1570262431129301
+    },
+    {
+     "gate": "rz",
+     "target": 5,
+     "rotation": 2.7336406607023154
+    },
+    {
+     "gate": "rz",
+     "target": 4,
+     "rotation": -1.6986249268674005
+    },
+    {
+     "gate": "ry",
+     "target": 4,
+     "rotation": 0.2110243932924671
+    },
+    {
+     "gate": "rz",
+     "target": 4,
+     "rotation": -0.895955354211629
+    },
+    {
+     "gate": "rz",
+     "target": 1,
+     "rotation": 0.2605085298868296
+    },
+    {
+     "gate": "ry",
+     "target": 1,
+     "rotation": 0.8596721848036702
+    },
+    {
+     "gate": "rz",
+     "target": 1,
+     "rotation": -2.0379158390962826
+    },
+    {
+     "gate": "zz",
+     "targets": [
+      3,
+      2
+     ],
+     "rotation": 1.8831453470115125
+    },
+    {
+     "gate": "zz",
+     "targets": [
+      2,
+      0
+     ],
+     "rotation": 2.6558221377616955
+    },
+    {
+     "gate": "zz",
+     "targets": [
+      0,
+      5
+     ],
+     "rotation": 0.17793774164533058
+    },
+    {
+     "gate": "zz",
+     "targets": [
+      5,
+      4
+     ],
+     "rotation": 0.7808948568301981
+    },
+    {
+     "gate": "zz",
+     "targets": [
+      4,
+      1
+     ],
+     "rotation": 4.213657469038928
+    },
+    {
+     "gate": "zz",
+     "targets": [
+      3,
+      1
+     ],
+     "rotation": 4.066411630084061
+    },
+    {
+     "gate": "ry",
+     "target": 3,
+     "rotation": -1.5707963267948966
+    },
+    {
+     "gate": "ry",
+     "target": 2,
+     "rotation": -1.5707963267948966
+    },
+    {
+     "gate": "ry",
+     "target": 0,
+     "rotation": -1.5707963267948966
+    },
+    {
+     "gate": "ry",
+     "target": 5,
+     "rotation": -1.5707963267948966
+    },
+    {
+     "gate": "ry",
+     "target": 4,
+     "rotation": -1.5707963267948966
+    },
+    {
+     "gate": "ry",
+     "target": 1,
+     "rotation": -1.5707963267948966
+    }
+   ],
+   "meta": {
+    "kind": "probe",
+    "model": "M3_qelm",
+    "window": 0,
+    "variant": 3,
+    "perm": [
+     3,
+     2,
+     0,
+     5,
+     4,
+     1
+    ],
+    "shots": 40,
+    "ionq_debiasing": false
+   }
+  }
+ ],
+ "created": "2026-11-24T13:42:50+00:00"
+}

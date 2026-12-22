@@ -1,0 +1,30 @@
+{
+ "model": "Window_Mean",
+ "config": "ArnoldWeb/ppp15/noisy",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {},
+ "val_metrics": {
+  "MASE": 0.8137971831347222,
+  "CRPS": 0.06878112438324588,
+  "sMAPE": 0.0695556395962982,
+  "MSE": 7.823009108436179e-05,
+  "MAE": 0.007829600423574447
+ },
+ "test_metrics": {
+  "MASE": 0.5654935610745923,
+  "CRPS": 0.048551807316594225,
+  "sMAPE": 0.04880579655290466,
+  "MSE": 5.078221627318633e-05,
+  "MAE": 0.005625590980052949
+ },
+ "status": "ok",
+ "secs_total": 0.0
+}

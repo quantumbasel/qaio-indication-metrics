@@ -1,0 +1,30 @@
+{
+ "model": "Window_Mean",
+ "config": "HyperJha/ppp15/clean",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {},
+ "val_metrics": {
+  "MASE": 0.5832575548462765,
+  "CRPS": 1.007531061639104,
+  "sMAPE": 1.5780543836342449,
+  "MSE": 91.08220167216928,
+  "MAE": 8.025134953305953
+ },
+ "test_metrics": {
+  "MASE": 0.5359007997057381,
+  "CRPS": 0.9974525602132854,
+  "sMAPE": 1.7950885440801894,
+  "MSE": 82.96671293308782,
+  "MAE": 7.083166284114123
+ },
+ "status": "ok",
+ "secs_total": 0.0
+}

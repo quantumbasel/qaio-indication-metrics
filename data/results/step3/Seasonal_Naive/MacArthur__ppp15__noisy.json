@@ -1,0 +1,33 @@
+{
+ "model": "Seasonal_Naive",
+ "config": "MacArthur/ppp15/noisy",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 1.5287698311335383,
+  "CRPS": 0.21014273385550714,
+  "sMAPE": 0.28275494068893153,
+  "MSE": 15.636573754185687,
+  "MAE": 3.4499950408935547
+ },
+ "test_metrics": {
+  "MASE": 1.770079123781285,
+  "CRPS": 0.3008020367838276,
+  "sMAPE": 0.34767785014927755,
+  "MSE": 22.930734883100886,
+  "MAE": 4.171888526280721
+ },
+ "status": "ok",
+ "secs_total": 0.0
+}

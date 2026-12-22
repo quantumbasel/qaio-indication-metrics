@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ETS",
+ "config": "LuChen/ppp15/noisy",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 2.4804435074541686,
+  "CRPS": 0.6941159775232241,
+  "sMAPE": 0.8927302192195209,
+  "MSE": 40.23276331338477,
+  "MAE": 4.983215985664324
+ },
+ "test_metrics": {
+  "MASE": 1.0796509365426783,
+  "CRPS": 0.2769963220368596,
+  "sMAPE": 0.49980935264594945,
+  "MSE": 6.880452864935972,
+  "MAE": 2.018121810201526
+ },
+ "status": "ok",
+ "secs_total": 0.1
+}

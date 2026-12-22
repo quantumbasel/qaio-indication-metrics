@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ARIMA",
+ "config": "HastingsPowell/ppp15/clean",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 1.034777585677574,
+  "CRPS": 0.07420881016214129,
+  "sMAPE": 0.09650775449394623,
+  "MSE": 0.00894875052018178,
+  "MAE": 0.05836467465838881
+ },
+ "test_metrics": {
+  "MASE": 0.5991202224987053,
+  "CRPS": 0.05083734737691322,
+  "sMAPE": 0.07535551329186317,
+  "MSE": 0.0026892663933183823,
+  "MAE": 0.035016229869152066
+ },
+ "status": "ok",
+ "secs_total": 1.9
+}

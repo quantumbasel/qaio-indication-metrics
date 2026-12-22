@@ -1,0 +1,33 @@
+{
+ "model": "Seasonal_Naive",
+ "config": "HyperJha/ppp15/noisy",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 1.0370965651511492,
+  "CRPS": 1.3127825425027766,
+  "sMAPE": 1.8405171929458144,
+  "MSE": 248.27465135715994,
+  "MAE": 14.215302154421806
+ },
+ "test_metrics": {
+  "MASE": 0.8660765200042104,
+  "CRPS": 1.1751206068231914,
+  "sMAPE": 1.406511575409077,
+  "MSE": 191.58441127993422,
+  "MAE": 11.694882821540038
+ },
+ "status": "ok",
+ "secs_total": 0.0
+}

@@ -1,0 +1,49 @@
+{
+ "run": "study3_sim_noisy",
+ "plan_hash": "847911ced08d35407d0173e21f8a1c84193828422f25bc69e4814b50e1108271",
+ "target": "simulator",
+ "noise_model": "forte-enterprise-1",
+ "fake": false,
+ "finished": "2026-11-22T17:36:55+00:00",
+ "convention_tvd": {},
+ "convention_tvd_max": 0.0,
+ "prob_err_max": 0.08855663213376871,
+ "prob_err_worst_circuit": "ar1_phi0.99/M1_reupload_per_qubit/w00033/v00",
+ "models": {
+  "garch_b|M1_reupload_per_qubit": {
+   "n_windows": 30,
+   "feature_err_max": 0.08136159266776227,
+   "feature_err_rms": 0.027529483777991987,
+   "MASE_run": 0.798093244979745,
+   "MASE_exact": 0.7986173710259966
+  },
+  "garch_b|M3_qelm": {
+   "n_windows": 30,
+   "feature_err_max": 0.25863941595268514,
+   "feature_err_rms": 0.06863932230350106,
+   "MASE_run": 0.7977951020232317,
+   "MASE_exact": 0.7980807342894202
+  },
+  "ar1_phi0.99|M1_reupload_per_qubit": {
+   "n_windows": 30,
+   "feature_err_max": 0.1846345645737214,
+   "feature_err_rms": 0.06993144735605977,
+   "MASE_run": 0.6544854429241981,
+   "MASE_exact": 0.6388795020291481
+  },
+  "ar1_phi0.99|M3_qelm": {
+   "n_windows": 30,
+   "feature_err_max": 0.1600961238486061,
+   "feature_err_rms": 0.055143527990478426,
+   "MASE_run": 0.7549268501241599,
+   "MASE_exact": 0.6385158447576406
+  }
+ },
+ "feature_err_max": 0.25863941595268514,
+ "execution_ms_total": null,
+ "receipt_rule": {
+  "prob_err_max_le": 0.002,
+  "feature_err_max_le": 0.015
+ },
+ "passed": false
+}

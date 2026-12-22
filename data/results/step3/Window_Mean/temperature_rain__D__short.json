@@ -1,0 +1,30 @@
+{
+ "model": "Window_Mean",
+ "config": "temperature_rain/D/short",
+ "family": "real_world",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {},
+ "val_metrics": {
+  "MASE": 2.090506978046539,
+  "CRPS": 0.695795742414117,
+  "sMAPE": 1.3420036311957855,
+  "MSE": 191.8011131793552,
+  "MAE": 7.158041213507408
+ },
+ "test_metrics": {
+  "MASE": 1.9116927999868043,
+  "CRPS": 0.9161627344276381,
+  "sMAPE": 1.41114782839692,
+  "MSE": 171.32424852676033,
+  "MAE": 6.975334332321372
+ },
+ "status": "ok",
+ "secs_total": 1.6
+}

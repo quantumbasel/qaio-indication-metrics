@@ -1,0 +1,33 @@
+{
+ "model": "Auto_ARIMA",
+ "config": "covid_deaths/D/short",
+ "family": "real_world",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 1,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 33.51710822200133,
+  "CRPS": 0.029044203362181848,
+  "sMAPE": 0.11287961069067662,
+  "MSE": 129378.59475975033,
+  "MAE": 63.25273661937732
+ },
+ "test_metrics": {
+  "MASE": 32.32301493146224,
+  "CRPS": 0.030651425023536516,
+  "sMAPE": 0.1079145993262031,
+  "MSE": 209305.23242469112,
+  "MAE": 80.60104811415952
+ },
+ "status": "ok",
+ "secs_total": 57.3
+}

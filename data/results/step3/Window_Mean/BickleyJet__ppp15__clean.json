@@ -1,0 +1,30 @@
+{
+ "model": "Window_Mean",
+ "config": "BickleyJet/ppp15/clean",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {},
+ "val_metrics": {
+  "MASE": 0.928262324057717,
+  "CRPS": 0.24002801891760198,
+  "sMAPE": 0.26040112458151454,
+  "MSE": 0.08021742497766708,
+  "MAE": 0.23534078048335186
+ },
+ "test_metrics": {
+  "MASE": 0.9086699397244349,
+  "CRPS": 0.23593467593329237,
+  "sMAPE": 0.24243660250319252,
+  "MSE": 0.07187357212642194,
+  "MAE": 0.2259727666113112
+ },
+ "status": "ok",
+ "secs_total": 0.0
+}

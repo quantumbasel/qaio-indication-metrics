@@ -1,0 +1,3 @@
+P3_half,n,median_Delta,quantum_wins,C:Auto_ARIMA,C:Auto_ETS,C:GA2M_trained_freq,C:LightGBM,C:Seasonal_Naive,C:linear_on_lags,C:random_fourier_features,C:twin_M1_MLP21,C:twin_M2_rbf_krr,C:twin_M4_echo_state_network,Q:M1_reupload_entangling,Q:M1_reupload_per_qubit,Q:M2_projected_kernel,Q:M3_qelm,Q:M4_recurrent_qrc
+high,24,0.12998953752217104,2,4,3,1,1,8,1,0,3,1,2,9,8,3,3,1
+low,24,0.0169245507685849,7,3,3,0,1,7,0,2,5,1,2,5,5,6,4,4

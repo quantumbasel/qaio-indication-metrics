@@ -1,0 +1,32 @@
+{
+ "model": "Seasonal_Naive",
+ "config": "us_births/D/short",
+ "family": "real_world",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 1,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 2.1552265239252457,
+  "CRPS": 0.1397529643680356,
+  "sMAPE": 0.14608999245834386,
+  "MSE": 2557599.4,
+  "MAE": 1439.2666666666667
+ },
+ "test_metrics": {
+  "MASE": 1.8648391912491094,
+  "CRPS": 0.1397680332644106,
+  "sMAPE": 0.12333613796137627,
+  "MSE": 2855120.3533333335,
+  "MAE": 1266.88
+ },
+ "status": "ok",
+ "secs_total": 0.0
+}

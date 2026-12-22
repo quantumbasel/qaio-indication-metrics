@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ARIMA",
+ "config": "sz_taxi/15T/short",
+ "family": "real_world",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 1,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.5747965420583029,
+  "CRPS": 0.2198370214738594,
+  "sMAPE": 0.4219107919901613,
+  "MSE": 16.68093150635583,
+  "MAE": 2.839094048274307
+ },
+ "test_metrics": {
+  "MASE": 0.5939192076087549,
+  "CRPS": 0.23276761753354197,
+  "sMAPE": 0.42712099597174363,
+  "MSE": 19.53896739118012,
+  "MAE": 2.8930202356572705
+ },
+ "status": "ok",
+ "secs_total": 116.6
+}

@@ -1,0 +1,30 @@
+{
+ "model": "Window_Mean",
+ "config": "BlinkingRotlet/ppp15/clean",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {},
+ "val_metrics": {
+  "MASE": 0.5094258376357765,
+  "CRPS": 0.9694675189741339,
+  "sMAPE": 1.6307073804870513,
+  "MSE": 0.18279159084350466,
+  "MAE": 0.32720379357148577
+ },
+ "test_metrics": {
+  "MASE": 0.6779914252256614,
+  "CRPS": 0.7478148035582302,
+  "sMAPE": 0.9838160568109477,
+  "MSE": 0.15755367100002052,
+  "MAE": 0.32938532424366307
+ },
+ "status": "ok",
+ "secs_total": 0.0
+}

@@ -1,0 +1,315 @@
+\documentclass[a4paper,twoside]{article}
+
+\usepackage{epsfig}
+\usepackage{subcaption}
+\usepackage{calc}
+\usepackage{amssymb}
+\usepackage{amstext}
+\usepackage{amsmath}
+\usepackage{amsthm}
+\usepackage{multicol}
+\usepackage{pslatex}
+\usepackage{apalike}
+\usepackage{algorithm2e}
+\usepackage[bottom]{footmisc}
+\usepackage{xcolor}
+\usepackage{booktabs}
+\usepackage{url}
+% ---------------------------------------------------------------------------
+% arXiv / submission switch. Default build = the self-contained QAIO submission.
+% arXiv build (main text + pointers to the supplement):  pdflatex "\def\ARXIV{}\input{main}"
+% RULE: \supp{...} wraps only a parenthesis or a whole sentence; the text must read
+% correctly when it is removed (the submission build removes it).
+% ---------------------------------------------------------------------------
+\newif\ifarxiv
+\ifdefined\ARXIV \arxivtrue \else \arxivfalse \fi
+\ifarxiv \usepackage{xr}\externaldocument[S-]{supplementary}\fi
+\newcommand{\supp}[1]{\ifarxiv#1\fi}
+\usepackage[hidelinks]{hyperref}
+\usepackage{SCITEPRESS}     % Please add other packages that you may need BEFORE the SCITEPRESS.sty package.
+
+% ---------------------------------------------------------------------------
+% DRAFT MACROS -- remove before submission.
+% \note{...}  : internal working notes / rationale to keep (blue).
+% \todo{...}  : open items (red).
+% Set \drafttrue -> \draftfalse to hide all notes in one go.
+% ---------------------------------------------------------------------------
+\newif\ifdraft
+\drafttrue
+\ifdraft
+  \newcommand{\note}[1]{{\color{blue}[NOTE: #1]}}
+  \newcommand{\todo}[1]{{\color{red}[TODO: #1]}}
+\else
+  \newcommand{\note}[1]{}
+  \newcommand{\todo}[1]{}
+\fi
+
+\begin{document}
+
+\title{Do Quantum-Amenability Indicators Predict Quantum Forecasting Performance? A Pre-Registered Study on Time-Series Benchmarks}
+% \note{Working title. Template rule: no formulas or special characters in the title; titlecase; colon separates subtitle.}
+
+\author{\authorname{Rajiv Krishnakumar\sup{1,2}\orcidAuthor{0000-0002-1843-235X}}
+\affiliation{\sup{1}QuantumBasel, Arlesheim, Switzerland}
+\affiliation{\sup{2}Center for Quantum Computing and Quantum Coherence (QC2), University of Basel, Basel, Switzerland}
+\email{rajiv.krishnakumar@quantumbasel.com}
+}
+
+\keywords{Quantum Machine Learning, Time-Series Forecasting, Benchmarking, Quantum Advantage, Pre-Registration.}
+
+\abstract{Quantum-amenability indicators are proposed to judge, before training, whether a dataset suits quantum machine learning, but they are rarely tested as predictors. In a pre-registered study, we test whether four such indicators, each using the training labels, predict how well quantum models forecast time series relative to classical ones. The indicators are computed on 337 configurations from three families: real-world series (GIFT-Eval), chaotic systems (dysts) and synthetic processes. Five quantum models (circuit, kernel and reservoir models, six to ten qubits, simulated exactly) are compared on 186 of them, selected by pre-registered rules, with an equally tuned, broad set of classical models. No indicator predicts the quantum-to-classical error ratio within any family: two are ruled out as useful predictors for chaotic systems, and the largest rank correlation, in real-world data, has the opposite of the expected sign and depends on preprocessing. The kernel indicators rank configurations reliably, but by forecastability, which affects both sides alike and cancels in their ratio. Without error mitigation, on an IonQ Forte Enterprise, device noise rather than inductive bias determined how the quantum models compared with classical ones, largely as a noisy simulation predicted. These results call for validating indicators against measured relative performance before use.}
+
+\onecolumn \maketitle \normalsize \setcounter{footnote}{0} \vfill
+
+% ===========================================================================
+\section{\uppercase{Introduction}}
+\label{sec:introduction}
+
+Time-series forecasting is one of the most frequently proposed applications of near-term quantum machine learning, with variational circuits, quantum kernels and quantum reservoirs all applied to it \cite{ranillacortina2025qnn,fellner2026quantum,dao2026qelm}. The evidence is mixed: careful benchmarks find that tuned classical models usually match or beat the quantum ones \cite{jones2024benchmarking,fellner2026quantum,bowles2024better}, while other studies report quantum gains in particular settings \cite{ahmad2026financial}. Whether quantum models offer an advantage cannot yet be settled directly. At the scales where a quantum model can still be simulated exactly, it is itself a classical algorithm, so it cannot outperform classical computers computationally. It can only differ from classical models in its inductive bias, that is, in which input--output relations it represents and learns easily from limited data \cite{kubler2021inductive,schuld2022advantage,schreiber2023surrogates}. Beyond those scales, the usual near-term models run into problems of their own: their training landscapes flatten into barren plateaus \cite{mcclean2018barren,larocca2025barren}, quantum kernel values concentrate exponentially \cite{thanasilp2024concentration}, and many of the architectures that provably avoid these problems can be simulated classically once some data have been collected from a quantum device \cite{cerezo2023simulability}. Regimes that are both beyond classical simulation and free of these problems are hard to find, and current hardware is in any case too small and too noisy to compare models across many datasets. Knowing in advance which data suit quantum models is therefore a prerequisite for knowing where to look.
+
+Several \emph{quantum-amenability indicators} have been proposed for this purpose. Huang et al.'s model complexity and the generalisation bound built on it compare a quantum and a classical kernel on the training labels \cite{huang2021power}; spectral-bias theory predicts the error of a kernel from its spectrum and the target \cite{canatar2021spectral,canatar2023bandwidth}; and Fourier arguments state structural conditions on the target that a quantum model needs in order to beat a complete set of classical models \cite{mancilla2026fourier}. Such indicators are offered as screens to apply before training. They are, however, rarely tested as predictors. The tests that exist are post hoc or confined to a single dataset or market: the geometric difference did not predict the gains of a quantum kernel across time windows of one stock market \cite{shen2026stock}, a pre-specified profile of label-free complexity measures did not predict the edge of quantum classifiers \cite{pere2026complexity}, and a correlation found after the fact across nine classification datasets is presented by its authors as a hypothesis \cite{kakavand2026qsvm}. To our knowledge, no indicator has been tested for whether it predicts the relative performance of quantum forecasting models across many datasets.
+
+We run such a test, pre-registered. Four indicators that their authors proposed for whether data suit quantum models, and that use the training labels, are computed on the training data of 337 forecasting configurations from GIFT-Eval \cite{aksu2024gifteval}, the dysts chaotic systems \cite{gilpin2021chaos} and controlled synthetic processes. Benchmarks, indicators, code and analysis plan were frozen and registered before any of the compared models was trained. Five quantum models from four families (re-uploading circuits, a projected quantum kernel, a quantum extreme learning machine and a recurrent quantum reservoir; six to ten qubits, simulated exactly) are then compared on 186 configurations with a broad, equally tuned set of 13 classical models covering the quantum models' function classes, and each indicator is rank-correlated, within each family of data, with the log ratio of quantum to classical test error. Runs on an IonQ Forte Enterprise check, on four of the configurations, whether the device reproduces the simulation.
+
+Our contributions are:
+\begin{itemize}
+  \item \emph{A pre-registered test with a negative answer}, across 186 configurations in three families of data, with null results bounded by equivalence criteria fixed in advance. We hypothesised that each indicator predicts relative performance within each family, and none of these twelve pre-registered hypotheses is supported. Two indicators even meet the pre-registered criterion for not usefully predicting relative performance in the chaotic family, the largest of the three. The only sizeable correlation appears in the real-world family. It has the opposite of the expected sign, is not significant after correction for multiple testing and depends on a preprocessing choice.
+  \item \emph{An account of why the indicators fail}, from exploratory analyses that separate the indicators' reliability from their validity and the two sides' errors from their ratio. The kernel indicators rank configurations reliably, but by forecastability: they track how much easily learnable structure a series has, which lowers quantum and classical errors alike and cancels in their ratio. Even for the narrow comparison they refer to, kernel ridge regression with a quantum against a classical kernel, they do not rank the measured differences where the kernels differ. From this we derive recommendations for future indicator studies.
+  \item \emph{A benchmark design for such tests:} configurations with published classical results where they exist, a common input pipeline, quantum models paired with classical twins and a classical reference set covering the quantum models' function classes, all tuned with the same budget. With it we find that the quantum models perform like their classical twins and almost never beat the best published scores.
+  \item \emph{A hardware validation} on a trapped-ion device without error mitigation, which shows that device noise then determines how the quantum models compare with classical ones, largely as a noisy simulation of the device predicts, and that mitigation by debiasing would have taken 6.5 times the device time.
+\end{itemize}
+Section~\ref{sec:related} reviews related work and Section~\ref{sec:metrics} the indicators. Sections~\ref{sec:design}--\ref{sec:analysis} describe the design, data, models and analysis plan, Section~\ref{sec:results} the results, and Section~\ref{sec:discussion} what they mean and where they stop.
+
+% ===========================================================================
+\section{\uppercase{Related Work}}
+\label{sec:related}
+\emph{Quantum models for forecasting.} Among the quantum forecasters proposed so far, four families are common, alongside hybrid designs that combine quantum layers with classical networks \cite{chakraborty2026qtsf,polche2026utility}: variational circuits applied to lag windows, often with data re-uploading \cite{perezsalinas2020reuploading,ranillacortina2025qnn}; quantum recurrent networks such as quantum LSTMs \cite{chen2022qlstm}; quantum kernel methods \cite{huang2021power}; and quantum reservoirs and extreme learning machines, in which a fixed quantum system supplies features for a trained linear readout \cite{fujii2017qrc,mujal2021qrc,hamhoum2025qrc,dao2026qelm}; recurrent reservoirs can either be restarted for every time step or run continuously with mid-circuit measurements and feedback \cite{murauer2025feedback}. Where they have been compared with carefully tuned classical models, the classical models usually come out ahead: on several real-world datasets the best classical models beat the best quantum ones \cite{jones2024benchmarking}, and across 27 tasks from three chaotic systems variational models struggle to match simple classical models of comparable complexity \cite{fellner2026quantum}. Other recent studies scan many circuit configurations on a single financial series \cite{waller2026largescale}, compare quantum hybrids with deep forecasting models \cite{chakraborty2026qtsf}, or measure the memory capacity of quantum recurrent networks \cite{viqueira2026capacity}; one reports quantum gains in particular settings and attributes them to data structure and circuit design being well aligned \cite{ahmad2026financial}. Beyond forecasting, a quantum classification head on the embeddings of a time-series foundation model has outperformed a larger classical network on identical inputs \cite{kim2026scaling}. None of them measures that alignment before training.
+
+\emph{Indicators and how they have been used.} Besides the four indicators we test (Section~\ref{sec:metrics}), candidates include the label-free geometric difference \cite{huang2021power}, kernel concentration \cite{thanasilp2024concentration}, kernel--target alignment and spectral summaries \cite{cristianini2001kta,tanner2026review}, the effective dimension \cite{abbas2021power} and, for reservoirs, the information processing capacity, whose total turns out to correlate poorly with performance on specific tasks \cite{hulser2022ipc}. In practice these quantities are mostly reported rather than tested. Benchmarks of quantum kernels compute the geometric difference without asking whether it predicts the quantum--classical gap across datasets \cite{egginger2024hyperparameter}, or leave its role to future work \cite{schnabel2025scrutiny}; a recent clinical benchmark reports it, descriptively, to explain a null result \cite{siraj2026matched}; and in forecasting it has been tracked against the size of the training set on a single energy dataset \cite{polche2026utility}. A recent controlled benchmark explicitly calls for a data-dependent measure that predicts, before training, whether quantum models can help, but tests none \cite{purba2026structure}. The few predictive tests, all post hoc or confined to a single dataset, are discussed in the introduction; ours is designed to be neither.
+
+% ===========================================================================
+\section{\uppercase{Quantum-Amenability Indicators}}
+\label{sec:metrics}
+About twenty indicators have been proposed, but each family of our data offers only 20 to 59 independent sources, so testing many would leave little statistical power. We therefore pre-register four, chosen by two criteria: their authors proposed them for judging whether data admit a quantum advantage, and they use the training labels, since a supervised forecasting task always has them. All four are computed on training windows only, before any of the compared models is trained, and all are oriented so that positive values favour the quantum side\supp{ (definitions, settings and checks in full in Section~\ref{S-sec:s-indicators})}.
+
+We call them P1 to P4. They form two pairs, each resting on a different theory of when a quantum model should have an edge:
+\begin{itemize}
+  \item \textbf{P1}, the \emph{kernel bound ratio} \cite{huang2021power}, compares upper bounds on the prediction error of kernel ridge regression with a quantum and with classical kernels, evaluated on the training labels.
+  \item \textbf{P2}, the \emph{spectral-bias error ratio} \cite{canatar2021spectral}, compares the typical errors that spectral-bias theory predicts for the same kernels.
+  \item \textbf{P3}, the \emph{interaction gain beyond pairs} \cite{mancilla2026fourier}, measures structure in the target that involves more than two inputs at once, which a quantum model needs in order to beat a complete set of classical models.
+  \item \textbf{P4}, the \emph{Fourier-over-trees gain} \cite{mancilla2026fourier}, measures frequency structure that gradient-boosted trees cannot resolve, a second such condition.
+\end{itemize}
+P1 and P2 are kernel indicators, P3 and P4 structure indicators. Below we sketch each theory and the quantity it leads to.
+
+\emph{A common view of P1 and P2.} The two kernel indicators compare a quantum and a classical kernel through the same decomposition. Let a configuration have $N$ training windows (at most 2{,}000, the subsample also used by the kernel models), with standardised targets $Y\in\mathbb{R}^{N\times H}$ for $H$ forecast steps. Let $K$ be a kernel's $N\times N$ matrix on these windows, normalised to trace $N$, with eigenvalues $\mu_1\ge\mu_2\ge\dots\ge0$ and orthonormal eigenvectors $u_k$, the kernel's modes. The target's power on mode $k$ is $\|c_k\|^2$, where $c_k=Y^{\top}u_k\in\mathbb{R}^H$ and $\|\cdot\|$ is the Euclidean norm. Kernel ridge regression with regularisation $\lambda$ reproduces the fraction
+\begin{equation}
+  \frac{\mu_k}{\mu_k+\lambda}
+\end{equation}
+of each mode. Modes with large eigenvalues are therefore learned easily, with small weights. Modes with small eigenvalues are harder: fitting them requires large weights, which the regulariser holds back, and which, where they are used anyway, amplify noise when the model is applied to new inputs. A kernel therefore generalises well when the target's power lies on its high-eigenvalue modes, a property known as task--model alignment \cite{canatar2021spectral}. Both indicators compare the projected quantum kernel of M2 (Section~\ref{sec:quantum}), $K_Q$, with classical linear and Gaussian kernels, $K_C$, on the same inputs; on each side the kernel's bandwidth and $\lambda$ are chosen to minimise the quantity in question. They differ in how they summarise the alignment.
+
+\emph{P1} compares the two kernels' upper bounds on the prediction error of kernel ridge regression, using Huang et al.'s bound up to constants, extended to $H$ outputs \cite{huang2021power}:
+\begin{equation}
+  \mathrm{P1}=\log\frac{\min B(K_C)}{\min B(K_Q)},\qquad B=\sqrt{\frac{r}{NH}}+\sqrt{\frac{s}{NH}},
+\end{equation}
+\begin{equation}
+  r=\sum_k\frac{\lambda^2\|c_k\|^2}{(\mu_k+\lambda)^2},\qquad s=\sum_k\frac{\mu_k\|c_k\|^2}{(\mu_k+\lambda)^2}.
+\end{equation}
+The first term of the bound is the training residual; the second contains the model complexity $s$, the squared norm of the fitted weights, which tends to $\sum_k\|c_k\|^2/\mu_k$ as $\lambda\to0$: target power on low-eigenvalue modes makes a kernel complex and its bound loose. Each minimum runs over that side's candidate kernels and $\lambda$; as Huang et al.\ recommend, $\lambda$ thus minimises $B$ on the training data\supp{ (over a grid extended for forecasting data, Section~\ref{S-sec:s-indicators})}.
+
+\emph{P2} replaces the worst-case bound by a prediction of the typical test error, which statistical-mechanics theory derives from the spectrum, the target's power and the number $p$ of training samples \cite{bordelon2020spectrum,canatar2021spectral}:
+\begin{equation}
+  E_g(p)=\frac{1}{1-\gamma}\sum_k v_k^2\Bigl(\frac{\kappa}{p\,\eta_k+\kappa}\Bigr)^{2},
+\end{equation}
+with $\eta_k=\mu_k/N$ and $v_k^2=\|c_k\|^2/(NH)$. Mode $k$ is learned to the fraction $p\eta_k/(p\eta_k+\kappa)$, where the effective regularisation $\kappa$, the solution of $\kappa=\lambda+\kappa\sum_k\eta_k/(p\eta_k+\kappa)$, adds the implicit regularisation of finite data to $\lambda$, and the factor $1/(1-\gamma)$, with $\gamma=\sum_k p\eta_k^2/(p\eta_k+\kappa)^2$, accounts for the variance of fitting with $p$ samples. P2 averages the log ratio of the two sides' predicted errors, each minimised over its candidate kernels and $\lambda$, over three training sizes small enough for a spectrum estimated from $N$ windows to be reliable:
+\begin{equation}
+  \mathrm{P2}=\frac{1}{3}\sum_{p\in\{N/32,\,N/16,\,N/8\}}\log\frac{\min E_g(p;K_C)}{\min E_g(p;K_Q)}.
+\end{equation}\supp{ A check of these settings is reported in Section~\ref{S-sec:s-indicators}.}
+
+The indicator most often taken from Huang et al.'s framework is a third one, the geometric difference \cite{huang2021power},
+\begin{equation}
+  g_{CQ}=\bigl\|\sqrt{K_Q}\,K_C^{-1}\sqrt{K_Q}\bigr\|_\infty^{1/2},\qquad s_C\le g_{CQ}^2\,s_Q ,
+\end{equation}
+where $\|\cdot\|_\infty$ is the spectral norm and $s_C$, $s_Q$ are the two kernels' complexities in the limit $\lambda\to0$.
+It bounds the ratio of the two kernels' complexities over \emph{all} possible labellings of the inputs, and its value is set by the worst-case labelling, which in general is not the one of the task at hand. A large geometric difference therefore only says that some labelling could favour the quantum kernel, not that the actual targets do. For a labelled task it does not make sense to use it: it would answer the question for the wrong labels, whereas the label-aware ratio that P1 evaluates answers it for the right ones. We therefore do not compute the geometric difference.
+
+\emph{P3 and P4} come from a different argument. Angle-encoded circuits are Fourier series in their inputs \cite{schuld2021fourier}, and the conditions under which such a model can beat a complete set of classical models have been derived from this view: the target must contain structure that neither a pairwise Fourier model nor gradient-boosted trees can capture \cite{mancilla2026fourier}. P3, the \emph{interaction gain beyond pairs}, measures the first condition by comparing two Fourier models: a pairwise model, with a trained-frequency Fourier series for each input and each pair of inputs, and a tensor-product model containing all products of per-input harmonics, i.e.\ interactions of every order, with integer frequencies in the encoded angles $\phi_j$ (Section~\ref{sec:quantum}), the frequencies a re-uploading circuit can reach. P4, the \emph{Fourier-over-trees gain}, measures the second by comparing gradient-boosted trees (LightGBM) with the better of the two Fourier models:
+\begin{equation}
+  \mathrm{P3}=\log\frac{\mathrm{MSE}_{\mathrm{pair}}}{\mathrm{MSE}_{\mathrm{tensor}}},
+\end{equation}
+\begin{equation}
+  \mathrm{P4}=\log\frac{\mathrm{MSE}_{\mathrm{trees}}}{\min(\mathrm{MSE}_{\mathrm{pair}},\,\mathrm{MSE}_{\mathrm{tensor}})}.
+\end{equation}
+Here $\mathrm{MSE}$ denotes a model's mean squared error on the standardised targets, averaged over the $H$ steps, from blocked 5-fold cross-validation on the training windows, with each model tuned by 24 random-search trials. Their source states \emph{necessary} conditions, so using them as graded indicators is our extension; we therefore also examine the one-sided pattern a necessary condition implies.
+
+To separate what the indicators measure from how hard a configuration simply is, we record controls for forecastability: the series features used by GIFT-Eval, catch22 \cite{lubba2019catch22}, the largest Lyapunov exponent for chaotic systems and the gap between the best classical model and the optimal forecast for synthetic processes.
+
+% ===========================================================================
+\section{\uppercase{Study Design}}
+\label{sec:design}
+\begin{figure*}[t]
+\centering
+\includegraphics[width=\textwidth]{fig_pipeline.pdf}
+\caption{Study design. Benchmarks (Step 1) and indicators (Step 2) were completed and frozen, together with the analysis plan and all code, before any of the compared models was trained (Step 3). The outcome compares the best quantum model with the best of a broad, equally tuned set of classical models on the test windows; each indicator is tested for a rank correlation with it within each family.}
+\label{fig:pipeline}
+\end{figure*}
+The design has one aim: that nothing learned from the quantum models can influence what is tested or how. The study therefore proceeds in three strictly ordered steps (Figure~\ref{fig:pipeline}). First we assembled the benchmarks, then computed the indicators on training data only, and only then trained and evaluated the models. Before the third step, the benchmarks, indicators, code and analysis plan were frozen at a tagged commit (\texttt{prereg-frozen}, 21 November 2026) and registered on the Open Science Framework the same day\footnote{\raggedright Anonymised link for review: \url{https://osf.io/3xnpf/overview?view_only=da5a1ac481224fa79850adbf93b85a98}}. The code of the third step refuses to run without the tag and records with every result that no frozen file has changed, and test windows are never used before it.
+
+The unit of analysis is a \emph{configuration}: a dataset at a fixed frequency and horizon, a dynamical system at a fixed noise level, or a stochastic process at a fixed setting. Configurations form three families that differ in kind---real-world, chaotic and synthetic---which are analysed separately: an indicator might work in one kind of data but not another, and pooling them could create a correlation that holds within none.
+
+% ===========================================================================
+\section{\uppercase{Data and Input Pipeline}}
+\label{sec:benchmarks}
+\label{sec:pipeline}
+Testing an indicator as a predictor needs many configurations that differ in the properties the indicators are meant to detect, each with strong classical results to compare against. We draw them from three sources chosen to span real, chaotic and controlled data, each with published or computable classical results\supp{ (inclusion criteria, data checks and exclusions in Section~\ref{S-sec:s-data})}.
+
+\emph{GIFT-Eval} \cite{aksu2024gifteval}\footnote{\url{https://github.com/SalesforceAIResearch/gift-eval}} supplies real-world series from seven domains at ten sampling frequencies, with a public leaderboard of 17 classical models. We use its 55 short-term configurations, with horizons of 6 to 60 steps.
+
+\emph{dysts} \cite{gilpin2021chaos}\footnote{\url{https://github.com/williamgilpin/dysts}} supplies 131 chaotic systems with known equations, sampled at 15 points per dominant period, with a 150-point fitting window, a 30-step horizon and published results for 16 classical models. Each system enters twice, noise-free and with observational noise of 20\% of the signal; because the published noisy results cannot be matched to the released data, we recreated the noisy setting and reran the 16 published models on it\supp{ (data checks in Section~\ref{S-sec:s-data})}.
+
+\emph{Synthetic processes} let one property vary at a time between these extremes: 20 settings of nine stochastic processes (autoregressive, regime-switching, threshold, GARCH, long-memory, sinusoids with noise, random walk and white noise), spanning predictability, nonlinearity, memory and noise, each with a known optimal forecast.
+
+The indicators were computed on all 337 configurations. The models were run on 188 of them: the 50 GIFT-Eval configurations with at least 20 test windows, all 20 synthetic settings and, in both variants, the 59 dysts systems that show learnable structure at the benchmark's horizon on their training data\supp{ (selection rule in Section~\ref{S-sec:s-data})}.\footnote{Two real-world configurations, car parts (monthly) and COVID deaths (daily), were excluded after the run because of a flaw in normalising series that are constant during training. More details are in the \href{https://osf.io/3xnpf/overview?view_only=da5a1ac481224fa79850adbf93b85a98}{OSF registration}.} Configurations that share a source are not independent: the two variants of a dysts system come from the same equations, and a GIFT-Eval dataset can enter at several sampling frequencies. The analysis therefore treats each source as one unit, which gives 20 synthetic settings, 59 chaotic systems and, after the exclusion, 26 real-world source datasets.
+
+Every model sees the same inputs, chosen to resemble what a practitioner would use. Each forecast receives six lag values: the seasonal lags relevant to the dataset's use case, such as the same hour a day and a week earlier for hourly data, completed with the most recent observations. Inputs and targets are standardised by the mean and standard deviation of the recent history before the forecast origin, as modern forecasting models do; the standard deviation is floored at $c=0.3$ times that of the series' training portion, so that nearly constant histories do not produce extreme values. All trainable models forecast the whole horizon directly through one multi-output readout, and each is trained once per configuration on up to 5{,}000 windows pooled across its series. Hyperparameters are tuned on each benchmark's own validation windows, and accuracy is measured by the mean absolute scaled error (MASE) \cite{hyndman2006mase} on the test windows.
+
+% ===========================================================================
+\section{\uppercase{Quantum Models and Classical References}}
+\label{sec:quantum}
+We include one quantum model from each of four widely studied families, so that the test concerns quantum forecasting in general rather than a single architecture: a trained variational circuit, a quantum kernel method, a memoryless fixed circuit and a recurrent quantum reservoir. All encode the six inputs as rotation angles $\phi_j=c\cdot2\arctan z_j$, with a bandwidth $c$ that is tuned because input scaling governs both concentration and generalisation \cite{canatar2023bandwidth}. Two-qubit interactions are $ZZ$ rotations, native to trapped-ion hardware, and the circuits are read out through the six single-qubit expectations $\langle X_j\rangle$ and the 15 correlators $\langle X_jX_k\rangle$, followed by a linear map to all forecast steps. The readout basis matters: in the $Z$ basis a final layer of $ZZ$ gates would commute with every measured observable and have no effect.
+The four models differ in what is trained and in how the inputs are processed:
+\begin{itemize}
+  \item \textbf{M1}, a \emph{re-uploading variational circuit} \cite{perezsalinas2020reuploading}, is the most flexible: its circuit and readout are trained jointly, with one to three layers (more layers reach higher frequencies but are harder to train), trainable encoding frequencies \cite{jaderberg2024frequencies} and a tuned coupling graph. A second variant adds data-dependent $ZZ$ rotations to the encoding, so that joint frequencies of two inputs enter the circuit directly.
+  \item \textbf{M2}, a \emph{projected quantum kernel} \cite{huang2021power}, is the model behind P1 and P2: a fixed encoding circuit, a Gaussian kernel on the qubits' single-qubit expectations and closed-form kernel ridge regression. If the kernel indicators predict anything, they should predict how M2 fares.
+  \item \textbf{M3}, a \emph{quantum extreme learning machine} \cite{dao2026qelm}, replaces training by a fixed random circuit of one to three layers and trains only a ridge readout. Its coupling strength is tuned, because strongly scrambling circuits make readouts concentrate and lose their dependence on the input \cite{xiong2025qelm}.
+  \item \textbf{M4}, a \emph{recurrent quantum reservoir} \cite{fujii2017qrc,mujal2021qrc}, processes the lags as a sequence: they are injected one at a time, oldest first, onto fresh qubits coupled to a four-qubit memory, and the readout sees only the memory, so the forecast depends on what the memory retains.
+\end{itemize}
+The comparison is only as meaningful as the classical side. A claim of quantum advantage should be tested against classical models that cover the function classes the quantum models can represent \cite{mancilla2026fourier}. Our classical reference $\mathrm{C}_{\mathrm{cap}}$ is therefore the best of 13 models given the same inputs, windows and tuning budget. It contains the statistical baselines Seasonal Naive, AutoETS and AutoARIMA; a linear model; additive and pairwise Fourier models; a tensor Fourier model with exactly M1's frequency spectrum, i.e.\ a classical surrogate of M1's function class \cite{schreiber2023surrogates,mittal2025dequantization}; random Fourier features \cite{sweke2025rff}; gradient-boosted trees \cite{ke2017lightgbm}; and, for each quantum model, a classical \emph{twin} with the same kind of feature map and the same readout width: a small neural network for M1, Gaussian kernel ridge regression for M2, random nonlinear features for M3 and an echo state network for M4. Each twin is also run on exactly the quantum model's inputs. Two kinds of comparison follow: against the whole set, which asks whether a quantum model beats what a practitioner could reasonably use, and against its twin, which asks whether the circuit adds anything beyond its architecture. Since every model is simulated exactly, the two sides can differ only in their inductive bias. A second, external reference, $\mathrm{C}_{\mathrm{best}}$, is the best published classical score for each configuration (for the synthetic processes, which have none, the best of the statistical models). Every trainable model receives 24 random-search trials scored on the validation windows\supp{ (grids in Section~\ref{S-sec:s-models})}.
+
+To check whether a real device reproduces the simulation, the per-qubit M1 and M3, trained in simulation, are also run on an IonQ Forte Enterprise (\texttt{forte-enterprise-1}, 36 trapped-ion qubits) for six configurations from both ends of the indicators' ordering (four could be run, Section~\ref{sec:hw-results}), using each model's best setting with at most 30 two-qubit gates. Before any device time was used, the identical circuits had to reproduce exact simulation on IonQ's ideal simulator, and the hardware forecasts are compared with both exact simulation and a noisy simulation using IonQ's noise model of the device\supp{ (protocol and device-time rules in Section~\ref{S-sec:s-hardware})}.
+
+% ===========================================================================
+\section{\uppercase{Outcome and Statistical Analysis}}
+\label{sec:analysis}
+With indicators, data and models fixed, two things remain to be defined: what an indicator should predict, and how a prediction is judged.
+
+\emph{Outcome.} Correlating an indicator with the quantum models' error alone would mostly measure how hard a configuration is, since hard series are hard for every model. The outcome is therefore relative: for configuration $c$,
+\begin{equation}
+  \Delta_c=\log\frac{\mathrm{MASE}^{\mathrm{Q}}_c}{\mathrm{MASE}^{\mathrm{C}}_c},
+\end{equation}
+where Q is the quantum model and C the model of $\mathrm{C}_{\mathrm{cap}}$ with the lowest validation error. Negative values mean that the quantum side forecasts the test windows better.
+
+\emph{Hypotheses.} For each family and indicator we test whether Spearman's rank correlation between the indicator and $\Delta_c$ is non-zero, twelve hypotheses in all. The expected sign is negative: since high indicator values favour the quantum side, configurations with higher values should have lower $\Delta_c$, that is, a smaller quantum error relative to the classical one. The hypotheses concern this ordering, not whether quantum models win: if $\Delta_c$ fell from 0.2 to 0.1 as an indicator rose, this would count in the indicator's favour even though the classical side stays better. Tests are two-sided, and a significant correlation with the opposite sign counts as contradicting an indicator's rationale.
+
+\emph{Inference.} 95\% intervals come from a bootstrap that resamples whole sources, the independent units defined in Section~\ref{sec:benchmarks}, and $p$-values are Holm-corrected over the four indicators within each family. Because the plan was fixed in advance, a null result is informative, and we fixed in advance how to read one: an indicator whose interval lies entirely inside $\pm0.3$ is reported as not usefully predicting $\Delta_c$ \cite{lakens2018equivalence}. The bound has a practical meaning: an indicator with $\rho=0.3$ would pick the true top fifth of configurations a third of the time, against a fifth by chance. Otherwise a non-significant result is inconclusive; with 20 configurations, the synthetic family can only detect strong correlations. Partial correlations, controlling for forecastability, accompany each test.
+
+\emph{Secondary analyses}, also fixed in advance, ask where the result comes from and how robust it is. To locate it, we repeat the test with all families combined, compute $\Delta$ for each quantum model on its own and against its classical twin, compare the quantum side with $\mathrm{C}_{\mathrm{best}}$, examine which side's error drives $\Delta_c$, and check for the one-sided pattern that P3 and P4 imply as necessary conditions. To test its robustness, we vary how the best model on each side is selected, the normalisation floor ($c=0.1$ and $0.5$) and the definition of P3. Finally, diagnostics check whether the caps on circuit depth and on the number of training epochs limit the models\supp{ (full plan in Section~\ref{S-sec:s-plan})}.
+
+% ===========================================================================
+\section{\uppercase{Results}}
+\label{sec:results}
+We first report the confirmatory tests and the registered secondary analyses, and then the exploratory analyses that ask why the indicators fail.
+
+\subsection{Confirmatory Tests}
+\label{sec:confirmatory}
+\begin{figure}[t]
+\centering
+\includegraphics[width=\columnwidth]{fig_forest.pdf}
+\caption{Confirmatory tests: rank correlation of each indicator with $\Delta_c$ within each family (186 configurations), with 95\% cluster-bootstrap intervals. Shaded: the pre-registered null region $|\rho|<0.3$. Triangles and diamonds: point estimates with the indicators recomputed at the normalisation floors $c=0.1$ and $0.5$. Negative values (arrow) mean that quantum models do relatively better where the indicator is high, the expected direction.}
+\label{fig:forest}
+\end{figure}
+\begin{table}[h]
+\caption{Confirmatory tests: Spearman's $\rho$ between indicator and $\Delta_c$ within each family, 95\% cluster-bootstrap interval, Holm-adjusted $p$ (within family), partial $\rho$ (controls) and verdict (incon.\ = inconclusive). Null: interval inside $(-0.3,0.3)$. Expected sign: negative. Configurations (clusters): synthetic 20 (20), chaotic 118 (59), real-world 48 (26).}\label{tab:confirmatory}
+\centering\footnotesize\setlength{\tabcolsep}{2.5pt}
+\begin{tabular}{llrrrl}
+  \toprule
+  Family & & $\rho$ [95\% CI] & $p_{\mathrm{Holm}}$ & partial & verdict \\
+  \midrule
+  Synthetic & P1 & $-0.03$ [$-0.41$, $0.35$] & 1.00 & $0.13$ & incon. \\
+  & P2 & $-0.05$ [$-0.50$, $0.39$] & 1.00 & $0.09$ & incon. \\
+  & P3 & $0.16$ [$-0.39$, $0.63$] & 1.00 & $0.19$ & incon. \\
+  & P4 & $0.01$ [$-0.44$, $0.49$] & 1.00 & $-0.01$ & incon. \\
+  \midrule
+  Chaotic & P1 & $-0.05$ [$-0.27$, $0.17$] & 1.00 & $0.07$ & \textbf{null} \\
+  & P2 & $-0.14$ [$-0.35$, $0.08$] & 0.70 & $0.08$ & incon. \\
+  & P3 & $0.00$ [$-0.20$, $0.21$] & 1.00 & $0.00$ & \textbf{null} \\
+  & P4 & $0.14$ [$-0.07$, $0.33$] & 0.70 & $-0.05$ & incon. \\
+  \midrule
+  Real & P1 & $-0.08$ [$-0.41$, $0.28$] & 1.00 & $-0.04$ & incon. \\
+  & P2 & $-0.14$ [$-0.42$, $0.15$] & 1.00 & $-0.02$ & incon. \\
+  & P3 & $0.37$ [$0.05$, $0.61$] & 0.12 & $0.39$ & incon. \\
+  & P4 & $0.10$ [$-0.22$, $0.44$] & 1.00 & $0.15$ & incon. \\
+  \bottomrule
+\end{tabular}
+\end{table}
+None of the twelve hypotheses is supported (Figure~\ref{fig:forest}, Table~\ref{tab:confirmatory}). No indicator correlates significantly with $\Delta_c$ in the expected direction in any family, after Holm correction over the four indicators. In the chaotic family, the largest, P1 and P3 meet the pre-registered criterion for not usefully predicting relative performance; all other results are inconclusive. The largest correlation, P3 in the real-world family, has the opposite of the expected sign and is not significant after Holm correction. In particular, the two kernel indicators, which were proposed specifically to judge whether data admit a quantum advantage, do not rank configurations by relative quantum performance in any family.
+
+\subsection{Secondary Analyses}
+\label{sec:secondary}
+The combined test across families confirms the picture: no indicator is significant (all Holm-adjusted $p\ge0.45$).
+
+\emph{How the two sides compare.} The quantum side is mostly slightly worse, with median $\Delta_c$ of 0.014 (synthetic), 0.091 (chaotic) and 0.037 (real-world), that is about 1\%, 9\% and 4\% higher error, and it wins on 30\%, 35\% and 19\% of configurations. Each quantum model performs much like its classical twin on identical inputs. Against the best published scores the picture is starker: the quantum side never wins on the real-world configurations, and of its 56 wins against $\mathrm{C}_{\mathrm{cap}}$ only 13 remain. Quantum wins in this study are thus wins over an equally informed and equally tuned classical set, not over the state of the art.
+
+\emph{Why the outcome is hard to predict.} One property of the data explains much of what follows. The two sides' errors are strongly correlated across configurations: series that are hard for one side are hard for the other. As a result, $\Delta_c$ is a small difference of two large quantities; the variance of each side's log error is 2 (synthetic), 4 (chaotic) and 14 (real-world) times that of $\Delta_c$. P3 and P4 also fail to behave like necessary conditions: quantum wins are no more frequent above their family median than below it, and for real-world P3 they are rarer (8\% against 29\%).
+
+\emph{Robustness.} The conclusions do not depend on how the best model on each side is chosen. Selecting each side only among models not tuned on the validation windows changes nothing; selecting them on the test windows, which removes selection noise but is not possible in practice, makes P2's correlation in the chaotic family more clearly negative ($-0.23$ [$-0.41$, $-0.03$]) without changing the overall picture. Nor do they depend on how the series are normalised. Recomputed with normalisation floors of 0.1 and 0.5 instead of 0.3, the indicators rank configurations almost identically in the chaotic and synthetic families and somewhat differently in the real-world family, where many series have flat stretches. The verdicts stay the same, with one exception that deserves mention: the opposite-sign correlation of real-world P3 becomes significant at $c=0.5$ ($p=0.038$), but weakens to $0.20$ at $c=0.1$ and to $0.17$ with a variant of P3. The correlation thus keeps its sign throughout, but how strong it is depends on how the series are preprocessed.
+
+\emph{Diagnostics.} The largest circuit depth is chosen on fewer than half of the configurations and few training runs reach the epoch cap, so neither cap limits the models. The readout features of the two reservoirs, however, vary little from one input window to the next: their standard deviation across windows has a median of 0.10 for M3 and 0.019 for M4, on a scale from $-1$ to $1$. This is concentration, the tendency of quantum readouts to take nearly the same value whatever the input \cite{thanasilp2024concentration,xiong2025qelm}. It forces a model to rely on small differences between features, which measurement and device noise easily mask.
+
+\subsection{Hardware Validation}
+\label{sec:hw-results}
+The device time allocated to the study was in November 2026. The device was unavailable from 1 to 20 November, and when our runs took place (25 to 28 November), the vendor reported two-qubit gate performance below its target level; the runs were made on the device in this state. A probe of the device showed that IonQ's built-in debiasing would take 6.5 times the device time per circuit, more than our pre-registered rule allowed, so all circuits ran without error mitigation, at 1{,}000 shots. The available device time, about two hours, covered the four real-world configurations with 30 windows for both models (240 circuits); the two synthetic configurations, last in the pre-registered order, could not be run\supp{ (Section~\ref{S-sec:s-hardware})}. With 1{,}000 shots, the statistical error of a single readout feature is already of order 0.03, comparable to the spread of the reservoirs' features (Section~\ref{sec:secondary}); on the device, the features deviated from exact simulation by 0.048 (root mean square), slightly less than in the noisy simulation (0.056). Under the device's noise model, M1's forecasts change little except at the full 30 two-qubit gates, whereas M3's degrade by 15\% to several-fold: where its readout has large weights, these amplify the noise in its concentrated features. The device behaves alike: M1's error rises by a median of 8\% (at most 30\%), whereas M3's changes from a 5\% improvement to a five-fold increase. Across the eight configuration--model pairs, $\Delta$ on the device does not rank the pairs like the exact simulation (Spearman 0.00) but much like the noisy simulation (0.83); with eight pairs, these agreements are descriptive. Without error mitigation, how a quantum model compares with classical ones on the device is thus set by noise rather than by its inductive bias: the simulated outcomes describe what the models could do, not what this hardware delivers, and a noise model of the device anticipates most of the difference. Debiasing reduced the feature error in the probe (from 0.053 to 0.040), but at 6.5 times the device time per circuit, and whether it would restore the simulated ranking remains open.
+
+\subsection{Exploratory Analyses}
+\label{sec:exploratory}
+The confirmatory tests say that the indicators fail; the following analyses, added afterwards and changing no registered verdict, ask why\supp{ (details, and a check of circuit depth, in Section~\ref{S-sec:s-exploratory})}.
+
+\emph{Are the indicators too noisy?} No, at least not P1 and P2. Recomputed on two disjoint halves of each configuration's training windows, they rank configurations almost identically (split-half rank correlations of 0.82--0.97 outside the chaotic family, 0.59 and 0.80 within it). P4 is moderately reliable and P3 the least (down to 0.37 in the real-world family).
+
+\emph{What do P1 and P2 track instead?} In every family they correlate with the predictability of the series, as measured by control features such as entropy and spectral concentration, and with how little the best classical model gains over the mean forecast. They move both sides' errors in the same direction. In this regime they act as proxies for forecastability, how much easily learnable structure a configuration has, rather than for relative quantum performance.
+
+\emph{Do they at least predict the comparison they define?} Mathematically, P1 and P2 compare kernel ridge regression with a quantum and with classical kernels, and the closest measured counterpart is M2 against its Gaussian-kernel twin on identical inputs. Where the indicators are close to zero, in the synthetic and real-world families, the two kernels indeed perform almost identically (median difference 0.1--0.3\%), so the indicators correctly say that the quantum kernel makes no difference there. But in the chaotic family, where the kernels do differ (median 4\%), neither indicator ranks the differences ($\rho$ of 0.01 and 0.04). Agreement is not guaranteed, however: the indicators evaluate kernel ridge regression on training windows, P2 at small training sizes, whereas the comparison is between tuned models on test windows.
+
+\emph{Leads for future work.} Two patterns run against the indicators' rationale. The opposite-sign correlation of P3 in the real-world family holds for every quantum model and when any single dataset is left out, and the difference lies on the quantum side. In the chaotic family, P4 correlates with how much the classical models gain over the mean ($-0.53$) and with the $\Delta$ of the fixed reservoirs. Both suggest that where structure is easy to learn, models that adapt to it pull ahead of these quantum models. We offer them as hypotheses, not findings.
+
+% ===========================================================================
+\section{\uppercase{Discussion}}
+\label{sec:discussion}
+\emph{What the indicators measure.} The central lesson is that an indicator of a configuration's difficulty cannot predict a ratio of errors, because difficulty affects both sides alike and cancels. The kernel indicators are of this kind: reliable, but tracking forecastability, as label-free complexity measures were found to do for quantum classifiers \cite{pere2026complexity}. They describe their own narrow comparison correctly where the quantum kernel makes no difference, but not where it does, and the step from that comparison to a broad comparison of quantum and classical models is not supported by our data. P3 is noisy and sensitive to preprocessing, P4 tracks difficulty too, and neither behaves like the necessary condition it is derived from. A useful indicator would have to respond to what separates quantum from classical models on a configuration, not to what makes it hard for both.
+
+\emph{What $\Delta_c$ does and does not measure.} Our outcome compares inductive biases under equal information in a regime that can be simulated exactly. It says nothing about a computational advantage, which cannot exist there, and quantum wins over $\mathrm{C}_{\mathrm{cap}}$ are not wins over the state of the art. It also depends on the models on both sides, so the null result applies to the model families studied here; they are, however, those of current quantum forecasting proposals.
+
+\emph{Is the comparison fair?} The twins match each quantum model's architecture and readout width, not its capacity, and the classical set covers their function classes. Two asymmetries favour the classical side: the best of 13 classical models is compared with the best of five quantum models, and the statistical baselines see each series' full history rather than six lags. Both shift the level of $\Delta_c$ rather than its ranking across configurations, which is what the indicators are tested on. Within the tested range, capacity does not appear to hold the quantum models back: a second layer of M1 helps, a third does not, and the caps rarely bind.
+
+\emph{Labels and label-aware complexity.} One methodological point applies beyond this study. Whenever a task comes with labels, an indicator of whether a quantum model suits it should be evaluated on those labels: a label-free quantity can only say what some task could favour, not what this one does. A common example is Huang et al.'s framework, in which the label-free geometric difference bounds the label-aware model complexity $s$ over all labellings; once labels are available, $s$ itself, not its worst-case bound, is the relevant quantity.
+
+\emph{Scope.} In the chaotic family, restricted to systems with learnable structure (which can weaken correlations but not create them), our intervals rule out correlations of $|\rho|\ge0.3$ for P1 and P3 and leave only weak ones possible for the other two; in the smaller families they are wider, so ``not supported'' there means ``not shown to be useful''. We tested four indicators. Others, such as kernel concentration, the effective dimension or reservoir capacities, either need trained quantum models, ignore the labels or characterise models rather than data, and remain to be tested. Nor do results at six to ten qubits necessarily extrapolate, because more qubits cut both ways. They widen the frequencies a circuit can reach and, beyond about 20 qubits, take models out of exact classical simulation, where a computational advantage becomes possible and only hardware can test it. But they also make kernel values concentrate unless the encoding bandwidth shrinks, and training landscapes flatten into barren plateaus \cite{thanasilp2024concentration,larocca2025barren}, which can outweigh what the extra capacity offers\supp{ (Section~\ref{S-sec:s-discussion})}.
+
+\emph{Recommendations.} If indicators are to guide where quantum models are tried, they need to be tested the way any predictor is. Four practices follow from this study:
+\begin{enumerate}
+  \item Validate an indicator against measured relative performance across many configurations, within kinds of data, before using it to select applications; a theoretical link to one model class does not transfer by itself.
+  \item Report an indicator's reliability and its validity separately, since one does not imply the other.
+  \item Decompose the outcome into each side's error and control for forecastability.
+  \item Use the labels whenever they are available, and fix indicators, outcome and analysis before any model is trained.
+\end{enumerate}
+
+% ===========================================================================
+\section{\uppercase{Conclusions}}
+\label{sec:conclusion}
+We tested, before training any of the compared models, whether four published quantum-amenability indicators predict the relative performance of quantum forecasting models, and they do not. In the regime studied here, exact simulation at six to ten qubits with models compared against equally informed and equally tuned classical sets, the indicators either rank configurations by a property unrelated to the quantum--classical difference or rank them unreliably. The kernel indicators fail even though they measure what they define correctly: they say, accurately, that a quantum kernel makes little difference where it makes little difference, but they do not rank where it makes more. Their link to a broad comparison of quantum and classical models, which is how such indicators are used, does not hold in our data. On a trapped-ion device without error mitigation, noise rather than inductive bias determined how the quantum models compared with classical ones, largely as a noisy simulation of the device had predicted.
+
+These results bound, rather than settle, the question. They concern four indicators, five quantum models and the exactly simulable regime. Indicators that pass a test like ours would make it possible to choose where to look for quantum advantage; until then, the choice of applications for quantum forecasting rests on measured performance, not on indicators.
+
+We see three directions. First, indicators could target the difference between the two sides rather than difficulty, for instance by comparing a quantum model with its classical twin on the training labels, or by measuring structure after controlling for forecastability. Second, the two leads found here, the opposite-sign association of P3 in real-world data and the link between P4 and how much adaptive models gain on easily learnable structure, could be tested prospectively in a new pre-registered study. Third, the question matters most beyond exact simulation, where a computational advantage becomes possible, and there it requires hardware and hence indicators that account for device noise. Whether noise decides the comparison on other platforms, such as superconducting devices, as it did on ours remains to be tested.
+
+
+
+\section*{\uppercase{Acknowledgements}}
+\emph{Use of AI tools.} The author used Claude Opus 5.5 (Anthropic), a large language model, as a research assistant throughout this work: for literature search and summarisation, for implementing and testing the data pipeline, the models and the analysis code, for checking derivations against their sources, and for drafting and editing text. All study-design decisions, including the analysis plan fixed before the quantum models were run, were made by the author. The code was checked against independent references (e.g.\ the reproduction of published baselines and of the GluonTS naive forecast, and brute-force tests of the simulators), and the author reviewed all content and takes full responsibility for it.
+
+\emph{Data sharing.} \todo{Confirm once public: benchmarks, code, results and run records at \url{https://github.com/quantumbasel/qaio-indication-metrics}; pre-registration and its updates at \url{https://osf.io/3xnpf}.}
+
+\bibliographystyle{apalike}
+{\small
+\bibliography{references}}
+
+\end{document}

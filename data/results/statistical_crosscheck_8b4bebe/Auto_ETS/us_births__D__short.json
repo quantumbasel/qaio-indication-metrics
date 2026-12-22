@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ETS",
+ "config": "us_births/D/short",
+ "family": "real_world",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 1,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 1.3927577509760054,
+  "CRPS": 0.06742029030341166,
+  "sMAPE": 0.0935840673949854,
+  "MSE": 1191061.7660326578,
+  "MAE": 930.087758047157
+ },
+ "test_metrics": {
+  "MASE": 1.5914852132747255,
+  "CRPS": 0.0736217129196929,
+  "sMAPE": 0.10398033463976951,
+  "MSE": 1496931.3405616817,
+  "MAE": 1080.502558466621
+ },
+ "status": "ok",
+ "secs_total": 1.0
+}

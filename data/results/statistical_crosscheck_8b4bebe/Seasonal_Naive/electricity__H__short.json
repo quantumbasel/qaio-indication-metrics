@@ -1,0 +1,32 @@
+{
+ "model": "Seasonal_Naive",
+ "config": "electricity/H/short",
+ "family": "real_world",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 24,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.7801882161149318,
+  "CRPS": 0.05376783078884994,
+  "sMAPE": 0.07724983003529504,
+  "MSE": 580997.8037308682,
+  "MAE": 185.5572658141454
+ },
+ "test_metrics": {
+  "MASE": 1.3357905964640937,
+  "CRPS": 0.10608690781038527,
+  "sMAPE": 0.1684620643657945,
+  "MSE": 4068454.6663045287,
+  "MAE": 322.7414463604291
+ },
+ "status": "ok",
+ "secs_total": 6.6
+}

@@ -1,0 +1,32 @@
+{
+ "model": "Seasonal_Naive",
+ "config": "garch_a",
+ "family": "synthetic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 24,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.8747457567557555,
+  "CRPS": 1.0105079060513813,
+  "sMAPE": 1.412660237764147,
+  "MSE": 1.475976690917389,
+  "MAE": 0.9771113325104428
+ },
+ "test_metrics": {
+  "MASE": 0.9451890117222755,
+  "CRPS": 1.0925320723532101,
+  "sMAPE": 1.413908574659971,
+  "MSE": 1.8008030512975373,
+  "MAE": 1.0441555679919354
+ },
+ "status": "ok",
+ "secs_total": 0.1
+}

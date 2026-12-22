@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ETS",
+ "config": "WindmiReduced/ppp15/noisy",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 1.634781035401835,
+  "CRPS": 0.14987693145641207,
+  "sMAPE": 0.19544635730260027,
+  "MSE": 0.02834646956597511,
+  "MAE": 0.15403115773571105
+ },
+ "test_metrics": {
+  "MASE": 1.7136912503173545,
+  "CRPS": 0.17123159558812706,
+  "sMAPE": 0.2107515337456337,
+  "MSE": 0.04196087436583541,
+  "MAE": 0.16477327048029367
+ },
+ "status": "ok",
+ "secs_total": 0.2
+}

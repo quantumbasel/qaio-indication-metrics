@@ -1,0 +1,25 @@
+# HARDWARE STUDY, stage 2 of 3 (D2 staging, decided 2026-11-19): real-world configurations, windows 10-30 (30 in total).
+# Configurations: data/manifest/hardware_configs.csv (D1, frozen). Models: the hardware setting of the
+# per-qubit M1 and M3 (best Step-3 trial with <= 30 two-qubit gates), saved by Step 3 as <cfg>.hw.pkl.
+# Order per stage: study2_sim_ideal (rehearsal, free; receipt unlocks the QPU run with the same plan hash)
+# -> study2_qpu -> study2_sim_noisy. Runs only after the freeze (guard G6) and on Step-3 results.
+name: study2_sim_ideal
+target: simulator
+noise_model: null
+hardware: false
+api_key_env: IONQ_API_KEY
+api_base: https://api.ionq.co/v0.4   # confirmed by the simulator rehearsal before the freeze; otherwise --api-base
+shots: 1000
+execution_config: configs/hardware_primary.yaml   # built-in debiasing per the probe (D2)
+include_convention_circuits: true
+source:
+  kind: study
+  models: [M1_reupload_per_qubit, M3_qelm]
+  windows: [10, 30]          # slice of each configuration's seeded window order
+  configs:
+    - jena_weather/D/short
+    - temperature_rain/D/short
+    - bizitobs_l2c/5T/short
+    - m4_weekly/W/short
+limits: {max_circuits: 170, max_total_shots: 170000, max_estimated_minutes: 100000}
+rehearsal: null

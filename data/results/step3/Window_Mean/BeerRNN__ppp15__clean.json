@@ -1,0 +1,30 @@
+{
+ "model": "Window_Mean",
+ "config": "BeerRNN/ppp15/clean",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {},
+ "val_metrics": {
+  "MASE": 1.2186071813705441,
+  "CRPS": 0.5312301112718045,
+  "sMAPE": 0.5746747095248532,
+  "MSE": 5.094193220769834,
+  "MAE": 2.1038188225693175
+ },
+ "test_metrics": {
+  "MASE": 1.0753372818937816,
+  "CRPS": 0.527228285431012,
+  "sMAPE": 0.5724362643327414,
+  "MSE": 4.833958437727236,
+  "MAE": 2.076659802264638
+ },
+ "status": "ok",
+ "secs_total": 0.0
+}

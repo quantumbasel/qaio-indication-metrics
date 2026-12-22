@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ETS",
+ "config": "IsothermalChemical/ppp15/clean",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 1.3850823281631568,
+  "CRPS": 0.11216505854615691,
+  "sMAPE": 0.1300268086845132,
+  "MSE": 0.006407001312509106,
+  "MAE": 0.057364988598806774
+ },
+ "test_metrics": {
+  "MASE": 1.1327612626495571,
+  "CRPS": 0.08683555180821062,
+  "sMAPE": 0.1061993420056799,
+  "MSE": 0.0033562513384230164,
+  "MAE": 0.04686544200724188
+ },
+ "status": "ok",
+ "secs_total": 0.1
+}

@@ -1,0 +1,24 @@
+# PRE-REGISTERED primary hardware setting (fix before any hardware run).
+# D2 (decided 2026-11-19): 1,000 shots per circuit; IonQ's BUILT-IN debiasing if probe_qpu shows <= 25% extra
+# device time over the plain circuit, otherwise none: then run with --execution-config configs/hardware_nodebias.yaml
+# (a pre-registered option; this file is never edited after the freeze). 500 shots only via --shots 500.
+# Manual variants dropped.
+# Aggregation: plain averaging (IonQ's default for built-in debiasing).
+name: hardware_primary
+readout: z_zz
+backend:
+  kind: forte_onprem
+  shots: 1000
+  native_gates: true
+  options:
+    # Access granted 2026-11-02 (see docs/LEARNINGS.md 1.0). API keys only from environment variables,
+    # never in this repo: IONQ_API_KEY (simulator), IONQ_QPU_API_KEY (QPU, guard G4). Base URL: the run
+    # files in configs/qpu/ (api_base, to be confirmed by the simulator rehearsal).
+    ionq_console: https://cloud.ch.ionq.com
+    ionq_backend: qpu.forte-enterprise-1
+    max_two_qubit_gates: 30    # per-qubit M1 and M3; setting = best simulation trial within budget   # "Forte Enterprise 1", Basel; 36 qubits, all-to-all
+    ionq_project_id: REDACTED-IONQ-PROJECT-ID
+mitigation:
+  debias: {mode: ionq_builtin, n_variants: 25, seed: 0}
+  aggregation: {method: average}
+  bias_correction: {enabled: false}

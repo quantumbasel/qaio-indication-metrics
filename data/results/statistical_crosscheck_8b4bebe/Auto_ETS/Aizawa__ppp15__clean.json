@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ETS",
+ "config": "Aizawa/ppp15/clean",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.9114018134412968,
+  "CRPS": 1.3901443080608467,
+  "sMAPE": 1.4190574597321273,
+  "MSE": 0.9070662265371394,
+  "MAE": 0.7926478061977735
+ },
+ "test_metrics": {
+  "MASE": 0.5226753448267686,
+  "CRPS": 1.6696758462815897,
+  "sMAPE": 1.3992206434745844,
+  "MSE": 0.3876055675532845,
+  "MAE": 0.475790314352877
+ },
+ "status": "ok",
+ "secs_total": 0.1
+}

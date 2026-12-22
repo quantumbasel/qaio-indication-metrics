@@ -1,0 +1,32 @@
+{
+ "model": "Seasonal_Naive",
+ "config": "ForcedVanDerPol/ppp15/noisy",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.9929278212548243,
+  "CRPS": 0.5427245446554995,
+  "sMAPE": 0.7184230726971552,
+  "MSE": 1.9685851862127577,
+  "MAE": 0.9664177159468333
+ },
+ "test_metrics": {
+  "MASE": 0.8086475686978246,
+  "CRPS": 0.5196491025266508,
+  "sMAPE": 0.6418510643337204,
+  "MSE": 1.5960417995989014,
+  "MAE": 0.8727612882852555
+ },
+ "status": "ok",
+ "secs_total": 0.0
+}

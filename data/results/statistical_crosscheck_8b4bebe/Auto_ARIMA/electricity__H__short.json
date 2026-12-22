@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ARIMA",
+ "config": "electricity/H/short",
+ "family": "real_world",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 1,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 2.948896377297026,
+  "CRPS": 0.20790735251153428,
+  "sMAPE": 0.3303140400636379,
+  "MSE": 8811947.679056784,
+  "MAE": 798.0586710871063
+ },
+ "test_metrics": {
+  "MASE": 2.810845221692792,
+  "CRPS": 0.19284544208944213,
+  "sMAPE": 0.3089614039215175,
+  "MSE": 5333357.542559399,
+  "MAE": 620.5164790950477
+ },
+ "status": "ok",
+ "secs_total": 596.9
+}

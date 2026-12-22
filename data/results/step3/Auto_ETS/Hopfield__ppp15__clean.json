@@ -1,0 +1,33 @@
+{
+ "model": "Auto_ETS",
+ "config": "Hopfield/ppp15/clean",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 1.4989087188811387,
+  "CRPS": 1.0774972761550543,
+  "sMAPE": 1.2457705084477835,
+  "MSE": 0.9926598188896247,
+  "MAE": 0.7976328179786897
+ },
+ "test_metrics": {
+  "MASE": 1.5440876937626535,
+  "CRPS": 0.9103534341205491,
+  "sMAPE": 1.0994493423798817,
+  "MSE": 1.1063210670753962,
+  "MAE": 0.8084756432474255
+ },
+ "status": "ok",
+ "secs_total": 0.1
+}

@@ -1,0 +1,32 @@
+{
+ "model": "Seasonal_Naive",
+ "config": "ett2/D/short",
+ "family": "real_world",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 1,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 1.3240471245657481,
+  "CRPS": 0.16257088555662005,
+  "sMAPE": 0.1571292963678619,
+  "MSE": 74676.16063946665,
+  "MAE": 182.33092745826357
+ },
+ "test_metrics": {
+  "MASE": 1.3901143157811577,
+  "CRPS": 0.15331100069270887,
+  "sMAPE": 0.14168287178005473,
+  "MSE": 122878.94143350117,
+  "MAE": 211.5605287392934
+ },
+ "status": "ok",
+ "secs_total": 0.0
+}

@@ -1,0 +1,35 @@
+# QPU PROBE on qpu.forte-enterprise-1 (toy data): 7 circuits, 3,220 shots, a few minutes of device time.
+# Measures per-circuit overhead, time per shot, queue time, noise level and the cost of IonQ's built-in
+# debiasing, to fix the study's shots and whether to debias within the 1 h (+3 h) allocation. All guards G1-G8 apply.
+name: probe_qpu
+target: qpu.forte-enterprise-1
+noise_model: null
+hardware: true
+api_base: https://api.ionq.co/v0.4   # confirmed by the simulator rehearsal before the freeze; otherwise --api-base
+api_key_env: IONQ_QPU_API_KEY   # guard G4: separate variable for the QPU key
+shots: 1000                          # default; each probe sets its own
+execution_config: configs/hardware_primary.yaml
+include_convention_circuits: true
+source:
+  kind: probes
+  seed: 0
+  n_train: 60
+  n_test: 8
+  models:
+    M3_qelm: {c: 0.5, D: 1, conn: ring, seed: 0}             # 6 two-qubit gates
+    M1_reupload_per_qubit: {c: 0.5, L: 1, conn: all}         # 15 two-qubit gates
+  # Purpose of each probe on the QPU: the M3 circuit at 100 and 1000 shots and in three other qubit
+  # assignments (variants 1-3) at 40 shots -> per-circuit overhead and time per shot (fit over 40/100/1000;
+  # the 40-shot points also show how much the noise depends on the assignment); M1 at 1000 -> effect of the
+  # 2q-gate count; IonQ built-in debiasing at 1000 -> its time cost and noise vs. the plain circuit (decides
+  # debiasing on/off, qpu.probe_decision). Feature errors vs exact simulation give the noise level.
+  probes:
+    - {model: M3_qelm, variant: 0, shots: 100}
+    - {model: M3_qelm, variant: 0, shots: 1000}
+    - {model: M1_reupload_per_qubit, variant: 0, shots: 1000}
+    - {model: M3_qelm, variant: 0, shots: 1000, ionq_debiasing: true}
+    - {model: M3_qelm, variant: 1, shots: 40}
+    - {model: M3_qelm, variant: 2, shots: 40}
+    - {model: M3_qelm, variant: 3, shots: 40}
+limits: {max_circuits: 20, max_total_shots: 10000, max_estimated_minutes: 10}
+rehearsal: probe_sim_ideal               # guard G5: needs its PASSED receipt (same plan hash)

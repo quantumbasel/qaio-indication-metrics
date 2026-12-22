@@ -1,0 +1,161 @@
+{
+ "run": "probe_qpu",
+ "plan_hash": "b99a40dfa9011734b2480ea8f1b967a881c37855c7e1790075a0bf38b1262fa1",
+ "target": "qpu.forte-enterprise-1",
+ "noise_model": null,
+ "fake": false,
+ "finished": "2026-11-25T14:32:18+00:00",
+ "convention_tvd": {},
+ "convention_tvd_max": 0.0,
+ "prob_err_max": 0.09315429788698934,
+ "prob_err_worst_circuit": "probe06/M3_qelm/w0000/v03/s40",
+ "models": {
+  "probe00/M3_qelm/w0000/v00/s100": {
+   "feature_err_max": 0.2231551131052095
+  },
+  "probe01/M3_qelm/w0000/v00/s1000": {
+   "feature_err_max": 0.11715511310520943
+  },
+  "probe02/M1_reupload_per_qubit/w0000/v00/s1000": {
+   "feature_err_max": 0.09445911344135145
+  },
+  "probe03/M3_qelm/w0000/v00/s1000/ionqdb": {
+   "feature_err_max": 0.08390899337775826
+  },
+  "probe04/M3_qelm/w0000/v01/s40": {
+   "feature_err_max": 0.23061167452853443
+  },
+  "probe05/M3_qelm/w0000/v02/s40": {
+   "feature_err_max": 0.32545988534945025
+  },
+  "probe06/M3_qelm/w0000/v03/s40": {
+   "feature_err_max": 0.27816975610518807
+  }
+ },
+ "probes": {
+  "circuits": [
+   {
+    "id": "probe00/M3_qelm/w0000/v00/s100",
+    "model": "M3_qelm",
+    "shots": 100,
+    "two_qubit_gates": 6,
+    "ionq_debiasing": false,
+    "feature_err_max": 0.2231551131052095,
+    "feature_err_rms": 0.107823937746266,
+    "shot_noise_rms_expected": 0.1,
+    "execution_s": 20.717,
+    "queue_s": 642.792,
+    "wall_s": 647.506,
+    "estimated_s": 11.370000000000001
+   },
+   {
+    "id": "probe01/M3_qelm/w0000/v00/s1000",
+    "model": "M3_qelm",
+    "shots": 1000,
+    "two_qubit_gates": 6,
+    "ionq_debiasing": false,
+    "feature_err_max": 0.11715511310520943,
+    "feature_err_rms": 0.05308484973306283,
+    "shot_noise_rms_expected": 0.03162277660168379,
+    "execution_s": 20.717,
+    "queue_s": 644.85,
+    "wall_s": 662.97,
+    "estimated_s": 23.700000000000003
+   },
+   {
+    "id": "probe02/M1_reupload_per_qubit/w0000/v00/s1000",
+    "model": "M1_reupload_per_qubit",
+    "shots": 1000,
+    "two_qubit_gates": 15,
+    "ionq_debiasing": false,
+    "feature_err_max": 0.09445911344135145,
+    "feature_err_rms": 0.03921050938779693,
+    "shot_noise_rms_expected": 0.03162277660168379,
+    "execution_s": 31.391,
+    "queue_s": 660.55,
+    "wall_s": 688.1,
+    "estimated_s": 31.8
+   },
+   {
+    "id": "probe03/M3_qelm/w0000/v00/s1000/ionqdb",
+    "model": "M3_qelm",
+    "shots": 1000,
+    "two_qubit_gates": 6,
+    "ionq_debiasing": true,
+    "feature_err_max": 0.08390899337775826,
+    "feature_err_rms": 0.03981425788398045,
+    "shot_noise_rms_expected": 0.03162277660168379,
+    "execution_s": 135.105,
+    "queue_s": 686.269,
+    "wall_s": 720.649,
+    "estimated_s": 23.700000000000003
+   },
+   {
+    "id": "probe04/M3_qelm/w0000/v01/s40",
+    "model": "M3_qelm",
+    "shots": 40,
+    "two_qubit_gates": 6,
+    "ionq_debiasing": false,
+    "feature_err_max": 0.23061167452853443,
+    "feature_err_rms": 0.1256724976476186,
+    "shot_noise_rms_expected": 0.15811388300841897,
+    "execution_s": 20.717,
+    "queue_s": 710.797,
+    "wall_s": 713.616,
+    "estimated_s": 10.548
+   },
+   {
+    "id": "probe05/M3_qelm/w0000/v02/s40",
+    "model": "M3_qelm",
+    "shots": 40,
+    "two_qubit_gates": 6,
+    "ionq_debiasing": false,
+    "feature_err_max": 0.32545988534945025,
+    "feature_err_rms": 0.17710533140127196,
+    "shot_noise_rms_expected": 0.15811388300841897,
+    "execution_s": 20.717,
+    "queue_s": 711.483,
+    "wall_s": 714.185,
+    "estimated_s": 10.548
+   },
+   {
+    "id": "probe06/M3_qelm/w0000/v03/s40",
+    "model": "M3_qelm",
+    "shots": 40,
+    "two_qubit_gates": 6,
+    "ionq_debiasing": false,
+    "feature_err_max": 0.27816975610518807,
+    "feature_err_rms": 0.13566368257660236,
+    "shot_noise_rms_expected": 0.15811388300841897,
+    "execution_s": 20.717,
+    "queue_s": 712.164,
+    "wall_s": 714.225,
+    "estimated_s": 10.548
+   }
+  ],
+  "time_fits": {
+   "M3_qelm": {
+    "overhead_s": 20.71700000000001,
+    "seconds_per_shot": -1.3406944837566191e-18
+   }
+  },
+  "decision": {
+   "debias_extra": 5.521455809238789,
+   "use_builtin_debiasing": false,
+   "predicted_minutes": {
+    "1000": 156.324,
+    "500": 156.324
+   },
+   "shots": 1000,
+   "budget_minutes": 192.0,
+   "command_line": "--execution-config configs/hardware_nodebias.yaml "
+  }
+ },
+ "feature_err_max": 0.32545988534945025,
+ "execution_ms_total": 270081.0,
+ "receipt_rule": {
+  "prob_err_max_le": 0.002,
+  "feature_err_max_le": 0.015
+ },
+ "passed": false
+}

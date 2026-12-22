@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ARIMA",
+ "config": "SwingingAtwood/ppp15/clean",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.4089837231868041,
+  "CRPS": 0.11716666048094594,
+  "sMAPE": 0.124248895195161,
+  "MSE": 0.0003951457568294584,
+  "MAE": 0.01269212054749829
+ },
+ "test_metrics": {
+  "MASE": 0.6460213258189141,
+  "CRPS": 0.1389891815449781,
+  "sMAPE": 0.21934763591878836,
+  "MSE": 0.00043817173806004716,
+  "MAE": 0.0160292390793408
+ },
+ "status": "ok",
+ "secs_total": 7.9
+}

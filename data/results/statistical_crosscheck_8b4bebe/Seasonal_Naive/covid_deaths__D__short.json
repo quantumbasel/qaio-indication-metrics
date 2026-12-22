@@ -1,0 +1,32 @@
+{
+ "model": "Seasonal_Naive",
+ "config": "covid_deaths/D/short",
+ "family": "real_world",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 1,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 50.55549046119792,
+  "CRPS": 0.1254907079702709,
+  "sMAPE": 0.19622860558624314,
+  "MSE": 2672061.484210526,
+  "MAE": 270.65513784461155
+ },
+ "test_metrics": {
+  "MASE": 46.91239825526407,
+  "CRPS": 0.1267232779540772,
+  "sMAPE": 0.17781104480034715,
+  "MSE": 4435194.603884712,
+  "MAE": 353.7093984962406
+ },
+ "status": "ok",
+ "secs_total": 0.5
+}

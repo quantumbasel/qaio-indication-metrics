@@ -1,0 +1,80 @@
+{
+ "model": "LightGBM",
+ "config": "kdd_cup_2018/H/short",
+ "family": "real_world",
+ "provenance": {
+  "commit": "83367d920157e3ab3e2268bd4ba954fba9645dbd",
+  "dirty": [
+   "configs/hardware_dnl.yaml",
+   "configs/hardware_primary.yaml",
+   "configs/qpu/probe_qpu.yaml",
+   "configs/qpu/probe_sim_ideal.yaml",
+   "configs/qpu/smoke_sim_ideal.yaml",
+   "configs/qpu/smoke_sim_noisy.yaml",
+   "configs/qpu/study1_qpu.yaml",
+   "configs/qpu/study1_sim_ideal.yaml",
+   "configs/qpu/study1_sim_noisy.yaml",
+   "configs/qpu/study2_qpu.yaml",
+   "configs/qpu/study2_sim_ideal.yaml",
+   "configs/qpu/study2_sim_noisy.yaml",
+   "configs/qpu/study3_qpu.yaml",
+   "configs/qpu/study3_sim_ideal.yaml",
+   "configs/qpu/study3_sim_noisy.yaml",
+   "src/qaio/analysis.py",
+   "src/qaio/execution.py",
+   "src/qaio/qpu.py",
+   "src/qaio/step3.py"
+  ],
+  "frozen": false,
+  "tag_commit": null,
+  "frozen_paths_changed_since_tag": null,
+  "python": "3.11.17",
+  "dry_run": true,
+  "dry_trials": 2
+ },
+ "hp": {
+  "num_leaves": 15,
+  "learning_rate": 0.02
+ },
+ "trials": [
+  {
+   "hp": {
+    "num_leaves": 7,
+    "learning_rate": 0.1
+   },
+   "score": 1.0492415858671933,
+   "criterion": "validation",
+   "secs": 2.915
+  },
+  {
+   "hp": {
+    "num_leaves": 15,
+    "learning_rate": 0.02
+   },
+   "score": 1.0278974624545016,
+   "criterion": "validation",
+   "secs": 4.984
+  }
+ ],
+ "val_mse_std": 1.0278974624545016,
+ "n_tune": 5000,
+ "n_val": 47,
+ "n_final": 5021,
+ "secs_final_fit": 4.5,
+ "val_metrics": {
+  "MASE": 1.3171698821300757,
+  "CRPS": 0.501130352937733,
+  "sMAPE": 0.6305365366765628,
+  "MSE": 1346.849090716397,
+  "MAE": 22.55999667900576
+ },
+ "test_metrics": {
+  "MASE": 1.136166283156051,
+  "CRPS": 0.5989221181633231,
+  "sMAPE": 0.5819268657482812,
+  "MSE": 4956.570712177568,
+  "MAE": 26.88937058675432
+ },
+ "status": "ok",
+ "secs_total": 14.2
+}

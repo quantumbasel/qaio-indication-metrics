@@ -1,0 +1,32 @@
+{
+ "model": "Seasonal_Naive",
+ "config": "Bouali2/ppp15/noisy",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 1.5703686977620017,
+  "CRPS": 0.09398411196240755,
+  "sMAPE": 0.12401834839208448,
+  "MSE": 0.021624895974996682,
+  "MAE": 0.11314767599105835
+ },
+ "test_metrics": {
+  "MASE": 0.6649700873038303,
+  "CRPS": 0.06936564502850769,
+  "sMAPE": 0.08203165947985648,
+  "MSE": 0.008020247456117601,
+  "MAE": 0.07100527286529541
+ },
+ "status": "ok",
+ "secs_total": 0.0
+}

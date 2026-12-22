@@ -1,0 +1,32 @@
+{
+ "model": "Seasonal_Naive",
+ "config": "CaTwoPlusQuasiperiodic/ppp15/noisy",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.6069609604226293,
+  "CRPS": 0.0972798870212293,
+  "sMAPE": 0.10512311823308541,
+  "MSE": 0.001465592037463274,
+  "MAE": 0.0315080538392067
+ },
+ "test_metrics": {
+  "MASE": 0.7819068719672673,
+  "CRPS": 0.10581210219636047,
+  "sMAPE": 0.11302614765431628,
+  "MSE": 0.0028143789467106827,
+  "MAE": 0.037638229131698606
+ },
+ "status": "ok",
+ "secs_total": 0.0
+}

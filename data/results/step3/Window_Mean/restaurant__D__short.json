@@ -1,0 +1,30 @@
+{
+ "model": "Window_Mean",
+ "config": "restaurant/D/short",
+ "family": "real_world",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {},
+ "val_metrics": {
+  "MASE": 0.8488823163075236,
+  "CRPS": 0.40861212549158504,
+  "sMAPE": 0.4586163424581194,
+  "MSE": 269.994183348081,
+  "MAE": 8.873663474654888
+ },
+ "test_metrics": {
+  "MASE": 0.8373666016990583,
+  "CRPS": 0.412585986651828,
+  "sMAPE": 0.4639857502024552,
+  "MSE": 247.9546356750909,
+  "MAE": 8.942555429901816
+ },
+ "status": "ok",
+ "secs_total": 0.3
+}

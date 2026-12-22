@@ -1,0 +1,201 @@
+{
+ "settings": {
+  "B": 10000,
+  "seed": 20261119,
+  "alpha": 0.05,
+  "sesoi": 0.3,
+  "expected_sign": -1
+ },
+ "covariates": {
+  "synthetic": {
+   "covariates": [
+    "PC1",
+    "PC2",
+    "PC3"
+   ],
+   "n_features": 28,
+   "pc_variance_share": 0.77542816178476,
+   "n": 20,
+   "n_clusters": 20
+  },
+  "chaotic": {
+   "covariates": [
+    "PC1",
+    "PC2",
+    "PC3",
+    "lyapunov_max"
+   ],
+   "n_features": 28,
+   "pc_variance_share": 0.5932484145743842,
+   "n": 118,
+   "n_clusters": 59
+  },
+  "real_world": {
+   "covariates": [
+    "PC1",
+    "PC2",
+    "PC3",
+    "log_N_train"
+   ],
+   "n_features": 28,
+   "pc_variance_share": 0.5930902480950668,
+   "n": 48,
+   "n_clusters": 26
+  }
+ },
+ "inputs": {
+  "analysis_commit": "feea20bff05bac05450886999d4b8e616ec3dc2c",
+  "freeze_tag": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "sha256:results.csv": "61938348a156c54a7a16cb3657842d810954bfb4164f52662663e0506d456601",
+  "sha256:indicators_c0.5.csv": "f2bbea86b39174e60047727b12510595a82935ab80b1dc253f5ca0113ff1354f",
+  "sha256:controls.csv": "e63f025c7b20e9f36c75c7716e8036c9148aea7d62ef035a927a89b3f520f0d4",
+  "sha256:step3_sample_D1.csv": "71ab30b42651253397b55a27a859601b17aac1e384871d0dcfc6abaa7076143c"
+ },
+ "n_flagged_result_rows": 0,
+ "n_analysed": {
+  "chaotic": 118,
+  "real_world": 48,
+  "synthetic": 20
+ },
+ "n_excluded": 0,
+ "confirmatory": [
+  {
+   "family": "synthetic",
+   "indicator": "P1",
+   "rho": -0.03007518796992481,
+   "ci_lo": -0.4068454175953848,
+   "ci_hi": 0.35151722706517224,
+   "p": 0.8625137486251375,
+   "p_holm_family": 1.0,
+   "verdict": "inconclusive"
+  },
+  {
+   "family": "synthetic",
+   "indicator": "P2",
+   "rho": -0.039097744360902256,
+   "ci_lo": -0.4912867128021688,
+   "ci_hi": 0.40275489255052493,
+   "p": 0.8657134286571343,
+   "p_holm_family": 1.0,
+   "verdict": "inconclusive"
+  },
+  {
+   "family": "synthetic",
+   "indicator": "P3",
+   "rho": 0.20451127819548873,
+   "ci_lo": -0.33845400919150115,
+   "ci_hi": 0.6423365845577192,
+   "p": 0.45955404459554045,
+   "p_holm_family": 1.0,
+   "verdict": "inconclusive"
+  },
+  {
+   "family": "synthetic",
+   "indicator": "P4",
+   "rho": 0.13082706766917293,
+   "ci_lo": -0.3606076137226479,
+   "ci_hi": 0.6066640137312278,
+   "p": 0.6173382661733826,
+   "p_holm_family": 1.0,
+   "verdict": "inconclusive"
+  },
+  {
+   "family": "chaotic",
+   "indicator": "P1",
+   "rho": -0.04284947355734993,
+   "ci_lo": -0.2590210331031076,
+   "ci_hi": 0.17460425021521445,
+   "p": 0.6817318268173183,
+   "p_holm_family": 1.0,
+   "verdict": "null: does not usefully predict Delta (CI inside +-0.3)"
+  },
+  {
+   "family": "chaotic",
+   "indicator": "P2",
+   "rho": -0.13980403113005307,
+   "ci_lo": -0.34732726581531603,
+   "ci_hi": 0.07820988268493052,
+   "p": 0.20237976202379762,
+   "p_holm_family": 0.7023297670232976,
+   "verdict": "inconclusive"
+  },
+  {
+   "family": "chaotic",
+   "indicator": "P3",
+   "rho": 0.0041888985059473595,
+   "ci_lo": -0.1978072537855578,
+   "ci_hi": 0.2131239765473437,
+   "p": 0.9619038096190381,
+   "p_holm_family": 1.0,
+   "verdict": "null: does not usefully predict Delta (CI inside +-0.3)"
+  },
+  {
+   "family": "chaotic",
+   "indicator": "P4",
+   "rho": 0.13885449877473804,
+   "ci_lo": -0.0660262779105146,
+   "ci_hi": 0.32698680813062087,
+   "p": 0.1755824417558244,
+   "p_holm_family": 0.7023297670232976,
+   "verdict": "inconclusive"
+  },
+  {
+   "family": "real_world",
+   "indicator": "P1",
+   "rho": -0.07653061224489796,
+   "ci_lo": -0.38097347429924394,
+   "ci_hi": 0.2758866658174423,
+   "p": 0.6821317868213179,
+   "p_holm_family": 1.0,
+   "verdict": "inconclusive"
+  },
+  {
+   "family": "real_world",
+   "indicator": "P2",
+   "rho": -0.1746634824142423,
+   "ci_lo": -0.468956913294058,
+   "ci_hi": 0.12729381723561692,
+   "p": 0.2725727427257274,
+   "p_holm_family": 0.8177182281771822,
+   "verdict": "inconclusive"
+  },
+  {
+   "family": "real_world",
+   "indicator": "P3",
+   "rho": 0.375705601389492,
+   "ci_lo": 0.10786315544038905,
+   "ci_hi": 0.5926871003774039,
+   "p": 0.009599040095990401,
+   "p_holm_family": 0.038396160383961604,
+   "verdict": "contradicted (opposite sign)"
+  },
+  {
+   "family": "real_world",
+   "indicator": "P4",
+   "rho": 0.09845853234910985,
+   "ci_lo": -0.2232072275668454,
+   "ci_hi": 0.4358146688433245,
+   "p": 0.5541445855414459,
+   "p_holm_family": 1.0,
+   "verdict": "inconclusive"
+  }
+ ],
+ "replication": [
+  {
+   "indicator": "P1",
+   "families_supported": 0
+  },
+  {
+   "indicator": "P2",
+   "families_supported": 0
+  },
+  {
+   "indicator": "P3",
+   "families_supported": 0
+  },
+  {
+   "indicator": "P4",
+   "families_supported": 0
+  }
+ ]
+}

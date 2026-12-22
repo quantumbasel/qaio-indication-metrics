@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ARIMA",
+ "config": "Halvorsen/ppp15/clean",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.9177712325013399,
+  "CRPS": 0.5267135147536993,
+  "sMAPE": 0.9291747746299577,
+  "MSE": 15.02022698865742,
+  "MAE": 3.1852482069933306
+ },
+ "test_metrics": {
+  "MASE": 0.7925186957039997,
+  "CRPS": 0.46934132298395226,
+  "sMAPE": 0.8025818437972639,
+  "MSE": 10.311738683101197,
+  "MAE": 2.7778786411675593
+ },
+ "status": "ok",
+ "secs_total": 5.7
+}

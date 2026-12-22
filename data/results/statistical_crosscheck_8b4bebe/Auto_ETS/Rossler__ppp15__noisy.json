@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ETS",
+ "config": "Rossler/ppp15/noisy",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 1.501957671946717,
+  "CRPS": 0.9916766776677086,
+  "sMAPE": 1.2860531513294042,
+  "MSE": 38.86976526141186,
+  "MAE": 5.004580424432808
+ },
+ "test_metrics": {
+  "MASE": 0.8748829855539181,
+  "CRPS": 0.3154771189122481,
+  "sMAPE": 0.5923106433861611,
+  "MSE": 6.205652084113424,
+  "MAE": 2.059776997776038
+ },
+ "status": "ok",
+ "secs_total": 0.1
+}

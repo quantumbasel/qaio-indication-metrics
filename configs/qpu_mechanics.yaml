@@ -1,0 +1,9 @@
+# Execution config for the simulator smoke runs only: manual qubit-assignment variants, so that the
+# variant relabelling, remapping and aggregation are exercised end to end (the hardware plan itself uses
+# IonQ's built-in debiasing or none; configs/hardware_primary.yaml).
+name: qpu_mechanics
+readout: z_zz
+backend: {kind: noisy_sim, shots: 1000, noise_model: ionq:forte-enterprise-1}
+mitigation:
+  debias: {mode: manual, n_variants: 3, seed: 0}
+  aggregation: {method: average}

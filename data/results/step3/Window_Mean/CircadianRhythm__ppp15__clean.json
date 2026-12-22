@@ -1,0 +1,30 @@
+{
+ "model": "Window_Mean",
+ "config": "CircadianRhythm/ppp15/clean",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {},
+ "val_metrics": {
+  "MASE": 1.8829509390756087,
+  "CRPS": 0.7079601844460698,
+  "sMAPE": 0.7836464043432723,
+  "MSE": 19.959801010557555,
+  "MAE": 3.979375175262491
+ },
+ "test_metrics": {
+  "MASE": 1.710684477820814,
+  "CRPS": 0.5924507897081539,
+  "sMAPE": 0.6988736304533886,
+  "MSE": 17.19415460803309,
+  "MAE": 3.5981661360296937
+ },
+ "status": "ok",
+ "secs_total": 0.0
+}

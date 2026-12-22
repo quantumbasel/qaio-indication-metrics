@@ -1,0 +1,63 @@
+{"t": "2026-11-24T13:43:17+00:00", "event": "submitting", "circuit_id": "probe00/M3_qelm/w0000/v00/s100"}
+{"t": "2026-11-24T13:43:18+00:00", "event": "submitted", "circuit_id": "probe00/M3_qelm/w0000/v00/s100", "job_id": "01a20dcb-ec1e-74f3-b573-038f5eb58551", "status": "submitted"}
+{"t": "2026-11-24T13:43:18+00:00", "event": "submitting", "circuit_id": "probe01/M3_qelm/w0000/v00/s1000"}
+{"t": "2026-11-24T13:43:18+00:00", "event": "submitted", "circuit_id": "probe01/M3_qelm/w0000/v00/s1000", "job_id": "01a20dcb-ee89-7735-abf1-22760422b1b3", "status": "submitted"}
+{"t": "2026-11-24T13:43:18+00:00", "event": "submitting", "circuit_id": "probe02/M1_reupload_per_qubit/w0000/v00/s1000"}
+{"t": "2026-11-24T13:43:18+00:00", "event": "submitted", "circuit_id": "probe02/M1_reupload_per_qubit/w0000/v00/s1000", "job_id": "01a20dcb-efa8-756b-af57-8f92f72234cd", "status": "submitted"}
+{"t": "2026-11-24T13:43:18+00:00", "event": "submitting", "circuit_id": "probe03/M3_qelm/w0000/v00/s1000/ionqdb"}
+{"t": "2026-11-24T13:43:19+00:00", "event": "submitted", "circuit_id": "probe03/M3_qelm/w0000/v00/s1000/ionqdb", "job_id": "01a20dcb-f077-7618-81ec-fc13076616e2", "status": "submitted"}
+{"t": "2026-11-24T13:43:19+00:00", "event": "submitting", "circuit_id": "probe04/M3_qelm/w0000/v01/s40"}
+{"t": "2026-11-24T13:43:19+00:00", "event": "submitted", "circuit_id": "probe04/M3_qelm/w0000/v01/s40", "job_id": "01a20dcb-f1a5-70e8-bece-0fee2b4961af", "status": "submitted"}
+{"t": "2026-11-24T13:43:19+00:00", "event": "submitting", "circuit_id": "probe05/M3_qelm/w0000/v02/s40"}
+{"t": "2026-11-24T13:43:19+00:00", "event": "submitted", "circuit_id": "probe05/M3_qelm/w0000/v02/s40", "job_id": "01a20dcb-f2af-7112-8d86-fdc121c3bf0c", "status": "submitted"}
+{"t": "2026-11-24T13:43:19+00:00", "event": "submitting", "circuit_id": "probe06/M3_qelm/w0000/v03/s40"}
+{"t": "2026-11-24T13:43:19+00:00", "event": "submitted", "circuit_id": "probe06/M3_qelm/w0000/v03/s40", "job_id": "01a20dcb-f3a9-77d7-a62f-8f1a0694ea21", "status": "submitted"}
+{"t": "2026-11-24T13:49:07+00:00", "event": "failed", "circuit_id": "probe00/M3_qelm/w0000/v00/s100", "job_id": "01a20dcb-ec1e-74f3-b573-038f5eb58551", "failure": {"code": "QuotaExhaustedError", "message": "Budget exhausted for contract"}}
+{"t": "2026-11-24T13:49:07+00:00", "event": "failed", "circuit_id": "probe01/M3_qelm/w0000/v00/s1000", "job_id": "01a20dcb-ee89-7735-abf1-22760422b1b3", "failure": {"code": "QuotaExhaustedError", "message": "Budget exhausted for contract"}}
+{"t": "2026-11-24T13:49:07+00:00", "event": "failed", "circuit_id": "probe02/M1_reupload_per_qubit/w0000/v00/s1000", "job_id": "01a20dcb-efa8-756b-af57-8f92f72234cd", "failure": {"code": "QuotaExhaustedError", "message": "Budget exhausted for contract"}}
+{"t": "2026-11-24T13:49:07+00:00", "event": "failed", "circuit_id": "probe03/M3_qelm/w0000/v00/s1000/ionqdb", "job_id": "01a20dcb-f077-7618-81ec-fc13076616e2", "failure": {"code": "QuotaExhaustedError", "message": "Budget exhausted for contract"}}
+{"t": "2026-11-24T13:49:07+00:00", "event": "failed", "circuit_id": "probe04/M3_qelm/w0000/v01/s40", "job_id": "01a20dcb-f1a5-70e8-bece-0fee2b4961af", "failure": {"code": "QuotaExhaustedError", "message": "Budget exhausted for contract"}}
+{"t": "2026-11-24T13:49:07+00:00", "event": "failed", "circuit_id": "probe05/M3_qelm/w0000/v02/s40", "job_id": "01a20dcb-f2af-7112-8d86-fdc121c3bf0c", "failure": {"code": "QuotaExhaustedError", "message": "Budget exhausted for contract"}}
+{"t": "2026-11-24T13:49:08+00:00", "event": "failed", "circuit_id": "probe06/M3_qelm/w0000/v03/s40", "job_id": "01a20dcb-f3a9-77d7-a62f-8f1a0694ea21", "failure": {"code": "QuotaExhaustedError", "message": "Budget exhausted for contract"}}
+{"t": "2026-11-24T22:12:46+00:00", "event": "submitting", "circuit_id": "probe00/M3_qelm/w0000/v00/s100"}
+{"t": "2026-11-24T22:12:46+00:00", "event": "submitted", "circuit_id": "probe00/M3_qelm/w0000/v00/s100", "job_id": "01a20f9e-5c66-7527-8741-9c2d3eeb2f51", "status": "submitted"}
+{"t": "2026-11-24T22:12:46+00:00", "event": "submitting", "circuit_id": "probe01/M3_qelm/w0000/v00/s1000"}
+{"t": "2026-11-24T22:12:46+00:00", "event": "submitted", "circuit_id": "probe01/M3_qelm/w0000/v00/s1000", "job_id": "01a20f9e-5dc8-7155-9426-03bf79fa7be2", "status": "submitted"}
+{"t": "2026-11-24T22:12:46+00:00", "event": "submitting", "circuit_id": "probe02/M1_reupload_per_qubit/w0000/v00/s1000"}
+{"t": "2026-11-24T22:12:47+00:00", "event": "submitted", "circuit_id": "probe02/M1_reupload_per_qubit/w0000/v00/s1000", "job_id": "01a20f9e-5eaa-7484-bbbf-91322ce5b999", "status": "submitted"}
+{"t": "2026-11-24T22:12:47+00:00", "event": "submitting", "circuit_id": "probe03/M3_qelm/w0000/v00/s1000/ionqdb"}
+{"t": "2026-11-24T22:12:47+00:00", "event": "submitted", "circuit_id": "probe03/M3_qelm/w0000/v00/s1000/ionqdb", "job_id": "01a20f9e-5ffd-727d-b9c8-aac45b1296a0", "status": "submitted"}
+{"t": "2026-11-24T22:12:47+00:00", "event": "submitting", "circuit_id": "probe04/M3_qelm/w0000/v01/s40"}
+{"t": "2026-11-24T22:12:47+00:00", "event": "submitted", "circuit_id": "probe04/M3_qelm/w0000/v01/s40", "job_id": "01a20f9e-60ab-710f-a4c6-f1e79e9f3e44", "status": "submitted"}
+{"t": "2026-11-24T22:12:47+00:00", "event": "submitting", "circuit_id": "probe05/M3_qelm/w0000/v02/s40"}
+{"t": "2026-11-24T22:12:47+00:00", "event": "submitted", "circuit_id": "probe05/M3_qelm/w0000/v02/s40", "job_id": "01a20f9e-61c6-77a3-bd1f-ba8438fc8b1b", "status": "submitted"}
+{"t": "2026-11-24T22:12:47+00:00", "event": "submitting", "circuit_id": "probe06/M3_qelm/w0000/v03/s40"}
+{"t": "2026-11-24T22:12:47+00:00", "event": "submitted", "circuit_id": "probe06/M3_qelm/w0000/v03/s40", "job_id": "01a20f9e-6278-7619-b075-e09bb88d4012", "status": "submitted"}
+{"t": "2026-11-24T22:26:28+00:00", "event": "failed", "circuit_id": "probe00/M3_qelm/w0000/v00/s100", "job_id": "01a20f9e-5c66-7527-8741-9c2d3eeb2f51", "failure": {"code": "QuotaExhaustedError", "message": "Budget exhausted for contract"}}
+{"t": "2026-11-24T22:26:28+00:00", "event": "failed", "circuit_id": "probe01/M3_qelm/w0000/v00/s1000", "job_id": "01a20f9e-5dc8-7155-9426-03bf79fa7be2", "failure": {"code": "QuotaExhaustedError", "message": "Budget exhausted for contract"}}
+{"t": "2026-11-24T22:26:28+00:00", "event": "failed", "circuit_id": "probe02/M1_reupload_per_qubit/w0000/v00/s1000", "job_id": "01a20f9e-5eaa-7484-bbbf-91322ce5b999", "failure": {"code": "QuotaExhaustedError", "message": "Budget exhausted for contract"}}
+{"t": "2026-11-24T22:26:28+00:00", "event": "failed", "circuit_id": "probe03/M3_qelm/w0000/v00/s1000/ionqdb", "job_id": "01a20f9e-5ffd-727d-b9c8-aac45b1296a0", "failure": {"code": "QuotaExhaustedError", "message": "Budget exhausted for contract"}}
+{"t": "2026-11-24T22:26:28+00:00", "event": "failed", "circuit_id": "probe04/M3_qelm/w0000/v01/s40", "job_id": "01a20f9e-60ab-710f-a4c6-f1e79e9f3e44", "failure": {"code": "QuotaExhaustedError", "message": "Budget exhausted for contract"}}
+{"t": "2026-11-24T22:26:28+00:00", "event": "failed", "circuit_id": "probe05/M3_qelm/w0000/v02/s40", "job_id": "01a20f9e-61c6-77a3-bd1f-ba8438fc8b1b", "failure": {"code": "QuotaExhaustedError", "message": "Budget exhausted for contract"}}
+{"t": "2026-11-24T22:26:28+00:00", "event": "failed", "circuit_id": "probe06/M3_qelm/w0000/v03/s40", "job_id": "01a20f9e-6278-7619-b075-e09bb88d4012", "failure": {"code": "QuotaExhaustedError", "message": "Budget exhausted for contract"}}
+{"t": "2026-11-25T14:19:46+00:00", "event": "submitting", "circuit_id": "probe00/M3_qelm/w0000/v00/s100"}
+{"t": "2026-11-25T14:19:46+00:00", "event": "submitted", "circuit_id": "probe00/M3_qelm/w0000/v00/s100", "job_id": "01a21313-ad27-7554-919b-c8733357b8cc", "status": "submitted"}
+{"t": "2026-11-25T14:19:46+00:00", "event": "submitting", "circuit_id": "probe01/M3_qelm/w0000/v00/s1000"}
+{"t": "2026-11-25T14:19:46+00:00", "event": "submitted", "circuit_id": "probe01/M3_qelm/w0000/v00/s1000", "job_id": "01a21313-ae09-73fa-84dc-3141382fb5f0", "status": "submitted"}
+{"t": "2026-11-25T14:19:46+00:00", "event": "submitting", "circuit_id": "probe02/M1_reupload_per_qubit/w0000/v00/s1000"}
+{"t": "2026-11-25T14:19:46+00:00", "event": "submitted", "circuit_id": "probe02/M1_reupload_per_qubit/w0000/v00/s1000", "job_id": "01a21313-aece-758e-946d-08a85604a590", "status": "submitted"}
+{"t": "2026-11-25T14:19:46+00:00", "event": "submitting", "circuit_id": "probe03/M3_qelm/w0000/v00/s1000/ionqdb"}
+{"t": "2026-11-25T14:19:47+00:00", "event": "submitted", "circuit_id": "probe03/M3_qelm/w0000/v00/s1000/ionqdb", "job_id": "01a21313-afc2-7065-8ee8-670b784bbde7", "status": "submitted"}
+{"t": "2026-11-25T14:19:47+00:00", "event": "submitting", "circuit_id": "probe04/M3_qelm/w0000/v01/s40"}
+{"t": "2026-11-25T14:19:47+00:00", "event": "submitted", "circuit_id": "probe04/M3_qelm/w0000/v01/s40", "job_id": "01a21313-b0cd-717d-8093-3fc56a985482", "status": "submitted"}
+{"t": "2026-11-25T14:19:47+00:00", "event": "submitting", "circuit_id": "probe05/M3_qelm/w0000/v02/s40"}
+{"t": "2026-11-25T14:19:47+00:00", "event": "submitted", "circuit_id": "probe05/M3_qelm/w0000/v02/s40", "job_id": "01a21313-b182-71a8-985e-f96fa2a4860a", "status": "submitted"}
+{"t": "2026-11-25T14:19:47+00:00", "event": "submitting", "circuit_id": "probe06/M3_qelm/w0000/v03/s40"}
+{"t": "2026-11-25T14:19:47+00:00", "event": "submitted", "circuit_id": "probe06/M3_qelm/w0000/v03/s40", "job_id": "01a21313-b265-74dc-94bd-fd07f618d704", "status": "submitted"}
+{"t": "2026-11-25T14:32:16+00:00", "event": "completed", "circuit_id": "probe00/M3_qelm/w0000/v00/s100", "job_id": "01a21313-ad27-7554-919b-c8733357b8cc"}
+{"t": "2026-11-25T14:32:17+00:00", "event": "completed", "circuit_id": "probe01/M3_qelm/w0000/v00/s1000", "job_id": "01a21313-ae09-73fa-84dc-3141382fb5f0"}
+{"t": "2026-11-25T14:32:17+00:00", "event": "completed", "circuit_id": "probe02/M1_reupload_per_qubit/w0000/v00/s1000", "job_id": "01a21313-aece-758e-946d-08a85604a590"}
+{"t": "2026-11-25T14:32:17+00:00", "event": "completed", "circuit_id": "probe03/M3_qelm/w0000/v00/s1000/ionqdb", "job_id": "01a21313-afc2-7065-8ee8-670b784bbde7"}
+{"t": "2026-11-25T14:32:18+00:00", "event": "completed", "circuit_id": "probe04/M3_qelm/w0000/v01/s40", "job_id": "01a21313-b0cd-717d-8093-3fc56a985482"}
+{"t": "2026-11-25T14:32:18+00:00", "event": "completed", "circuit_id": "probe05/M3_qelm/w0000/v02/s40", "job_id": "01a21313-b182-71a8-985e-f96fa2a4860a"}
+{"t": "2026-11-25T14:32:18+00:00", "event": "completed", "circuit_id": "probe06/M3_qelm/w0000/v03/s40", "job_id": "01a21313-b265-74dc-94bd-fd07f618d704"}

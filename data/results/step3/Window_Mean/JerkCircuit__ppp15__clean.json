@@ -1,0 +1,30 @@
+{
+ "model": "Window_Mean",
+ "config": "JerkCircuit/ppp15/clean",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {},
+ "val_metrics": {
+  "MASE": 1.632934358522731,
+  "CRPS": 0.9110159781081673,
+  "sMAPE": 1.230065225636669,
+  "MSE": 0.503649776381531,
+  "MAE": 0.6215253228942553
+ },
+ "test_metrics": {
+  "MASE": 1.5838513310744438,
+  "CRPS": 0.964653536596495,
+  "sMAPE": 1.2825289262982502,
+  "MSE": 0.5308057215596679,
+  "MAE": 0.6456864789335265
+ },
+ "status": "ok",
+ "secs_total": 0.0
+}

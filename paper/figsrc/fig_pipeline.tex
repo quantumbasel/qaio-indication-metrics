@@ -1,0 +1,35 @@
+\documentclass[border=1pt]{standalone}
+\usepackage{mathptmx}
+\usepackage{amsmath}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta,positioning,calc}
+\definecolor{ink}{HTML}{0B0B0B}\definecolor{muted}{HTML}{52514E}\definecolor{band}{HTML}{E9E8E4}
+\begin{document}\footnotesize
+\begin{tikzpicture}[
+  box/.style={draw=ink,line width=0.5pt,rounded corners=2pt,align=flush left,inner sep=3pt,
+              text width=#1,minimum height=3.25cm,anchor=north west},
+  stp/.style={font=\bfseries\footnotesize,anchor=south west,inner sep=1pt},
+  arr/.style={-{Stealth[length=4pt]},line width=0.6pt,draw=ink}]
+\def\gap{0.35}
+\node[box=2.4cm] (s1) at (0,0) {\textbf{Benchmarks}\\[2pt]
+  GIFT-Eval, dysts (clean and noisy), synthetic processes\\[2pt]
+  \textcolor{muted}{337 configurations;\\data frozen by git tag}};
+\node[stp] at (s1.north west) {Step 1};
+\node[box=2.8cm,right=\gap cm of s1.north east,anchor=north west] (s2) {\textbf{Indicators}\\[2pt]
+  P1 kernel bound ratio\\P2 spectral-bias ratio\\P3 interactions beyond pairs\\P4 Fourier over trees\\[2pt]
+  \textcolor{muted}{training data only}};
+\node[stp] at (s2.north west) {Step 2};
+\node[box=1.55cm,fill=band,draw=muted,right=\gap cm of s2.north east,anchor=north west] (fz) {\textbf{Freeze}\\[2pt]
+  git tag and OSF registration\\[2pt]\textcolor{muted}{plan, code, indicators}};
+\node[box=3.15cm,right=\gap cm of fz.north east,anchor=north west] (s3) {\textbf{Models} (188 configurations)\\[2pt]
+  5 quantum (M1 $\times$2, M2--M4), 6--10 qubits, exact simulation\\[1pt]
+  13 classical ($\mathrm{C}_{\mathrm{cap}}$): twins, Fourier, trees, statistical\\[2pt]
+  \textcolor{muted}{24 tuning trials each;\\hardware subset}};
+\node[stp] at (s3.north west) {Step 3};
+\node[box=3.27cm,right=\gap cm of s3.north east,anchor=north west] (an) {\textbf{Outcome and test}\\[2pt]
+  on test windows:\\ \mbox{$\Delta_c=\log\bigl(\mathrm{MASE}^{\mathrm{Q}}_c/\mathrm{MASE}^{\mathrm{C}}_c\bigr)$}\\[2pt]
+  Spearman $\rho(\mathrm{P}_k,\Delta_c)$ per family; cluster bootstrap, Holm\\[2pt]
+  \textcolor{muted}{12 hypotheses}};
+\foreach \a/\b in {s1/s2,s2/fz,fz/s3,s3/an} \draw[arr] ($(\a.north east)+(0,-1.625)$) -- ($(\b.north west)+(0,-1.625)$);
+\end{tikzpicture}
+\end{document}

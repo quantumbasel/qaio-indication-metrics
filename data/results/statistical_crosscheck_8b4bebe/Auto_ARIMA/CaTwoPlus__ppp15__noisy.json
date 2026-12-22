@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ARIMA",
+ "config": "CaTwoPlus/ppp15/noisy",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.8686123241817797,
+  "CRPS": 0.08959764993256841,
+  "sMAPE": 0.1155703677888391,
+  "MSE": 0.002618129461777688,
+  "MAE": 0.03730103142193454
+ },
+ "test_metrics": {
+  "MASE": 1.3439571520485676,
+  "CRPS": 0.139652840931521,
+  "sMAPE": 0.1698685727892833,
+  "MSE": 0.004785911356375728,
+  "MAE": 0.05752466882356231
+ },
+ "status": "ok",
+ "secs_total": 8.9
+}

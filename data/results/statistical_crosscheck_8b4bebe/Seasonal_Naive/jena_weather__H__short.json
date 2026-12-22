@@ -1,0 +1,32 @@
+{
+ "model": "Seasonal_Naive",
+ "config": "jena_weather/H/short",
+ "family": "real_world",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 24,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 1.0675876961652422,
+  "CRPS": 0.08810584912810206,
+  "sMAPE": 0.5188674420351541,
+  "MSE": 1559.649359599713,
+  "MAE": 12.26269863618146
+ },
+ "test_metrics": {
+  "MASE": 0.7229102186326933,
+  "CRPS": 0.08038292736975379,
+  "sMAPE": 0.4007770857053597,
+  "MSE": 1941.9557906307145,
+  "MAE": 11.03569440948686
+ },
+ "status": "ok",
+ "secs_total": 0.9
+}

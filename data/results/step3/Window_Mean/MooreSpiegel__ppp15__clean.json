@@ -1,0 +1,30 @@
+{
+ "model": "Window_Mean",
+ "config": "MooreSpiegel/ppp15/clean",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {},
+ "val_metrics": {
+  "MASE": 1.6916265836524504,
+  "CRPS": 1.0025750023981743,
+  "sMAPE": 1.923767745380863,
+  "MSE": 15.813141875635191,
+  "MAE": 3.1249052440623446
+ },
+ "test_metrics": {
+  "MASE": 1.6288506982546382,
+  "CRPS": 1.0586141965928537,
+  "sMAPE": 1.7460370500757645,
+  "MSE": 14.489931497359212,
+  "MAE": 3.170317397732288
+ },
+ "status": "ok",
+ "secs_total": 0.0
+}

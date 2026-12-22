@@ -1,0 +1,30 @@
+{
+ "model": "Window_Mean",
+ "config": "car_parts/M/short",
+ "family": "real_world",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {},
+ "val_metrics": {
+  "MASE": 1.0696586177188112,
+  "CRPS": 1.2809009957682747,
+  "sMAPE": 1.8023215365824234,
+  "MSE": 1.0314719655752231,
+  "MAE": 0.514139427468099
+ },
+ "test_metrics": {
+  "MASE": 1.0298630744808512,
+  "CRPS": 1.300606585694125,
+  "sMAPE": 1.8389307528503798,
+  "MSE": 1.2644568829729739,
+  "MAE": 0.5094042460635323
+ },
+ "status": "ok",
+ "secs_total": 0.3
+}

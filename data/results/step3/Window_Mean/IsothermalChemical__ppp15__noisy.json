@@ -1,0 +1,30 @@
+{
+ "model": "Window_Mean",
+ "config": "IsothermalChemical/ppp15/noisy",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {},
+ "val_metrics": {
+  "MASE": 1.2428373171644682,
+  "CRPS": 0.11799043379634565,
+  "sMAPE": 0.12213700070649858,
+  "MSE": 0.0043469297589464806,
+  "MAE": 0.05275060898727842
+ },
+ "test_metrics": {
+  "MASE": 0.9696160233354282,
+  "CRPS": 0.09433351844419939,
+  "sMAPE": 0.09651626039282454,
+  "MSE": 0.0028473281947809857,
+  "MAE": 0.0426813973320855
+ },
+ "status": "ok",
+ "secs_total": 0.0
+}

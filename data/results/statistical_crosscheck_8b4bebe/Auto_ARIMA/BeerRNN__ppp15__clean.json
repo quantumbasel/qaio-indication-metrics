@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ARIMA",
+ "config": "BeerRNN/ppp15/clean",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 1.0561942920601477,
+  "CRPS": 0.33153788134076145,
+  "sMAPE": 0.5016967748903077,
+  "MSE": 4.1585365127411285,
+  "MAE": 1.8234271600363678
+ },
+ "test_metrics": {
+  "MASE": 0.9921579694965629,
+  "CRPS": 0.34252688391266317,
+  "sMAPE": 0.5313203769282016,
+  "MSE": 4.354934926757454,
+  "MAE": 1.916026355118536
+ },
+ "status": "ok",
+ "secs_total": 24.7
+}

@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ETS",
+ "config": "Bouali2/ppp15/noisy",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 4.723916239546842,
+  "CRPS": 0.29834387886199115,
+  "sMAPE": 0.36219561199533834,
+  "MSE": 0.2187830165277407,
+  "MAE": 0.3403660203128625
+ },
+ "test_metrics": {
+  "MASE": 1.4025238971278504,
+  "CRPS": 0.11410812287091814,
+  "sMAPE": 0.13878522277916336,
+  "MSE": 0.03653962209849932,
+  "MAE": 0.14976101018234014
+ },
+ "status": "ok",
+ "secs_total": 0.1
+}

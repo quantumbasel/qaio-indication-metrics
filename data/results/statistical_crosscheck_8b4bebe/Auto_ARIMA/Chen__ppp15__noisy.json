@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ARIMA",
+ "config": "Chen/ppp15/noisy",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.7806432537260302,
+  "CRPS": 0.6190114579828478,
+  "sMAPE": 1.3633370797571682,
+  "MSE": 41.109346241154796,
+  "MAE": 5.309323176674024
+ },
+ "test_metrics": {
+  "MASE": 0.9736834326966355,
+  "CRPS": 0.6872015568363126,
+  "sMAPE": 1.1589565804793913,
+  "MSE": 52.9327325051241,
+  "MAE": 6.450607839764202
+ },
+ "status": "ok",
+ "secs_total": 13.0
+}

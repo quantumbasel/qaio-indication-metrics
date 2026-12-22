@@ -1,0 +1,642 @@
+family,config,source_name,term,freq,season_length,prediction_length,test_windows,num_variates,n_series_univariate,len_min,len_median,len_max,best_classical_model,best_classical_MASE,seasonal_naive_MASE,n_classical_models,granularity,noise,best_classical_sMAPE,published_baselines_usable,data_source,params,probes,in_primary_pool
+gift_eval,m4_yearly/A/short,m4_yearly,short,A-DEC,1.0,6,1.0,1.0,22974.0,19.0,35.0,284.0,xLSTM-Mixer,2.983798263240972,3.965954931783283,17,,,,,,,,True
+gift_eval,m4_quarterly/Q/short,m4_quarterly,short,Q-DEC,4.0,8,1.0,1.0,24000.0,24.0,96.0,874.0,Auto_ETS,1.16,1.602247174616002,17,,,,,,,,True
+gift_eval,m4_monthly/M/short,m4_monthly,short,M,12.0,18,1.0,1.0,48000.0,60.0,220.0,2812.0,Auto_ETS,0.964,1.259717038974429,17,,,,,,,,True
+gift_eval,m4_weekly/W/short,m4_weekly,short,W-SUN,1.0,13,1.0,1.0,359.0,93.0,947.0,2610.0,N-BEATS,1.97,2.777295047362158,17,,,,,,,,True
+gift_eval,m4_daily/D/short,m4_daily,short,D,1.0,14,1.0,1.0,4227.0,107.0,2954.0,9933.0,PatchTST,3.22,3.278424296610481,17,,,,,,,,True
+gift_eval,m4_hourly/H/short,m4_hourly,short,H,24.0,48,1.0,1.0,414.0,748.0,1008.0,1008.0,Auto_Arima,1.03,1.1932101877276544,17,,,,,,,,True
+gift_eval,electricity/15T/short,electricity/15T,short,15T,96.0,48,20.0,1.0,370.0,140256.0,140256.0,140256.0,xLSTM-Mixer,1.250187094226151,1.7170601412372184,17,,,,,,,,True
+gift_eval,electricity/15T/medium,electricity/15T,medium,15T,96.0,480,20.0,1.0,370.0,140256.0,140256.0,140256.0,DLinear-t,0.922678200824398,1.1507882041044135,17,,,,,,,,False
+gift_eval,electricity/15T/long,electricity/15T,long,15T,96.0,720,20.0,1.0,370.0,140256.0,140256.0,140256.0,PatchTST,0.96,1.1635317075319347,17,,,,,,,,False
+gift_eval,electricity/H/short,electricity/H,short,H,24.0,48,20.0,1.0,370.0,35064.0,35064.0,35064.0,xLSTM-Mixer,1.037050593551154,1.3577726051465433,17,,,,,,,,True
+gift_eval,electricity/H/medium,electricity/H,medium,H,24.0,480,8.0,1.0,370.0,35064.0,35064.0,35064.0,PatchTST,1.16,1.3924537851702354,17,,,,,,,,False
+gift_eval,electricity/H/long,electricity/H,long,H,24.0,720,5.0,1.0,370.0,35064.0,35064.0,35064.0,FLAIR,1.3258398467258734,1.5240786163496851,17,,,,,,,,False
+gift_eval,electricity/D/short,electricity/D,short,D,1.0,30,5.0,1.0,370.0,1461.0,1461.0,1461.0,FFM,1.6054804854258216,1.987041399842847,17,,,,,,,,True
+gift_eval,electricity/W/short,electricity/W,short,W-FRI,1.0,8,3.0,1.0,370.0,208.0,208.0,208.0,FLAIR,1.667088691661407,2.0896995064573947,17,,,,,,,,True
+gift_eval,solar/10T/short,solar/10T,short,10T,144.0,48,20.0,1.0,137.0,52560.0,52560.0,52560.0,N-BEATS,0.848,1.1057028063509833,17,,,,,,,,True
+gift_eval,solar/10T/medium,solar/10T,medium,10T,144.0,480,11.0,1.0,137.0,52560.0,52560.0,52560.0,xLSTM-Mixer,0.856219133882744,0.9270005404761702,17,,,,,,,,False
+gift_eval,solar/10T/long,solar/10T,long,10T,144.0,720,8.0,1.0,137.0,52560.0,52560.0,52560.0,Crossformer,0.399,0.8709317964102903,17,,,,,,,,False
+gift_eval,solar/H/short,solar/H,short,H,24.0,48,19.0,1.0,137.0,8760.0,8760.0,8760.0,Crossformer,0.179,0.9519362458316396,17,,,,,,,,True
+gift_eval,solar/H/medium,solar/H,medium,H,24.0,480,2.0,1.0,137.0,8760.0,8760.0,8760.0,Crossformer,0.368,0.9349685908749716,17,,,,,,,,False
+gift_eval,solar/H/long,solar/H,long,H,24.0,720,2.0,1.0,137.0,8760.0,8760.0,8760.0,Crossformer,0.0704,1.071196647792778,17,,,,,,,,False
+gift_eval,solar/D/short,solar/D,short,D,1.0,30,2.0,1.0,137.0,365.0,365.0,365.0,xLSTM-Mixer,0.9275265555315504,1.155861190610263,17,,,,,,,,True
+gift_eval,solar/W/short,solar/W,short,W-FRI,1.0,8,1.0,1.0,137.0,52.0,52.0,52.0,TFT,0.691,1.4703506784640206,17,,,,,,,,True
+gift_eval,hospital/M/short,hospital,short,M,12.0,12,1.0,1.0,767.0,84.0,84.0,84.0,Auto_Theta,0.761,0.9205278266364826,17,,,,,,,,True
+gift_eval,covid_deaths/D/short,covid_deaths,short,D,1.0,30,1.0,1.0,266.0,212.0,212.0,212.0,Auto_ETS,28.4,46.91239825526407,17,,,,,,,,True
+gift_eval,us_births/D/short,us_births/D,short,D,1.0,30,20.0,1.0,1.0,7305.0,7305.0,7305.0,xLSTM-Mixer,0.3134639835039621,1.8648391912491091,17,,,,,,,,True
+gift_eval,us_births/M/short,us_births/M,short,M,12.0,12,2.0,1.0,1.0,240.0,240.0,240.0,xLSTM-Mixer,0.3561632365498489,0.7605310792868888,17,,,,,,,,True
+gift_eval,us_births/W/short,us_births/W,short,W-TUE,1.0,8,14.0,1.0,1.0,1043.0,1043.0,1043.0,xLSTM-Mixer,1.0860558207591045,1.5634204337929731,17,,,,,,,,True
+gift_eval,saugeen/D/short,saugeenday/D,short,D,1.0,30,20.0,1.0,1.0,23741.0,23741.0,23741.0,xLSTM-Mixer,3.068462289378324,3.413049305768806,17,,,,,,,,True
+gift_eval,saugeen/M/short,saugeenday/M,short,M,12.0,12,7.0,1.0,1.0,780.0,780.0,780.0,xLSTM-Mixer,0.6831756575357362,0.9763741730697156,17,,,,,,,,True
+gift_eval,saugeen/W/short,saugeenday/W,short,W-THU,1.0,8,20.0,1.0,1.0,3391.0,3391.0,3391.0,DeepAR,1.31,1.990658004828632,17,,,,,,,,True
+gift_eval,temperature_rain/D/short,temperature_rain_with_missing,short,D,1.0,30,3.0,1.0,32072.0,725.0,725.0,725.0,FFM,1.3934424077537544,2.011535765322217,17,,,,,,,,True
+gift_eval,kdd_cup_2018/H/short,kdd_cup_2018_with_missing/H,short,H,24.0,48,20.0,1.0,270.0,9504.0,10898.0,10920.0,FFM,0.9735486174317144,1.340425278558367,17,,,,,,,,True
+gift_eval,kdd_cup_2018/H/medium,kdd_cup_2018_with_missing/H,medium,H,24.0,480,2.0,1.0,270.0,9504.0,10898.0,10920.0,xLSTM-Mixer,1.034879154564373,1.4289997072062277,17,,,,,,,,False
+gift_eval,kdd_cup_2018/H/long,kdd_cup_2018_with_missing/H,long,H,24.0,720,2.0,1.0,270.0,9504.0,10898.0,10920.0,PatchTST,1.02,1.3355336658089667,17,,,,,,,,False
+gift_eval,kdd_cup_2018/D/short,kdd_cup_2018_with_missing/D,short,D,1.0,30,2.0,1.0,270.0,396.0,455.0,455.0,xLSTM-Mixer,1.1764799532187793,1.4970343738270926,17,,,,,,,,True
+gift_eval,car_parts/M/short,car_parts_with_missing,short,M,12.0,12,1.0,1.0,2674.0,51.0,51.0,51.0,PatchTST,0.797,1.2014638390969912,17,,,,,,,,True
+gift_eval,restaurant/D/short,restaurant,short,D,1.0,30,1.0,1.0,807.0,67.0,296.0,478.0,iTransformer,0.688,1.0060757450046092,17,,,,,,,,True
+gift_eval,hierarchical_sales/D/short,hierarchical_sales/D,short,D,1.0,30,7.0,1.0,118.0,1825.0,1825.0,1825.0,FFM,0.7483529487185092,1.134803399686105,17,,,,,,,,True
+gift_eval,hierarchical_sales/W/short,hierarchical_sales/W,short,W-WED,1.0,8,4.0,1.0,118.0,260.0,260.0,260.0,FLAIR,0.737912920434312,1.0250133777288335,17,,,,,,,,True
+gift_eval,loop_seattle/5T/short,LOOP_SEATTLE/5T,short,5T,288.0,48,20.0,1.0,323.0,105120.0,105120.0,105120.0,xLSTM-Mixer,0.6280774623593094,0.7623397118337274,17,,,,,,,,True
+gift_eval,loop_seattle/5T/medium,LOOP_SEATTLE/5T,medium,5T,288.0,480,20.0,1.0,323.0,105120.0,105120.0,105120.0,xLSTM-Mixer,0.8536972808707037,1.1532851467900649,17,,,,,,,,False
+gift_eval,loop_seattle/5T/long,LOOP_SEATTLE/5T,long,5T,288.0,720,15.0,1.0,323.0,105120.0,105120.0,105120.0,xLSTM-Mixer,0.8894461519240908,1.2506857542807588,17,,,,,,,,False
+gift_eval,loop_seattle/H/short,LOOP_SEATTLE/H,short,H,24.0,48,19.0,1.0,323.0,8760.0,8760.0,8760.0,Crossformer,0.737,1.2928412613913995,17,,,,,,,,True
+gift_eval,loop_seattle/H/medium,LOOP_SEATTLE/H,medium,H,24.0,480,2.0,1.0,323.0,8760.0,8760.0,8760.0,Crossformer,0.666,1.4805126192799751,17,,,,,,,,False
+gift_eval,loop_seattle/H/long,LOOP_SEATTLE/H,long,H,24.0,720,2.0,1.0,323.0,8760.0,8760.0,8760.0,Crossformer,0.755,1.5460268753677606,17,,,,,,,,False
+gift_eval,loop_seattle/D/short,LOOP_SEATTLE/D,short,D,1.0,30,2.0,1.0,323.0,365.0,365.0,365.0,xLSTM-Mixer,0.8901862864085156,1.7323957056549062,17,,,,,,,,True
+gift_eval,sz_taxi/15T/short,SZ_TAXI/15T,short,15T,96.0,48,7.0,1.0,156.0,2976.0,2976.0,2976.0,PatchTST,0.56,0.7644167735543712,17,,,,,,,,True
+gift_eval,sz_taxi/15T/medium,SZ_TAXI/15T,medium,15T,96.0,480,1.0,1.0,156.0,2976.0,2976.0,2976.0,TFT,0.548,0.7134840540400068,17,,,,,,,,False
+gift_eval,sz_taxi/15T/long,SZ_TAXI/15T,long,15T,96.0,720,1.0,1.0,156.0,2976.0,2976.0,2976.0,FLAIR,0.5324853258549372,0.6909431344941248,17,,,,,,,,False
+gift_eval,sz_taxi/H/short,SZ_TAXI/H,short,H,24.0,48,2.0,1.0,156.0,744.0,744.0,744.0,DeepAR,0.576,0.7381672994945998,17,,,,,,,,True
+gift_eval,m_dense/H/short,M_DENSE/H,short,H,24.0,48,20.0,1.0,30.0,17520.0,17520.0,17520.0,DeepAR,0.795,1.4875444172240992,17,,,,,,,,True
+gift_eval,m_dense/H/medium,M_DENSE/H,medium,H,24.0,480,4.0,1.0,30.0,17520.0,17520.0,17520.0,xLSTM-Mixer,0.6937738736588148,1.569946511898904,17,,,,,,,,False
+gift_eval,m_dense/H/long,M_DENSE/H,long,H,24.0,720,3.0,1.0,30.0,17520.0,17520.0,17520.0,xLSTM-Mixer,0.7030953943415768,1.4779178744488215,17,,,,,,,,False
+gift_eval,m_dense/D/short,M_DENSE/D,short,D,1.0,30,3.0,1.0,30.0,730.0,730.0,730.0,xLSTM-Mixer,0.6507734042769915,1.6693368812171987,17,,,,,,,,True
+gift_eval,ett1/15T/short,ett1/15T,short,15T,96.0,48,20.0,7.0,7.0,69680.0,69680.0,69680.0,xLSTM-Mixer,0.7400023200491433,0.9341549587802876,17,,,,,,,,True
+gift_eval,ett1/15T/medium,ett1/15T,medium,15T,96.0,480,15.0,7.0,7.0,69680.0,69680.0,69680.0,xLSTM-Mixer,1.0425206274245766,1.188305978388322,17,,,,,,,,False
+gift_eval,ett1/15T/long,ett1/15T,long,15T,96.0,720,10.0,7.0,7.0,69680.0,69680.0,69680.0,xLSTM-Mixer,1.076763661003786,1.190885705867336,17,,,,,,,,False
+gift_eval,ett1/H/short,ett1/H,short,H,24.0,48,20.0,7.0,7.0,17420.0,17420.0,17420.0,xLSTM-Mixer,0.8630924177634672,0.9773176243434534,17,,,,,,,,True
+gift_eval,ett1/H/medium,ett1/H,medium,H,24.0,480,4.0,7.0,7.0,17420.0,17420.0,17420.0,xLSTM-Mixer,1.3257292358753034,1.5678007461285397,17,,,,,,,,False
+gift_eval,ett1/H/long,ett1/H,long,H,24.0,720,3.0,7.0,7.0,17420.0,17420.0,17420.0,xLSTM-Mixer,1.4142776163425466,1.4787012870437326,17,,,,,,,,False
+gift_eval,ett1/D/short,ett1/D,short,D,1.0,30,3.0,7.0,7.0,725.0,725.0,725.0,xLSTM-Mixer,1.6459486486799015,1.7783697877928102,17,,,,,,,,True
+gift_eval,ett1/W/short,ett1/W,short,W-THU,1.0,8,2.0,7.0,7.0,103.0,103.0,103.0,xLSTM-Mixer,1.3857290212914262,1.7689207877683926,17,,,,,,,,True
+gift_eval,ett2/15T/short,ett2/15T,short,15T,96.0,48,20.0,7.0,7.0,69680.0,69680.0,69680.0,xLSTM-Mixer,0.7833321186243325,1.067314800011479,17,,,,,,,,True
+gift_eval,ett2/15T/medium,ett2/15T,medium,15T,96.0,480,15.0,7.0,7.0,69680.0,69680.0,69680.0,xLSTM-Mixer,0.8535649263532894,1.0512391501712754,17,,,,,,,,False
+gift_eval,ett2/15T/long,ett2/15T,long,15T,96.0,720,10.0,7.0,7.0,69680.0,69680.0,69680.0,xLSTM-Mixer,0.9062246192806764,1.0126577751121104,17,,,,,,,,False
+gift_eval,ett2/H/short,ett2/H,short,H,24.0,48,20.0,7.0,7.0,17420.0,17420.0,17420.0,xLSTM-Mixer,0.7697677587924242,0.9231678277377344,17,,,,,,,,True
+gift_eval,ett2/H/medium,ett2/H,medium,H,24.0,480,4.0,7.0,7.0,17420.0,17420.0,17420.0,xLSTM-Mixer,1.048217053594007,1.2384249730532626,17,,,,,,,,False
+gift_eval,ett2/H/long,ett2/H,long,H,24.0,720,3.0,7.0,7.0,17420.0,17420.0,17420.0,xLSTM-Mixer,1.0728884025023555,1.1284016697207502,17,,,,,,,,False
+gift_eval,ett2/D/short,ett2/D,short,D,1.0,30,3.0,7.0,7.0,725.0,725.0,725.0,xLSTM-Mixer,1.1890798049701246,1.3901143157307532,17,,,,,,,,True
+gift_eval,ett2/W/short,ett2/W,short,W-THU,1.0,8,2.0,7.0,7.0,103.0,103.0,103.0,Seasonal_Naive,0.7785209533197451,0.7785209533197451,17,,,,,,,,True
+gift_eval,jena_weather/10T/short,jena_weather/10T,short,10T,144.0,48,20.0,21.0,21.0,52704.0,52704.0,52704.0,FLAIR,0.3242504548983626,0.7428874675800381,17,,,,,,,,True
+gift_eval,jena_weather/10T/medium,jena_weather/10T,medium,10T,144.0,480,11.0,21.0,21.0,52704.0,52704.0,52704.0,iTransformer,0.665,0.7160100391723763,17,,,,,,,,False
+gift_eval,jena_weather/10T/long,jena_weather/10T,long,10T,144.0,720,8.0,21.0,21.0,52704.0,52704.0,52704.0,iTransformer,0.69,0.7614923703210493,17,,,,,,,,False
+gift_eval,jena_weather/H/short,jena_weather/H,short,H,24.0,48,19.0,21.0,21.0,8784.0,8784.0,8784.0,xLSTM-Mixer,0.5765735293927284,0.7229102185557323,17,,,,,,,,True
+gift_eval,jena_weather/H/medium,jena_weather/H,medium,H,24.0,480,2.0,21.0,21.0,8784.0,8784.0,8784.0,xLSTM-Mixer,0.8473068876486645,0.8886133410507664,17,,,,,,,,False
+gift_eval,jena_weather/H/long,jena_weather/H,long,H,24.0,720,2.0,21.0,21.0,8784.0,8784.0,8784.0,FFM,0.9611873917466696,1.267717847392006,17,,,,,,,,False
+gift_eval,jena_weather/D/short,jena_weather/D,short,D,1.0,30,2.0,21.0,21.0,366.0,366.0,366.0,DeepAR,1.3,1.5734140297468562,17,,,,,,,,True
+gift_eval,bitbrains_fast_storage/5T/short,bitbrains_fast_storage/5T,short,5T,288.0,48,18.0,2.0,2500.0,8640.0,8640.0,8640.0,FFM,0.9326270084326382,1.1360241737534569,17,,,,,,,,True
+gift_eval,bitbrains_fast_storage/5T/medium,bitbrains_fast_storage/5T,medium,5T,288.0,480,2.0,2.0,2500.0,8640.0,8640.0,8640.0,FLAIR,1.1207044736092244,1.2202713595882653,17,,,,,,,,False
+gift_eval,bitbrains_fast_storage/5T/long,bitbrains_fast_storage/5T,long,5T,288.0,720,2.0,2.0,2500.0,8640.0,8640.0,8640.0,FLAIR,1.0495652964266236,1.1366422318753115,17,,,,,,,,False
+gift_eval,bitbrains_fast_storage/H/short,bitbrains_fast_storage/H,short,H,24.0,48,2.0,2.0,2500.0,721.0,721.0,721.0,FFM,1.0932375246120123,1.298512456963805,17,,,,,,,,True
+gift_eval,bitbrains_rnd/5T/short,bitbrains_rnd/5T,short,5T,288.0,48,18.0,2.0,1000.0,8640.0,8640.0,8640.0,FFM,1.8563746879976823,1.970812637671696,17,,,,,,,,True
+gift_eval,bitbrains_rnd/5T/medium,bitbrains_rnd/5T,medium,5T,288.0,480,2.0,2.0,1000.0,8640.0,8640.0,8640.0,FLAIR,4.530835002021688,4.542392314855541,17,,,,,,,,False
+gift_eval,bitbrains_rnd/5T/long,bitbrains_rnd/5T,long,5T,288.0,720,2.0,2.0,1000.0,8640.0,8640.0,8640.0,Auto_ETS,3.5,3.501257904408163,17,,,,,,,,False
+gift_eval,bitbrains_rnd/H/short,bitbrains_rnd/H,short,H,24.0,48,2.0,2.0,1000.0,720.0,720.0,720.0,Auto_Theta,5.75,6.0373618687533925,17,,,,,,,,True
+gift_eval,bizitobs_application/10S/short,bizitobs_application,short,10S,360.0,60,15.0,2.0,2.0,8834.0,8834.0,8834.0,Auto_Theta,1.11,2.242330238675541,17,,,,,,,,True
+gift_eval,bizitobs_application/10S/medium,bizitobs_application,medium,10S,360.0,600,2.0,2.0,2.0,8834.0,8834.0,8834.0,Auto_Theta,1.78,2.6914183385868085,17,,,,,,,,False
+gift_eval,bizitobs_application/10S/long,bizitobs_application,long,10S,360.0,900,1.0,2.0,2.0,8834.0,8834.0,8834.0,Auto_Theta,2.93,3.2063450561622804,17,,,,,,,,False
+gift_eval,bizitobs_service/10S/short,bizitobs_service,short,10S,360.0,60,15.0,2.0,42.0,8835.0,8835.0,8835.0,Auto_Theta,0.791,1.225305042620374,17,,,,,,,,True
+gift_eval,bizitobs_service/10S/medium,bizitobs_service,medium,10S,360.0,600,2.0,2.0,42.0,8835.0,8835.0,8835.0,Auto_Theta,1.06,1.3205790727650968,17,,,,,,,,False
+gift_eval,bizitobs_service/10S/long,bizitobs_service,long,10S,360.0,900,1.0,2.0,42.0,8835.0,8835.0,8835.0,FLAIR,1.3655651819500736,1.367193469742303,17,,,,,,,,False
+gift_eval,bizitobs_l2c/5T/short,bizitobs_l2c/5T,short,5T,288.0,48,20.0,7.0,7.0,31968.0,31968.0,31968.0,xLSTM-Mixer,0.2405993466626783,0.9860210805885202,17,,,,,,,,True
+gift_eval,bizitobs_l2c/5T/medium,bizitobs_l2c/5T,medium,5T,288.0,480,7.0,7.0,7.0,31968.0,31968.0,31968.0,xLSTM-Mixer,0.4576999498737142,1.2435997989335994,17,,,,,,,,False
+gift_eval,bizitobs_l2c/5T/long,bizitobs_l2c/5T,long,5T,288.0,720,5.0,7.0,7.0,31968.0,31968.0,31968.0,xLSTM-Mixer,0.4898392579666989,1.4542830442631411,17,,,,,,,,False
+gift_eval,bizitobs_l2c/H/short,bizitobs_l2c/H,short,H,24.0,48,6.0,7.0,7.0,2664.0,2664.0,2664.0,iTransformer,0.425,1.214064126760004,17,,,,,,,,True
+gift_eval,bizitobs_l2c/H/medium,bizitobs_l2c/H,medium,H,24.0,480,1.0,7.0,7.0,2664.0,2664.0,2664.0,xLSTM-Mixer,0.520790295098905,1.5102861226255864,17,,,,,,,,False
+gift_eval,bizitobs_l2c/H/long,bizitobs_l2c/H,long,H,24.0,720,1.0,7.0,7.0,2664.0,2664.0,2664.0,Crossformer,0.592,1.4260541525613812,17,,,,,,,,False
+dysts,Aizawa/ppp15/clean,Aizawa,,,,30,,,,,,,NBEATSModel,,,16,15.0,clean,47.771850733802076,True,dysts_data released test trajectory,,,True
+dysts,Aizawa/ppp15/noisy,Aizawa,,,,30,,,,,,,NBEATSModel,,,16,15.0,noisy,72.55685251603153,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,Aizawa/ppp100/clean,Aizawa,,,,200,,,,,,,NBEATSModel,,,16,100.0,clean,20.46087330592668,True,dysts_data released test trajectory,,,False
+dysts,Aizawa/ppp100/noisy,Aizawa,,,,200,,,,,,,NBEATSModel,,,16,100.0,noisy,56.84351107654073,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,AnishchenkoAstakhov/ppp15/clean,AnishchenkoAstakhov,,,,30,,,,,,,TransformerModel,,,16,15.0,clean,28.691921526477866,True,dysts_data released test trajectory,,,True
+dysts,AnishchenkoAstakhov/ppp15/noisy,AnishchenkoAstakhov,,,,30,,,,,,,TransformerModel,,,16,15.0,noisy,61.586025920682474,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,AnishchenkoAstakhov/ppp100/clean,AnishchenkoAstakhov,,,,200,,,,,,,NBEATSModel,,,16,100.0,clean,28.390697650305302,True,dysts_data released test trajectory,,,False
+dysts,AnishchenkoAstakhov/ppp100/noisy,AnishchenkoAstakhov,,,,200,,,,,,,NBEATSModel,,,16,100.0,noisy,57.459425351793506,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,Arneodo/ppp15/clean,Arneodo,,,,30,,,,,,,NBEATSModel,,,16,15.0,clean,9.961340072042816,True,dysts_data released test trajectory,,,True
+dysts,Arneodo/ppp15/noisy,Arneodo,,,,30,,,,,,,RNNModel,,,16,15.0,noisy,38.138351951472316,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,Arneodo/ppp100/clean,Arneodo,,,,200,,,,,,,NBEATSModel,,,16,100.0,clean,10.272922956220608,True,dysts_data released test trajectory,,,False
+dysts,Arneodo/ppp100/noisy,Arneodo,,,,200,,,,,,,NBEATSModel,,,16,100.0,noisy,25.231812049913444,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,ArnoldBeltramiChildress/ppp15/clean,ArnoldBeltramiChildress,,,,30,,,,,,,RNNModel,,,16,15.0,clean,65.2147963856537,True,dysts_data released test trajectory,,,True
+dysts,ArnoldBeltramiChildress/ppp15/noisy,ArnoldBeltramiChildress,,,,30,,,,,,,RNNModel,,,16,15.0,noisy,54.972690408647814,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,ArnoldBeltramiChildress/ppp100/clean,ArnoldBeltramiChildress,,,,200,,,,,,,TCNModel,,,16,100.0,clean,104.04280505945937,True,dysts_data released test trajectory,,,False
+dysts,ArnoldBeltramiChildress/ppp100/noisy,ArnoldBeltramiChildress,,,,200,,,,,,,RNNModel,,,16,100.0,noisy,78.05132626896697,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,ArnoldWeb/ppp15/clean,ArnoldWeb,,,,30,,,,,,,LinearRegressionModel,,,16,15.0,clean,4.174502375206606,True,dysts_data released test trajectory,,,True
+dysts,ArnoldWeb/ppp15/noisy,ArnoldWeb,,,,30,,,,,,,LinearRegressionModel,,,16,15.0,noisy,4.622676124976237,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,ArnoldWeb/ppp100/clean,ArnoldWeb,,,,200,,,,,,,FourTheta,,,16,100.0,clean,3.3667579967052865,True,dysts_data released test trajectory,,,False
+dysts,ArnoldWeb/ppp100/noisy,ArnoldWeb,,,,200,,,,,,,Theta,,,16,100.0,noisy,3.520101234433442,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,BeerRNN/ppp15/clean,BeerRNN,,,,30,,,,,,,TransformerModel,,,16,15.0,clean,33.80790024377659,True,dysts_data released test trajectory,,,True
+dysts,BeerRNN/ppp15/noisy,BeerRNN,,,,30,,,,,,,NBEATSModel,,,16,15.0,noisy,36.23166116866076,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,BeerRNN/ppp100/clean,BeerRNN,,,,200,,,,,,,NBEATSModel,,,16,100.0,clean,33.97081013350611,True,dysts_data released test trajectory,,,False
+dysts,BeerRNN/ppp100/noisy,BeerRNN,,,,200,,,,,,,FFT,,,16,100.0,noisy,41.98307110440233,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,BelousovZhabotinsky/ppp15/clean,BelousovZhabotinsky,,,,30,,,,,,,ARIMA,,,16,15.0,clean,84.85720749106436,True,dysts_data released test trajectory,,,True
+dysts,BelousovZhabotinsky/ppp15/noisy,BelousovZhabotinsky,,,,30,,,,,,,AutoARIMA,,,16,15.0,noisy,103.48265101862579,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,BelousovZhabotinsky/ppp100/clean,BelousovZhabotinsky,,,,200,,,,,,,NaiveDrift,,,16,100.0,clean,72.54966854940241,True,dysts_data released test trajectory,,,False
+dysts,BelousovZhabotinsky/ppp100/noisy,BelousovZhabotinsky,,,,200,,,,,,,NaiveMean,,,16,100.0,noisy,93.96961055131958,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,BickleyJet/ppp15/clean,BickleyJet,,,,30,,,,,,,NBEATSModel,,,16,15.0,clean,2.3225603207031984,True,dysts_data released test trajectory,,,True
+dysts,BickleyJet/ppp15/noisy,BickleyJet,,,,30,,,,,,,NBEATSModel,,,16,15.0,noisy,10.251566585809412,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,BickleyJet/ppp100/clean,BickleyJet,,,,200,,,,,,,NBEATSModel,,,16,100.0,clean,4.050834703654804,True,dysts_data released test trajectory,,,False
+dysts,BickleyJet/ppp100/noisy,BickleyJet,,,,200,,,,,,,NBEATSModel,,,16,100.0,noisy,9.129002530422907,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,Blasius/ppp15/clean,Blasius,,,,30,,,,,,,RandomForest,,,16,15.0,clean,12.36689699574498,True,dysts_data released test trajectory,,,True
+dysts,Blasius/ppp15/noisy,Blasius,,,,30,,,,,,,NBEATSModel,,,16,15.0,noisy,12.663597631267754,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,Blasius/ppp100/clean,Blasius,,,,200,,,,,,,NBEATSModel,,,16,100.0,clean,8.900751752891999,True,dysts_data released test trajectory,,,False
+dysts,Blasius/ppp100/noisy,Blasius,,,,200,,,,,,,TransformerModel,,,16,100.0,noisy,11.523665196969258,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,BlinkingRotlet/ppp15/clean,BlinkingRotlet,,,,30,,,,,,,TransformerModel,,,16,15.0,clean,69.70583432498519,True,dysts_data released test trajectory,,,True
+dysts,BlinkingRotlet/ppp15/noisy,BlinkingRotlet,,,,30,,,,,,,TransformerModel,,,16,15.0,noisy,72.3681172983175,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,BlinkingRotlet/ppp100/clean,BlinkingRotlet,,,,200,,,,,,,TCNModel,,,16,100.0,clean,81.8500906178671,True,dysts_data released test trajectory,,,False
+dysts,BlinkingRotlet/ppp100/noisy,BlinkingRotlet,,,,200,,,,,,,TCNModel,,,16,100.0,noisy,71.46675755937459,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,BlinkingVortex/ppp15/clean,BlinkingVortex,,,,30,,,,,,,NBEATSModel,,,16,15.0,clean,125.05653022815989,True,dysts_data released test trajectory,,,True
+dysts,BlinkingVortex/ppp15/noisy,BlinkingVortex,,,,30,,,,,,,RandomForest,,,16,15.0,noisy,129.42263874470135,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,BlinkingVortex/ppp100/clean,BlinkingVortex,,,,200,,,,,,,RandomForest,,,16,100.0,clean,94.47693216110093,True,dysts_data released test trajectory,,,False
+dysts,BlinkingVortex/ppp100/noisy,BlinkingVortex,,,,200,,,,,,,ARIMA,,,16,100.0,noisy,112.72782571573745,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,Bouali/ppp15/clean,Bouali,,,,30,,,,,,,NBEATSModel,,,16,15.0,clean,32.5671481005032,True,dysts_data released test trajectory,,,True
+dysts,Bouali/ppp15/noisy,Bouali,,,,30,,,,,,,AutoARIMA,,,16,15.0,noisy,135.05419744489205,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,Bouali/ppp100/clean,Bouali,,,,200,,,,,,,NBEATSModel,,,16,100.0,clean,37.822133611468125,True,dysts_data released test trajectory,,,False
+dysts,Bouali/ppp100/noisy,Bouali,,,,200,,,,,,,NBEATSModel,,,16,100.0,noisy,73.6011313906961,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,Bouali2/ppp15/clean,Bouali2,,,,30,,,,,,,RandomForest,,,16,15.0,clean,5.293452877903171,True,dysts_data released test trajectory,,,True
+dysts,Bouali2/ppp15/noisy,Bouali2,,,,30,,,,,,,NBEATSModel,,,16,15.0,noisy,10.972219263053553,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,Bouali2/ppp100/clean,Bouali2,,,,200,,,,,,,NBEATSModel,,,16,100.0,clean,14.985486219632682,True,dysts_data released test trajectory,,,False
+dysts,Bouali2/ppp100/noisy,Bouali2,,,,200,,,,,,,NBEATSModel,,,16,100.0,noisy,12.535788326373156,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,BurkeShaw/ppp15/clean,BurkeShaw,,,,30,,,,,,,NBEATSModel,,,16,15.0,clean,59.21718725906921,True,dysts_data released test trajectory,,,True
+dysts,BurkeShaw/ppp15/noisy,BurkeShaw,,,,30,,,,,,,RNNModel,,,16,15.0,noisy,94.460328014274,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,BurkeShaw/ppp100/clean,BurkeShaw,,,,200,,,,,,,TransformerModel,,,16,100.0,clean,82.83162503133148,True,dysts_data released test trajectory,,,False
+dysts,BurkeShaw/ppp100/noisy,BurkeShaw,,,,200,,,,,,,TransformerModel,,,16,100.0,noisy,95.64348662270767,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,CaTwoPlus/ppp15/clean,CaTwoPlus,,,,30,,,,,,,NBEATSModel,,,16,15.0,clean,5.484615330836712,True,dysts_data released test trajectory,,,True
+dysts,CaTwoPlus/ppp15/noisy,CaTwoPlus,,,,30,,,,,,,NBEATSModel,,,16,15.0,noisy,5.686727776377687,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,CaTwoPlus/ppp100/clean,CaTwoPlus,,,,200,,,,,,,RandomForest,,,16,100.0,clean,5.020888621854035,True,dysts_data released test trajectory,,,False
+dysts,CaTwoPlus/ppp100/noisy,CaTwoPlus,,,,200,,,,,,,FFT,,,16,100.0,noisy,10.28652560891568,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,CaTwoPlusQuasiperiodic/ppp15/clean,CaTwoPlusQuasiperiodic,,,,30,,,,,,,RandomForest,,,16,15.0,clean,4.500080596338325,True,dysts_data released test trajectory,,,True
+dysts,CaTwoPlusQuasiperiodic/ppp15/noisy,CaTwoPlusQuasiperiodic,,,,30,,,,,,,RNNModel,,,16,15.0,noisy,8.896838502513802,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,CaTwoPlusQuasiperiodic/ppp100/clean,CaTwoPlusQuasiperiodic,,,,200,,,,,,,LinearRegressionModel,,,16,100.0,clean,15.401131968897664,True,dysts_data released test trajectory,,,False
+dysts,CaTwoPlusQuasiperiodic/ppp100/noisy,CaTwoPlusQuasiperiodic,,,,200,,,,,,,RNNModel,,,16,100.0,noisy,8.50548568691918,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,CellCycle/ppp15/clean,CellCycle,,,,30,,,,,,,TransformerModel,,,16,15.0,clean,19.760438956949493,True,dysts_data released test trajectory,,,True
+dysts,CellCycle/ppp15/noisy,CellCycle,,,,30,,,,,,,NBEATSModel,,,16,15.0,noisy,14.064193840182876,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,CellCycle/ppp100/clean,CellCycle,,,,200,,,,,,,Theta,,,16,100.0,clean,18.182004312151303,True,dysts_data released test trajectory,,,False
+dysts,CellCycle/ppp100/noisy,CellCycle,,,,200,,,,,,,RNNModel,,,16,100.0,noisy,10.905807468465657,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,CellularNeuralNetwork/ppp15/clean,CellularNeuralNetwork,,,,30,,,,,,,TransformerModel,,,16,15.0,clean,56.97135520424952,True,dysts_data released test trajectory,,,True
+dysts,CellularNeuralNetwork/ppp15/noisy,CellularNeuralNetwork,,,,30,,,,,,,RNNModel,,,16,15.0,noisy,74.22535063175275,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,CellularNeuralNetwork/ppp100/clean,CellularNeuralNetwork,,,,200,,,,,,,NBEATSModel,,,16,100.0,clean,26.30977279809142,True,dysts_data released test trajectory,,,False
+dysts,CellularNeuralNetwork/ppp100/noisy,CellularNeuralNetwork,,,,200,,,,,,,NaiveDrift,,,16,100.0,noisy,38.94689806832426,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,Chen/ppp15/clean,Chen,,,,30,,,,,,,NBEATSModel,,,16,15.0,clean,39.08367617865381,True,dysts_data released test trajectory,,,True
+dysts,Chen/ppp15/noisy,Chen,,,,30,,,,,,,NBEATSModel,,,16,15.0,noisy,42.97283029345936,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,Chen/ppp100/clean,Chen,,,,200,,,,,,,TCNModel,,,16,100.0,clean,86.92931617004572,True,dysts_data released test trajectory,,,False
+dysts,Chen/ppp100/noisy,Chen,,,,200,,,,,,,NBEATSModel,,,16,100.0,noisy,91.86554001669893,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,ChenLee/ppp15/clean,ChenLee,,,,30,,,,,,,NBEATSModel,,,16,15.0,clean,62.288799422533735,True,dysts_data released test trajectory,,,True
+dysts,ChenLee/ppp15/noisy,ChenLee,,,,30,,,,,,,NBEATSModel,,,16,15.0,noisy,109.90209502209251,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,ChenLee/ppp100/clean,ChenLee,,,,200,,,,,,,NBEATSModel,,,16,100.0,clean,67.70009365906587,True,dysts_data released test trajectory,,,False
+dysts,ChenLee/ppp100/noisy,ChenLee,,,,200,,,,,,,FFT,,,16,100.0,noisy,134.1551998331373,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,Chua/ppp15/clean,Chua,,,,30,,,,,,,NBEATSModel,,,16,15.0,clean,16.374891133794485,True,dysts_data released test trajectory,,,True
+dysts,Chua/ppp15/noisy,Chua,,,,30,,,,,,,ARIMA,,,16,15.0,noisy,84.48772252970245,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,Chua/ppp100/clean,Chua,,,,200,,,,,,,NBEATSModel,,,16,100.0,clean,2.7758338146560297,True,dysts_data released test trajectory,,,False
+dysts,Chua/ppp100/noisy,Chua,,,,200,,,,,,,NBEATSModel,,,16,100.0,noisy,22.801621740051413,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,CircadianRhythm/ppp15/clean,CircadianRhythm,,,,30,,,,,,,RandomForest,,,16,15.0,clean,14.824558132615055,True,dysts_data released test trajectory,,,True
+dysts,CircadianRhythm/ppp15/noisy,CircadianRhythm,,,,30,,,,,,,LinearRegressionModel,,,16,15.0,noisy,52.606943599034125,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,CircadianRhythm/ppp100/clean,CircadianRhythm,,,,200,,,,,,,RandomForest,,,16,100.0,clean,38.211800029039054,True,dysts_data released test trajectory,,,False
+dysts,CircadianRhythm/ppp100/noisy,CircadianRhythm,,,,200,,,,,,,NBEATSModel,,,16,100.0,noisy,42.53342105462975,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,CoevolvingPredatorPrey/ppp15/clean,CoevolvingPredatorPrey,,,,30,,,,,,,LinearRegressionModel,,,16,15.0,clean,43.39657114167714,True,dysts_data released test trajectory,,,True
+dysts,CoevolvingPredatorPrey/ppp15/noisy,CoevolvingPredatorPrey,,,,30,,,,,,,LinearRegressionModel,,,16,15.0,noisy,47.045368435517645,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,CoevolvingPredatorPrey/ppp100/clean,CoevolvingPredatorPrey,,,,200,,,,,,,TransformerModel,,,16,100.0,clean,100.46919309425732,True,dysts_data released test trajectory,,,False
+dysts,CoevolvingPredatorPrey/ppp100/noisy,CoevolvingPredatorPrey,,,,200,,,,,,,FFT,,,16,100.0,noisy,99.67662283666893,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,Colpitts/ppp15/clean,Colpitts,,,,30,,,,,,,RandomForest,,,16,15.0,clean,3.814618120462359,True,dysts_data released test trajectory,,,True
+dysts,Colpitts/ppp15/noisy,Colpitts,,,,30,,,,,,,NBEATSModel,,,16,15.0,noisy,3.2157056247277294,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,Colpitts/ppp100/clean,Colpitts,,,,200,,,,,,,RNNModel,,,16,100.0,clean,4.972557003029072,True,dysts_data released test trajectory,,,False
+dysts,Colpitts/ppp100/noisy,Colpitts,,,,200,,,,,,,RNNModel,,,16,100.0,noisy,5.051187627776188,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,Coullet/ppp15/clean,Coullet,,,,30,,,,,,,TransformerModel,,,16,15.0,clean,45.62225551898617,True,dysts_data released test trajectory,,,True
+dysts,Coullet/ppp15/noisy,Coullet,,,,30,,,,,,,TransformerModel,,,16,15.0,noisy,50.2088388778225,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,Coullet/ppp100/clean,Coullet,,,,200,,,,,,,NBEATSModel,,,16,100.0,clean,36.62357950763262,True,dysts_data released test trajectory,,,False
+dysts,Coullet/ppp100/noisy,Coullet,,,,200,,,,,,,TransformerModel,,,16,100.0,noisy,64.14621442409837,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,Dadras/ppp15/clean,Dadras,,,,30,,,,,,,FFT,,,16,15.0,clean,71.69382409817226,True,dysts_data released test trajectory,,,True
+dysts,Dadras/ppp15/noisy,Dadras,,,,30,,,,,,,FFT,,,16,15.0,noisy,93.78185986702745,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,Dadras/ppp100/clean,Dadras,,,,200,,,,,,,RNNModel,,,16,100.0,clean,56.72511810879456,True,dysts_data released test trajectory,,,False
+dysts,Dadras/ppp100/noisy,Dadras,,,,200,,,,,,,NBEATSModel,,,16,100.0,noisy,86.61334866262584,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,DequanLi/ppp15/clean,DequanLi,,,,30,,,,,,,NBEATSModel,,,16,15.0,clean,115.73434467450019,True,dysts_data released test trajectory,,,True
+dysts,DequanLi/ppp15/noisy,DequanLi,,,,30,,,,,,,LinearRegressionModel,,,16,15.0,noisy,105.75509557374416,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,DequanLi/ppp100/clean,DequanLi,,,,200,,,,,,,AutoARIMA,,,16,100.0,clean,18.823754968051592,True,dysts_data released test trajectory,,,False
+dysts,DequanLi/ppp100/noisy,DequanLi,,,,200,,,,,,,RandomForest,,,16,100.0,noisy,34.78320102181252,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,DoubleGyre/ppp15/clean,DoubleGyre,,,,30,,,,,,,NaiveMean,,,16,15.0,clean,16.852002341838734,True,dysts_data released test trajectory,,,True
+dysts,DoubleGyre/ppp15/noisy,DoubleGyre,,,,30,,,,,,,LinearRegressionModel,,,16,15.0,noisy,15.59172990239867,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,DoubleGyre/ppp100/clean,DoubleGyre,,,,200,,,,,,,FFT,,,16,100.0,clean,32.613867062975025,True,dysts_data released test trajectory,,,False
+dysts,DoubleGyre/ppp100/noisy,DoubleGyre,,,,200,,,,,,,FFT,,,16,100.0,noisy,37.22078193527804,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,DoublePendulum/ppp15/clean,DoublePendulum,,,,30,,,,,,,TransformerModel,,,16,15.0,clean,118.71883474294695,True,dysts_data released test trajectory,,,True
+dysts,DoublePendulum/ppp15/noisy,DoublePendulum,,,,30,,,,,,,TransformerModel,,,16,15.0,noisy,119.09566201064771,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,DoublePendulum/ppp100/clean,DoublePendulum,,,,200,,,,,,,RNNModel,,,16,100.0,clean,109.42753337236306,True,dysts_data released test trajectory,,,False
+dysts,DoublePendulum/ppp100/noisy,DoublePendulum,,,,200,,,,,,,NBEATSModel,,,16,100.0,noisy,127.08097493485597,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,Duffing/ppp15/clean,Duffing,,,,30,,,,,,,TransformerModel,,,16,15.0,clean,63.72688911703753,True,dysts_data released test trajectory,,,True
+dysts,Duffing/ppp15/noisy,Duffing,,,,30,,,,,,,NBEATSModel,,,16,15.0,noisy,56.57840574379169,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,Duffing/ppp100/clean,Duffing,,,,200,,,,,,,TransformerModel,,,16,100.0,clean,9.896393009037588,True,dysts_data released test trajectory,,,False
+dysts,Duffing/ppp100/noisy,Duffing,,,,200,,,,,,,NBEATSModel,,,16,100.0,noisy,28.483439431410073,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,ExcitableCell/ppp15/clean,ExcitableCell,,,,30,,,,,,,RandomForest,,,16,15.0,clean,4.541648187095046,True,dysts_data released test trajectory,,,True
+dysts,ExcitableCell/ppp15/noisy,ExcitableCell,,,,30,,,,,,,RandomForest,,,16,15.0,noisy,5.256643832494613,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,ExcitableCell/ppp100/clean,ExcitableCell,,,,200,,,,,,,AutoARIMA,,,16,100.0,clean,8.019982184544068,True,dysts_data released test trajectory,,,False
+dysts,ExcitableCell/ppp100/noisy,ExcitableCell,,,,200,,,,,,,LinearRegressionModel,,,16,100.0,noisy,8.831519878075172,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,Finance/ppp15/clean,Finance,,,,30,,,,,,,RNNModel,,,16,15.0,clean,86.27527206654221,True,dysts_data released test trajectory,,,True
+dysts,Finance/ppp15/noisy,Finance,,,,30,,,,,,,ARIMA,,,16,15.0,noisy,116.58349924014803,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,Finance/ppp100/clean,Finance,,,,200,,,,,,,TransformerModel,,,16,100.0,clean,94.01376767010798,True,dysts_data released test trajectory,,,False
+dysts,Finance/ppp100/noisy,Finance,,,,200,,,,,,,RNNModel,,,16,100.0,noisy,55.99269238716869,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,FluidTrampoline/ppp15/clean,FluidTrampoline,,,,30,,,,,,,RNNModel,,,16,15.0,clean,85.52183137295508,True,dysts_data released test trajectory,,,True
+dysts,FluidTrampoline/ppp15/noisy,FluidTrampoline,,,,30,,,,,,,RNNModel,,,16,15.0,noisy,81.35917490068533,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,FluidTrampoline/ppp100/clean,FluidTrampoline,,,,200,,,,,,,NBEATSModel,,,16,100.0,clean,78.51553312534423,True,dysts_data released test trajectory,,,False
+dysts,FluidTrampoline/ppp100/noisy,FluidTrampoline,,,,200,,,,,,,NBEATSModel,,,16,100.0,noisy,105.87310385914061,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,ForcedBrusselator/ppp15/clean,ForcedBrusselator,,,,30,,,,,,,NBEATSModel,,,16,15.0,clean,3.975159960929521,True,dysts_data released test trajectory,,,True
+dysts,ForcedBrusselator/ppp15/noisy,ForcedBrusselator,,,,30,,,,,,,NBEATSModel,,,16,15.0,noisy,15.154349325170669,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,ForcedBrusselator/ppp100/clean,ForcedBrusselator,,,,200,,,,,,,RNNModel,,,16,100.0,clean,3.9590663290784964,True,dysts_data released test trajectory,,,False
+dysts,ForcedBrusselator/ppp100/noisy,ForcedBrusselator,,,,200,,,,,,,NBEATSModel,,,16,100.0,noisy,10.345072322166398,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,ForcedFitzHughNagumo/ppp15/clean,ForcedFitzHughNagumo,,,,30,,,,,,,RandomForest,,,16,15.0,clean,70.82060961330187,True,dysts_data released test trajectory,,,True
+dysts,ForcedFitzHughNagumo/ppp15/noisy,ForcedFitzHughNagumo,,,,30,,,,,,,NBEATSModel,,,16,15.0,noisy,64.65613844283273,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,ForcedFitzHughNagumo/ppp100/clean,ForcedFitzHughNagumo,,,,200,,,,,,,RNNModel,,,16,100.0,clean,45.815326180032685,True,dysts_data released test trajectory,,,False
+dysts,ForcedFitzHughNagumo/ppp100/noisy,ForcedFitzHughNagumo,,,,200,,,,,,,NBEATSModel,,,16,100.0,noisy,83.83770504018612,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,ForcedVanDerPol/ppp15/clean,ForcedVanDerPol,,,,30,,,,,,,RNNModel,,,16,15.0,clean,26.709072348886902,True,dysts_data released test trajectory,,,True
+dysts,ForcedVanDerPol/ppp15/noisy,ForcedVanDerPol,,,,30,,,,,,,TransformerModel,,,16,15.0,noisy,37.73086566767734,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,ForcedVanDerPol/ppp100/clean,ForcedVanDerPol,,,,200,,,,,,,TransformerModel,,,16,100.0,clean,15.09441401618094,True,dysts_data released test trajectory,,,False
+dysts,ForcedVanDerPol/ppp100/noisy,ForcedVanDerPol,,,,200,,,,,,,FourTheta,,,16,100.0,noisy,47.35831820354314,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,GenesioTesi/ppp15/clean,GenesioTesi,,,,30,,,,,,,NBEATSModel,,,16,15.0,clean,5.155735667233792,True,dysts_data released test trajectory,,,True
+dysts,GenesioTesi/ppp15/noisy,GenesioTesi,,,,30,,,,,,,NBEATSModel,,,16,15.0,noisy,38.32309465783635,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,GenesioTesi/ppp100/clean,GenesioTesi,,,,200,,,,,,,NBEATSModel,,,16,100.0,clean,40.741411363087614,True,dysts_data released test trajectory,,,False
+dysts,GenesioTesi/ppp100/noisy,GenesioTesi,,,,200,,,,,,,TransformerModel,,,16,100.0,noisy,109.92812757287255,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,GuckenheimerHolmes/ppp15/clean,GuckenheimerHolmes,,,,30,,,,,,,TransformerModel,,,16,15.0,clean,39.33570026340405,True,dysts_data released test trajectory,,,True
+dysts,GuckenheimerHolmes/ppp15/noisy,GuckenheimerHolmes,,,,30,,,,,,,NBEATSModel,,,16,15.0,noisy,119.63103060290614,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,GuckenheimerHolmes/ppp100/clean,GuckenheimerHolmes,,,,200,,,,,,,NBEATSModel,,,16,100.0,clean,65.88082678939857,True,dysts_data released test trajectory,,,False
+dysts,GuckenheimerHolmes/ppp100/noisy,GuckenheimerHolmes,,,,200,,,,,,,AutoARIMA,,,16,100.0,noisy,114.94232041326914,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,Hadley/ppp15/clean,Hadley,,,,30,,,,,,,NBEATSModel,,,16,15.0,clean,18.578468178580348,True,dysts_data released test trajectory,,,True
+dysts,Hadley/ppp15/noisy,Hadley,,,,30,,,,,,,TransformerModel,,,16,15.0,noisy,16.157581688098958,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,Hadley/ppp100/clean,Hadley,,,,200,,,,,,,LinearRegressionModel,,,16,100.0,clean,23.001032088103063,True,dysts_data released test trajectory,,,False
+dysts,Hadley/ppp100/noisy,Hadley,,,,200,,,,,,,NBEATSModel,,,16,100.0,noisy,16.3061652550381,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,Halvorsen/ppp15/clean,Halvorsen,,,,30,,,,,,,NBEATSModel,,,16,15.0,clean,51.78124467850249,True,dysts_data released test trajectory,,,True
+dysts,Halvorsen/ppp15/noisy,Halvorsen,,,,30,,,,,,,TransformerModel,,,16,15.0,noisy,75.00912475355801,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,Halvorsen/ppp100/clean,Halvorsen,,,,200,,,,,,,NBEATSModel,,,16,100.0,clean,59.10169813906626,True,dysts_data released test trajectory,,,False
+dysts,Halvorsen/ppp100/noisy,Halvorsen,,,,200,,,,,,,LinearRegressionModel,,,16,100.0,noisy,70.13939555722952,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,HastingsPowell/ppp15/clean,HastingsPowell,,,,30,,,,,,,NBEATSModel,,,16,15.0,clean,6.9933193590994485,True,dysts_data released test trajectory,,,True
+dysts,HastingsPowell/ppp15/noisy,HastingsPowell,,,,30,,,,,,,NBEATSModel,,,16,15.0,noisy,13.758420633567992,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,HastingsPowell/ppp100/clean,HastingsPowell,,,,200,,,,,,,NBEATSModel,,,16,100.0,clean,3.6761947822712213,True,dysts_data released test trajectory,,,False
+dysts,HastingsPowell/ppp100/noisy,HastingsPowell,,,,200,,,,,,,NBEATSModel,,,16,100.0,noisy,9.651860400549577,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,HenonHeiles/ppp15/clean,HenonHeiles,,,,30,,,,,,,NBEATSModel,,,16,15.0,clean,16.253368618717236,True,dysts_data released test trajectory,,,True
+dysts,HenonHeiles/ppp15/noisy,HenonHeiles,,,,30,,,,,,,NBEATSModel,,,16,15.0,noisy,53.53349892531504,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,HenonHeiles/ppp100/clean,HenonHeiles,,,,200,,,,,,,AutoARIMA,,,16,100.0,clean,46.94851809769625,True,dysts_data released test trajectory,,,False
+dysts,HenonHeiles/ppp100/noisy,HenonHeiles,,,,200,,,,,,,TransformerModel,,,16,100.0,noisy,76.66187389114612,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,HindmarshRose/ppp15/clean,HindmarshRose,,,,30,,,,,,,NBEATSModel,,,16,15.0,clean,81.86516094506166,True,dysts_data released test trajectory,,,True
+dysts,HindmarshRose/ppp15/noisy,HindmarshRose,,,,30,,,,,,,FFT,,,16,15.0,noisy,100.18088924217159,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,HindmarshRose/ppp100/clean,HindmarshRose,,,,200,,,,,,,FFT,,,16,100.0,clean,109.06236089267844,True,dysts_data released test trajectory,,,False
+dysts,HindmarshRose/ppp100/noisy,HindmarshRose,,,,200,,,,,,,TransformerModel,,,16,100.0,noisy,108.17390173279242,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,Hopfield/ppp15/clean,Hopfield,,,,30,,,,,,,NaiveSeasonal,,,16,15.0,clean,106.83955912913225,True,dysts_data released test trajectory,,,True
+dysts,Hopfield/ppp15/noisy,Hopfield,,,,30,,,,,,,ARIMA,,,16,15.0,noisy,104.30020055594953,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,Hopfield/ppp100/clean,Hopfield,,,,200,,,,,,,LinearRegressionModel,,,16,100.0,clean,92.15563573929956,True,dysts_data released test trajectory,,,False
+dysts,Hopfield/ppp100/noisy,Hopfield,,,,200,,,,,,,RNNModel,,,16,100.0,noisy,77.61402685954386,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,HyperBao/ppp15/clean,HyperBao,,,,30,,,,,,,RNNModel,,,16,15.0,clean,129.12358171129904,True,dysts_data released test trajectory,,,True
+dysts,HyperBao/ppp15/noisy,HyperBao,,,,30,,,,,,,RandomForest,,,16,15.0,noisy,109.13434070300208,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,HyperBao/ppp100/clean,HyperBao,,,,200,,,,,,,NBEATSModel,,,16,100.0,clean,73.33653221784179,True,dysts_data released test trajectory,,,False
+dysts,HyperBao/ppp100/noisy,HyperBao,,,,200,,,,,,,NBEATSModel,,,16,100.0,noisy,69.9819264123174,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,HyperCai/ppp15/clean,HyperCai,,,,30,,,,,,,ARIMA,,,16,15.0,clean,105.807461014954,True,dysts_data released test trajectory,,,True
+dysts,HyperCai/ppp15/noisy,HyperCai,,,,30,,,,,,,RandomForest,,,16,15.0,noisy,115.31292549779835,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,HyperCai/ppp100/clean,HyperCai,,,,200,,,,,,,NaiveDrift,,,16,100.0,clean,96.1296924433801,True,dysts_data released test trajectory,,,False
+dysts,HyperCai/ppp100/noisy,HyperCai,,,,200,,,,,,,NaiveSeasonal,,,16,100.0,noisy,122.80648832126899,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,HyperJha/ppp15/clean,HyperJha,,,,30,,,,,,,FFT,,,16,15.0,clean,105.15007277025859,True,dysts_data released test trajectory,,,True
+dysts,HyperJha/ppp15/noisy,HyperJha,,,,30,,,,,,,FFT,,,16,15.0,noisy,98.18897756476372,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,HyperJha/ppp100/clean,HyperJha,,,,200,,,,,,,ExponentialSmoothing,,,16,100.0,clean,134.41383443832893,True,dysts_data released test trajectory,,,False
+dysts,HyperJha/ppp100/noisy,HyperJha,,,,200,,,,,,,TransformerModel,,,16,100.0,noisy,121.33614379814794,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,HyperLorenz/ppp15/clean,HyperLorenz,,,,30,,,,,,,NBEATSModel,,,16,15.0,clean,26.34711430783383,True,dysts_data released test trajectory,,,True
+dysts,HyperLorenz/ppp15/noisy,HyperLorenz,,,,30,,,,,,,RNNModel,,,16,15.0,noisy,74.40399400811427,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,HyperLorenz/ppp100/clean,HyperLorenz,,,,200,,,,,,,TCNModel,,,16,100.0,clean,71.7475520008004,True,dysts_data released test trajectory,,,False
+dysts,HyperLorenz/ppp100/noisy,HyperLorenz,,,,200,,,,,,,NBEATSModel,,,16,100.0,noisy,58.03781982768067,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,HyperLu/ppp15/clean,HyperLu,,,,30,,,,,,,ARIMA,,,16,15.0,clean,112.7284837188228,True,dysts_data released test trajectory,,,True
+dysts,HyperLu/ppp15/noisy,HyperLu,,,,30,,,,,,,RNNModel,,,16,15.0,noisy,74.38731259962854,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,HyperLu/ppp100/clean,HyperLu,,,,200,,,,,,,TransformerModel,,,16,100.0,clean,97.23347813990809,True,dysts_data released test trajectory,,,False
+dysts,HyperLu/ppp100/noisy,HyperLu,,,,200,,,,,,,FFT,,,16,100.0,noisy,108.86390904132462,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,HyperPang/ppp15/clean,HyperPang,,,,30,,,,,,,RNNModel,,,16,15.0,clean,80.3614387033326,True,dysts_data released test trajectory,,,True
+dysts,HyperPang/ppp15/noisy,HyperPang,,,,30,,,,,,,ARIMA,,,16,15.0,noisy,118.83010765846247,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,HyperPang/ppp100/clean,HyperPang,,,,200,,,,,,,TCNModel,,,16,100.0,clean,106.93146146810675,True,dysts_data released test trajectory,,,False
+dysts,HyperPang/ppp100/noisy,HyperPang,,,,200,,,,,,,RNNModel,,,16,100.0,noisy,60.13296108719264,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,HyperQi/ppp15/clean,HyperQi,,,,30,,,,,,,ExponentialSmoothing,,,16,15.0,clean,95.72679821054727,True,dysts_data released test trajectory,,,True
+dysts,HyperQi/ppp15/noisy,HyperQi,,,,30,,,,,,,ExponentialSmoothing,,,16,15.0,noisy,82.5616635218086,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,HyperQi/ppp100/clean,HyperQi,,,,200,,,,,,,TransformerModel,,,16,100.0,clean,85.22584371242947,True,dysts_data released test trajectory,,,False
+dysts,HyperQi/ppp100/noisy,HyperQi,,,,200,,,,,,,ExponentialSmoothing,,,16,100.0,noisy,101.9700032609885,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,HyperRossler/ppp15/clean,HyperRossler,,,,30,,,,,,,LinearRegressionModel,,,16,15.0,clean,20.790765903345143,True,dysts_data released test trajectory,,,True
+dysts,HyperRossler/ppp15/noisy,HyperRossler,,,,30,,,,,,,Prophet,,,16,15.0,noisy,43.125126115791126,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,HyperRossler/ppp100/clean,HyperRossler,,,,200,,,,,,,NaiveSeasonal,,,16,100.0,clean,90.1239430281752,True,dysts_data released test trajectory,,,False
+dysts,HyperRossler/ppp100/noisy,HyperRossler,,,,200,,,,,,,ARIMA,,,16,100.0,noisy,98.80761752059492,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,HyperWang/ppp15/clean,HyperWang,,,,30,,,,,,,RNNModel,,,16,15.0,clean,101.4222385448248,True,dysts_data released test trajectory,,,True
+dysts,HyperWang/ppp15/noisy,HyperWang,,,,30,,,,,,,LinearRegressionModel,,,16,15.0,noisy,105.86938715802911,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,HyperWang/ppp100/clean,HyperWang,,,,200,,,,,,,TransformerModel,,,16,100.0,clean,102.37819967609083,True,dysts_data released test trajectory,,,False
+dysts,HyperWang/ppp100/noisy,HyperWang,,,,200,,,,,,,TransformerModel,,,16,100.0,noisy,117.00650836236281,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,HyperXu/ppp15/clean,HyperXu,,,,30,,,,,,,FFT,,,16,15.0,clean,135.80548256617726,True,dysts_data released test trajectory,,,True
+dysts,HyperXu/ppp15/noisy,HyperXu,,,,30,,,,,,,TransformerModel,,,16,15.0,noisy,136.1998758783524,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,HyperXu/ppp100/clean,HyperXu,,,,200,,,,,,,RNNModel,,,16,100.0,clean,87.58356566929241,True,dysts_data released test trajectory,,,False
+dysts,HyperXu/ppp100/noisy,HyperXu,,,,200,,,,,,,RNNModel,,,16,100.0,noisy,120.73403730576344,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,HyperYan/ppp15/clean,HyperYan,,,,30,,,,,,,NBEATSModel,,,16,15.0,clean,42.36868490941655,True,dysts_data released test trajectory,,,True
+dysts,HyperYan/ppp15/noisy,HyperYan,,,,30,,,,,,,NBEATSModel,,,16,15.0,noisy,75.04605481331753,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,HyperYan/ppp100/clean,HyperYan,,,,200,,,,,,,RandomForest,,,16,100.0,clean,101.28211886435423,True,dysts_data released test trajectory,,,False
+dysts,HyperYan/ppp100/noisy,HyperYan,,,,200,,,,,,,TransformerModel,,,16,100.0,noisy,110.52662515018194,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,HyperYangChen/ppp15/clean,HyperYangChen,,,,30,,,,,,,NBEATSModel,,,16,15.0,clean,39.348885642861426,True,dysts_data released test trajectory,,,True
+dysts,HyperYangChen/ppp15/noisy,HyperYangChen,,,,30,,,,,,,RNNModel,,,16,15.0,noisy,44.92495856115662,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,HyperYangChen/ppp100/clean,HyperYangChen,,,,200,,,,,,,NBEATSModel,,,16,100.0,clean,81.84820431367373,True,dysts_data released test trajectory,,,False
+dysts,HyperYangChen/ppp100/noisy,HyperYangChen,,,,200,,,,,,,TransformerModel,,,16,100.0,noisy,83.75242427965908,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,IkedaDelay/ppp15/clean,IkedaDelay,,,,30,,,,,,,AutoARIMA,,,16,15.0,clean,94.62741023784919,True,dysts_data released test trajectory,,,True
+dysts,IkedaDelay/ppp15/noisy,IkedaDelay,,,,30,,,,,,,AutoARIMA,,,16,15.0,noisy,108.81094313015392,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,IkedaDelay/ppp100/clean,IkedaDelay,,,,200,,,,,,,NaiveDrift,,,16,100.0,clean,116.18909140628845,True,dysts_data released test trajectory,,,False
+dysts,IkedaDelay/ppp100/noisy,IkedaDelay,,,,200,,,,,,,Prophet,,,16,100.0,noisy,125.88997620408075,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,IsothermalChemical/ppp15/clean,IsothermalChemical,,,,30,,,,,,,NBEATSModel,,,16,15.0,clean,5.066801865921662,True,dysts_data released test trajectory,,,True
+dysts,IsothermalChemical/ppp15/noisy,IsothermalChemical,,,,30,,,,,,,ARIMA,,,16,15.0,noisy,8.39241809408266,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,IsothermalChemical/ppp100/clean,IsothermalChemical,,,,200,,,,,,,Theta,,,16,100.0,clean,5.630127559175755,True,dysts_data released test trajectory,,,False
+dysts,IsothermalChemical/ppp100/noisy,IsothermalChemical,,,,200,,,,,,,Theta,,,16,100.0,noisy,6.263478353068096,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,ItikBanksTumor/ppp15/clean,ItikBanksTumor,,,,30,,,,,,,FourTheta,,,16,15.0,clean,78.21246253235319,True,dysts_data released test trajectory,,,True
+dysts,ItikBanksTumor/ppp15/noisy,ItikBanksTumor,,,,30,,,,,,,Prophet,,,16,15.0,noisy,91.90282746394523,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,ItikBanksTumor/ppp100/clean,ItikBanksTumor,,,,200,,,,,,,RandomForest,,,16,100.0,clean,19.652843613147276,True,dysts_data released test trajectory,,,False
+dysts,ItikBanksTumor/ppp100/noisy,ItikBanksTumor,,,,200,,,,,,,TCNModel,,,16,100.0,noisy,84.35327517468971,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,JerkCircuit/ppp15/clean,JerkCircuit,,,,30,,,,,,,AutoARIMA,,,16,15.0,clean,59.476015601168896,True,dysts_data released test trajectory,,,True
+dysts,JerkCircuit/ppp15/noisy,JerkCircuit,,,,30,,,,,,,RNNModel,,,16,15.0,noisy,53.300259477384145,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,JerkCircuit/ppp100/clean,JerkCircuit,,,,200,,,,,,,NBEATSModel,,,16,100.0,clean,21.650457394454968,True,dysts_data released test trajectory,,,False
+dysts,JerkCircuit/ppp100/noisy,JerkCircuit,,,,200,,,,,,,AutoARIMA,,,16,100.0,noisy,59.70497651448411,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,KawczynskiStrizhak/ppp15/clean,KawczynskiStrizhak,,,,30,,,,,,,RNNModel,,,16,15.0,clean,12.17638087283197,True,dysts_data released test trajectory,,,True
+dysts,KawczynskiStrizhak/ppp15/noisy,KawczynskiStrizhak,,,,30,,,,,,,FFT,,,16,15.0,noisy,88.0060346507479,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,KawczynskiStrizhak/ppp100/clean,KawczynskiStrizhak,,,,200,,,,,,,RNNModel,,,16,100.0,clean,5.822378213343694,True,dysts_data released test trajectory,,,False
+dysts,KawczynskiStrizhak/ppp100/noisy,KawczynskiStrizhak,,,,200,,,,,,,NaiveDrift,,,16,100.0,noisy,10.423336646832736,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,Laser/ppp15/clean,Laser,,,,30,,,,,,,RandomForest,,,16,15.0,clean,84.08283177093342,True,dysts_data released test trajectory,,,True
+dysts,Laser/ppp15/noisy,Laser,,,,30,,,,,,,TransformerModel,,,16,15.0,noisy,88.98436438366404,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,Laser/ppp100/clean,Laser,,,,200,,,,,,,NBEATSModel,,,16,100.0,clean,23.092307906012635,True,dysts_data released test trajectory,,,False
+dysts,Laser/ppp100/noisy,Laser,,,,200,,,,,,,NBEATSModel,,,16,100.0,noisy,46.5295238277146,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,LiuChen/ppp15/clean,LiuChen,,,,30,,,,,,,NaiveDrift,,,16,15.0,clean,89.05210139076165,True,dysts_data released test trajectory,,,True
+dysts,LiuChen/ppp15/noisy,LiuChen,,,,30,,,,,,,ExponentialSmoothing,,,16,15.0,noisy,90.95294105074781,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,LiuChen/ppp100/clean,LiuChen,,,,200,,,,,,,FFT,,,16,100.0,clean,116.46600885739838,True,dysts_data released test trajectory,,,False
+dysts,LiuChen/ppp100/noisy,LiuChen,,,,200,,,,,,,FFT,,,16,100.0,noisy,115.24996679305023,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,Lorenz/ppp15/clean,Lorenz,,,,30,,,,,,,NBEATSModel,,,16,15.0,clean,76.48388398739301,True,dysts_data released test trajectory,,,True
+dysts,Lorenz/ppp15/noisy,Lorenz,,,,30,,,,,,,RNNModel,,,16,15.0,noisy,118.03454700866712,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,Lorenz/ppp100/clean,Lorenz,,,,200,,,,,,,FFT,,,16,100.0,clean,95.65948560618234,True,dysts_data released test trajectory,,,False
+dysts,Lorenz/ppp100/noisy,Lorenz,,,,200,,,,,,,RNNModel,,,16,100.0,noisy,70.32179883105763,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,Lorenz84/ppp15/clean,Lorenz84,,,,30,,,,,,,RNNModel,,,16,15.0,clean,106.67966594176761,True,dysts_data released test trajectory,,,True
+dysts,Lorenz84/ppp15/noisy,Lorenz84,,,,30,,,,,,,FFT,,,16,15.0,noisy,120.41364401630284,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,Lorenz84/ppp100/clean,Lorenz84,,,,200,,,,,,,NBEATSModel,,,16,100.0,clean,89.06962415224984,True,dysts_data released test trajectory,,,False
+dysts,Lorenz84/ppp100/noisy,Lorenz84,,,,200,,,,,,,RNNModel,,,16,100.0,noisy,105.05554327530963,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,Lorenz96/ppp15/clean,Lorenz96,,,,30,,,,,,,FourTheta,,,16,15.0,clean,76.6140923432076,True,dysts_data released test trajectory,,,True
+dysts,Lorenz96/ppp15/noisy,Lorenz96,,,,30,,,,,,,TransformerModel,,,16,15.0,noisy,88.67226820143716,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,Lorenz96/ppp100/clean,Lorenz96,,,,200,,,,,,,TransformerModel,,,16,100.0,clean,111.01118188916439,True,dysts_data released test trajectory,,,False
+dysts,Lorenz96/ppp100/noisy,Lorenz96,,,,200,,,,,,,FFT,,,16,100.0,noisy,120.01161805608984,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,LorenzBounded/ppp15/clean,LorenzBounded,,,,30,,,,,,,NBEATSModel,,,16,15.0,clean,40.571954028995904,True,dysts_data released test trajectory,,,True
+dysts,LorenzBounded/ppp15/noisy,LorenzBounded,,,,30,,,,,,,NBEATSModel,,,16,15.0,noisy,68.49262837635064,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,LorenzBounded/ppp100/clean,LorenzBounded,,,,200,,,,,,,NBEATSModel,,,16,100.0,clean,73.27195130958579,True,dysts_data released test trajectory,,,False
+dysts,LorenzBounded/ppp100/noisy,LorenzBounded,,,,200,,,,,,,NBEATSModel,,,16,100.0,noisy,72.74017459286506,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,LorenzCoupled/ppp15/clean,LorenzCoupled,,,,30,,,,,,,FFT,,,16,15.0,clean,161.08799522142917,True,dysts_data released test trajectory,,,True
+dysts,LorenzCoupled/ppp15/noisy,LorenzCoupled,,,,30,,,,,,,TransformerModel,,,16,15.0,noisy,70.44321110737137,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,LorenzCoupled/ppp100/clean,LorenzCoupled,,,,200,,,,,,,RNNModel,,,16,100.0,clean,29.17333447212268,True,dysts_data released test trajectory,,,False
+dysts,LorenzCoupled/ppp100/noisy,LorenzCoupled,,,,200,,,,,,,RNNModel,,,16,100.0,noisy,55.956234469767594,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,LorenzStenflo/ppp15/clean,LorenzStenflo,,,,30,,,,,,,RNNModel,,,16,15.0,clean,46.70365080774869,True,dysts_data released test trajectory,,,True
+dysts,LorenzStenflo/ppp15/noisy,LorenzStenflo,,,,30,,,,,,,RNNModel,,,16,15.0,noisy,89.20121118803216,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,LorenzStenflo/ppp100/clean,LorenzStenflo,,,,200,,,,,,,RandomForest,,,16,100.0,clean,89.52224892324018,True,dysts_data released test trajectory,,,False
+dysts,LorenzStenflo/ppp100/noisy,LorenzStenflo,,,,200,,,,,,,RandomForest,,,16,100.0,noisy,112.39356247935142,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,LuChen/ppp15/clean,LuChen,,,,30,,,,,,,NBEATSModel,,,16,15.0,clean,25.875852613704097,True,dysts_data released test trajectory,,,True
+dysts,LuChen/ppp15/noisy,LuChen,,,,30,,,,,,,RNNModel,,,16,15.0,noisy,53.97923709352731,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,LuChen/ppp100/clean,LuChen,,,,200,,,,,,,RNNModel,,,16,100.0,clean,10.85018043904147,True,dysts_data released test trajectory,,,False
+dysts,LuChen/ppp100/noisy,LuChen,,,,200,,,,,,,RNNModel,,,16,100.0,noisy,38.48884372075587,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,LuChenCheng/ppp15/clean,LuChenCheng,,,,30,,,,,,,RNNModel,,,16,15.0,clean,32.564853912065686,True,dysts_data released test trajectory,,,True
+dysts,LuChenCheng/ppp15/noisy,LuChenCheng,,,,30,,,,,,,NBEATSModel,,,16,15.0,noisy,61.203054194791825,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,LuChenCheng/ppp100/clean,LuChenCheng,,,,200,,,,,,,NBEATSModel,,,16,100.0,clean,15.3953047853491,True,dysts_data released test trajectory,,,False
+dysts,LuChenCheng/ppp100/noisy,LuChenCheng,,,,200,,,,,,,FFT,,,16,100.0,noisy,52.014433874654195,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,MacArthur/ppp15/clean,MacArthur,,,,30,,,,,,,Theta,,,16,15.0,clean,20.436361501308493,True,dysts_data released test trajectory,,,True
+dysts,MacArthur/ppp15/noisy,MacArthur,,,,30,,,,,,,RandomForest,,,16,15.0,noisy,20.046994633400743,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,MacArthur/ppp100/clean,MacArthur,,,,200,,,,,,,FourTheta,,,16,100.0,clean,11.662997115181058,True,dysts_data released test trajectory,,,False
+dysts,MacArthur/ppp100/noisy,MacArthur,,,,200,,,,,,,Theta,,,16,100.0,noisy,11.673634439512085,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,MackeyGlass/ppp15/clean,MackeyGlass,,,,30,,,,,,,NBEATSModel,,,16,15.0,clean,1.1085255106345164,True,dysts_data released test trajectory,,,True
+dysts,MackeyGlass/ppp15/noisy,MackeyGlass,,,,30,,,,,,,NBEATSModel,,,16,15.0,noisy,8.531323029034365,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,MackeyGlass/ppp100/clean,MackeyGlass,,,,200,,,,,,,NBEATSModel,,,16,100.0,clean,2.7959848929956896,True,dysts_data released test trajectory,,,False
+dysts,MackeyGlass/ppp100/noisy,MackeyGlass,,,,200,,,,,,,NBEATSModel,,,16,100.0,noisy,9.443941523461751,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,MooreSpiegel/ppp15/clean,MooreSpiegel,,,,30,,,,,,,NBEATSModel,,,16,15.0,clean,16.51719210676981,True,dysts_data released test trajectory,,,True
+dysts,MooreSpiegel/ppp15/noisy,MooreSpiegel,,,,30,,,,,,,RandomForest,,,16,15.0,noisy,50.6329984385088,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,MooreSpiegel/ppp100/clean,MooreSpiegel,,,,200,,,,,,,FFT,,,16,100.0,clean,75.78885412535234,True,dysts_data released test trajectory,,,False
+dysts,MooreSpiegel/ppp100/noisy,MooreSpiegel,,,,200,,,,,,,FFT,,,16,100.0,noisy,76.69806880650154,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,MultiChua/ppp15/clean,MultiChua,,,,30,,,,,,,RandomForest,,,16,15.0,clean,9.460572710142259,True,dysts_data released test trajectory,,,True
+dysts,MultiChua/ppp15/noisy,MultiChua,,,,30,,,,,,,RandomForest,,,16,15.0,noisy,17.190736978559567,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,MultiChua/ppp100/clean,MultiChua,,,,200,,,,,,,NBEATSModel,,,16,100.0,clean,43.944685699502614,True,dysts_data released test trajectory,,,False
+dysts,MultiChua/ppp100/noisy,MultiChua,,,,200,,,,,,,RNNModel,,,16,100.0,noisy,45.8256495009215,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,NewtonLiepnik/ppp15/clean,NewtonLiepnik,,,,30,,,,,,,NBEATSModel,,,16,15.0,clean,42.14411114037768,True,dysts_data released test trajectory,,,True
+dysts,NewtonLiepnik/ppp15/noisy,NewtonLiepnik,,,,30,,,,,,,RandomForest,,,16,15.0,noisy,68.30056907978773,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,NewtonLiepnik/ppp100/clean,NewtonLiepnik,,,,200,,,,,,,RNNModel,,,16,100.0,clean,105.8347651919914,True,dysts_data released test trajectory,,,False
+dysts,NewtonLiepnik/ppp100/noisy,NewtonLiepnik,,,,200,,,,,,,FFT,,,16,100.0,noisy,113.55252084255969,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,NoseHoover/ppp15/clean,NoseHoover,,,,30,,,,,,,FFT,,,16,15.0,clean,64.95035292421568,True,dysts_data released test trajectory,,,True
+dysts,NoseHoover/ppp15/noisy,NoseHoover,,,,30,,,,,,,FFT,,,16,15.0,noisy,76.86484815358845,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,NoseHoover/ppp100/clean,NoseHoover,,,,200,,,,,,,NBEATSModel,,,16,100.0,clean,38.85866560193757,True,dysts_data released test trajectory,,,False
+dysts,NoseHoover/ppp100/noisy,NoseHoover,,,,200,,,,,,,NBEATSModel,,,16,100.0,noisy,60.66289460807186,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,NuclearQuadrupole/ppp15/clean,NuclearQuadrupole,,,,30,,,,,,,TransformerModel,,,16,15.0,clean,74.73354988722576,True,dysts_data released test trajectory,,,True
+dysts,NuclearQuadrupole/ppp15/noisy,NuclearQuadrupole,,,,30,,,,,,,TransformerModel,,,16,15.0,noisy,74.51291948712789,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,NuclearQuadrupole/ppp100/clean,NuclearQuadrupole,,,,200,,,,,,,FourTheta,,,16,100.0,clean,74.34400636328536,True,dysts_data released test trajectory,,,False
+dysts,NuclearQuadrupole/ppp100/noisy,NuclearQuadrupole,,,,200,,,,,,,FourTheta,,,16,100.0,noisy,80.63838211030085,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,OscillatingFlow/ppp15/clean,OscillatingFlow,,,,30,,,,,,,TransformerModel,,,16,15.0,clean,99.67911468078685,True,dysts_data released test trajectory,,,True
+dysts,OscillatingFlow/ppp15/noisy,OscillatingFlow,,,,30,,,,,,,TransformerModel,,,16,15.0,noisy,112.55894711600185,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,OscillatingFlow/ppp100/clean,OscillatingFlow,,,,200,,,,,,,RandomForest,,,16,100.0,clean,97.98215320244464,True,dysts_data released test trajectory,,,False
+dysts,OscillatingFlow/ppp100/noisy,OscillatingFlow,,,,200,,,,,,,Theta,,,16,100.0,noisy,119.6641381725513,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,PanXuZhou/ppp15/clean,PanXuZhou,,,,30,,,,,,,NBEATSModel,,,16,15.0,clean,54.72764727524056,True,dysts_data released test trajectory,,,True
+dysts,PanXuZhou/ppp15/noisy,PanXuZhou,,,,30,,,,,,,RNNModel,,,16,15.0,noisy,123.19241045134359,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,PanXuZhou/ppp100/clean,PanXuZhou,,,,200,,,,,,,NBEATSModel,,,16,100.0,clean,20.58830884460373,True,dysts_data released test trajectory,,,False
+dysts,PanXuZhou/ppp100/noisy,PanXuZhou,,,,200,,,,,,,TCNModel,,,16,100.0,noisy,61.80833392688642,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,PehlivanWei/ppp15/clean,PehlivanWei,,,,30,,,,,,,TransformerModel,,,16,15.0,clean,41.4448970832635,True,dysts_data released test trajectory,,,True
+dysts,PehlivanWei/ppp15/noisy,PehlivanWei,,,,30,,,,,,,TransformerModel,,,16,15.0,noisy,70.61661960702206,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,PehlivanWei/ppp100/clean,PehlivanWei,,,,200,,,,,,,NBEATSModel,,,16,100.0,clean,50.421563577144255,True,dysts_data released test trajectory,,,False
+dysts,PehlivanWei/ppp100/noisy,PehlivanWei,,,,200,,,,,,,TransformerModel,,,16,100.0,noisy,118.38741337751561,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,PiecewiseCircuit/ppp15/clean,PiecewiseCircuit,,,,30,,,,,,,RandomForest,,,16,15.0,clean,105.1755886231919,True,dysts_data released test trajectory,,,True
+dysts,PiecewiseCircuit/ppp15/noisy,PiecewiseCircuit,,,,30,,,,,,,RandomForest,,,16,15.0,noisy,102.86312324226347,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,PiecewiseCircuit/ppp100/clean,PiecewiseCircuit,,,,200,,,,,,,NBEATSModel,,,16,100.0,clean,44.34042036830186,True,dysts_data released test trajectory,,,False
+dysts,PiecewiseCircuit/ppp100/noisy,PiecewiseCircuit,,,,200,,,,,,,TransformerModel,,,16,100.0,noisy,70.50471505017124,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,Qi/ppp15/clean,Qi,,,,30,,,,,,,NBEATSModel,,,16,15.0,clean,60.95709158434064,True,dysts_data released test trajectory,,,True
+dysts,Qi/ppp15/noisy,Qi,,,,30,,,,,,,RNNModel,,,16,15.0,noisy,102.6982960223991,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,Qi/ppp100/clean,Qi,,,,200,,,,,,,TCNModel,,,16,100.0,clean,114.52508774762507,True,dysts_data released test trajectory,,,False
+dysts,Qi/ppp100/noisy,Qi,,,,200,,,,,,,NBEATSModel,,,16,100.0,noisy,113.73541898332884,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,QiChen/ppp15/clean,QiChen,,,,30,,,,,,,RNNModel,,,16,15.0,clean,70.58384496329853,True,dysts_data released test trajectory,,,True
+dysts,QiChen/ppp15/noisy,QiChen,,,,30,,,,,,,FFT,,,16,15.0,noisy,116.83920758736008,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,QiChen/ppp100/clean,QiChen,,,,200,,,,,,,NBEATSModel,,,16,100.0,clean,58.62766509290099,True,dysts_data released test trajectory,,,False
+dysts,QiChen/ppp100/noisy,QiChen,,,,200,,,,,,,RandomForest,,,16,100.0,noisy,95.65814268698806,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,RabinovichFabrikant/ppp15/clean,RabinovichFabrikant,,,,30,,,,,,,NBEATSModel,,,16,15.0,clean,18.33553190351892,True,dysts_data released test trajectory,,,True
+dysts,RabinovichFabrikant/ppp15/noisy,RabinovichFabrikant,,,,30,,,,,,,ARIMA,,,16,15.0,noisy,22.16971454393837,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,RabinovichFabrikant/ppp100/clean,RabinovichFabrikant,,,,200,,,,,,,RNNModel,,,16,100.0,clean,9.857791737948087,True,dysts_data released test trajectory,,,False
+dysts,RabinovichFabrikant/ppp100/noisy,RabinovichFabrikant,,,,200,,,,,,,TransformerModel,,,16,100.0,noisy,22.794679843802378,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,RayleighBenard/ppp15/clean,RayleighBenard,,,,30,,,,,,,RNNModel,,,16,15.0,clean,100.4713297885957,True,dysts_data released test trajectory,,,True
+dysts,RayleighBenard/ppp15/noisy,RayleighBenard,,,,30,,,,,,,NBEATSModel,,,16,15.0,noisy,61.73274627099733,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,RayleighBenard/ppp100/clean,RayleighBenard,,,,200,,,,,,,RNNModel,,,16,100.0,clean,100.273788563095,True,dysts_data released test trajectory,,,False
+dysts,RayleighBenard/ppp100/noisy,RayleighBenard,,,,200,,,,,,,RandomForest,,,16,100.0,noisy,113.96202667377267,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,RikitakeDynamo/ppp15/clean,RikitakeDynamo,,,,30,,,,,,,RNNModel,,,16,15.0,clean,6.531527256984562,True,dysts_data released test trajectory,,,True
+dysts,RikitakeDynamo/ppp15/noisy,RikitakeDynamo,,,,30,,,,,,,RandomForest,,,16,15.0,noisy,43.56108092919024,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,RikitakeDynamo/ppp100/clean,RikitakeDynamo,,,,200,,,,,,,RNNModel,,,16,100.0,clean,111.32205747628025,True,dysts_data released test trajectory,,,False
+dysts,RikitakeDynamo/ppp100/noisy,RikitakeDynamo,,,,200,,,,,,,TransformerModel,,,16,100.0,noisy,111.2027212480522,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,Rossler/ppp15/clean,Rossler,,,,30,,,,,,,NBEATSModel,,,16,15.0,clean,10.007462435598322,True,dysts_data released test trajectory,,,True
+dysts,Rossler/ppp15/noisy,Rossler,,,,30,,,,,,,RNNModel,,,16,15.0,noisy,28.40924467585514,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,Rossler/ppp100/clean,Rossler,,,,200,,,,,,,NBEATSModel,,,16,100.0,clean,34.162180894963576,True,dysts_data released test trajectory,,,False
+dysts,Rossler/ppp100/noisy,Rossler,,,,200,,,,,,,NBEATSModel,,,16,100.0,noisy,63.94478580901812,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,Rucklidge/ppp15/clean,Rucklidge,,,,30,,,,,,,NBEATSModel,,,16,15.0,clean,13.220640568431143,True,dysts_data released test trajectory,,,True
+dysts,Rucklidge/ppp15/noisy,Rucklidge,,,,30,,,,,,,RNNModel,,,16,15.0,noisy,93.00058913527846,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,Rucklidge/ppp100/clean,Rucklidge,,,,200,,,,,,,FFT,,,16,100.0,clean,99.65366036911536,True,dysts_data released test trajectory,,,False
+dysts,Rucklidge/ppp100/noisy,Rucklidge,,,,200,,,,,,,FFT,,,16,100.0,noisy,96.30799636921445,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,Sakarya/ppp15/clean,Sakarya,,,,30,,,,,,,NBEATSModel,,,16,15.0,clean,38.114892818483234,True,dysts_data released test trajectory,,,True
+dysts,Sakarya/ppp15/noisy,Sakarya,,,,30,,,,,,,RNNModel,,,16,15.0,noisy,87.50075297785213,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,Sakarya/ppp100/clean,Sakarya,,,,200,,,,,,,RNNModel,,,16,100.0,clean,99.07892687868771,True,dysts_data released test trajectory,,,False
+dysts,Sakarya/ppp100/noisy,Sakarya,,,,200,,,,,,,ExponentialSmoothing,,,16,100.0,noisy,134.13107262019957,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,SaltonSea/ppp15/clean,SaltonSea,,,,30,,,,,,,AutoARIMA,,,16,15.0,clean,13.6842828905317,True,dysts_data released test trajectory,,,True
+dysts,SaltonSea/ppp15/noisy,SaltonSea,,,,30,,,,,,,RandomForest,,,16,15.0,noisy,12.329396972289338,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,SaltonSea/ppp100/clean,SaltonSea,,,,200,,,,,,,LinearRegressionModel,,,16,100.0,clean,20.448908416089623,True,dysts_data released test trajectory,,,False
+dysts,SaltonSea/ppp100/noisy,SaltonSea,,,,200,,,,,,,AutoARIMA,,,16,100.0,noisy,24.878185870777294,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,SanUmSrisuchinwong/ppp15/clean,SanUmSrisuchinwong,,,,30,,,,,,,TransformerModel,,,16,15.0,clean,91.17852390317802,True,dysts_data released test trajectory,,,True
+dysts,SanUmSrisuchinwong/ppp15/noisy,SanUmSrisuchinwong,,,,30,,,,,,,TransformerModel,,,16,15.0,noisy,59.95342288866588,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,SanUmSrisuchinwong/ppp100/clean,SanUmSrisuchinwong,,,,200,,,,,,,NaiveDrift,,,16,100.0,clean,49.78023987121609,True,dysts_data released test trajectory,,,False
+dysts,SanUmSrisuchinwong/ppp100/noisy,SanUmSrisuchinwong,,,,200,,,,,,,NBEATSModel,,,16,100.0,noisy,49.8730296822687,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,ScrollDelay/ppp15/clean,ScrollDelay,,,,30,,,,,,,NBEATSModel,,,16,15.0,clean,22.357779337966512,True,dysts_data released test trajectory,,,True
+dysts,ScrollDelay/ppp15/noisy,ScrollDelay,,,,30,,,,,,,TransformerModel,,,16,15.0,noisy,78.19427542780146,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,ScrollDelay/ppp100/clean,ScrollDelay,,,,200,,,,,,,TransformerModel,,,16,100.0,clean,95.12848123667945,True,dysts_data released test trajectory,,,False
+dysts,ScrollDelay/ppp100/noisy,ScrollDelay,,,,200,,,,,,,NBEATSModel,,,16,100.0,noisy,89.03763033463716,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,ShimizuMorioka/ppp15/clean,ShimizuMorioka,,,,30,,,,,,,NBEATSModel,,,16,15.0,clean,47.80217199355432,True,dysts_data released test trajectory,,,True
+dysts,ShimizuMorioka/ppp15/noisy,ShimizuMorioka,,,,30,,,,,,,NBEATSModel,,,16,15.0,noisy,77.72823681951944,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,ShimizuMorioka/ppp100/clean,ShimizuMorioka,,,,200,,,,,,,NBEATSModel,,,16,100.0,clean,59.689948375483546,True,dysts_data released test trajectory,,,False
+dysts,ShimizuMorioka/ppp100/noisy,ShimizuMorioka,,,,200,,,,,,,RNNModel,,,16,100.0,noisy,83.56182797981576,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,SprottA/ppp15/clean,SprottA,,,,30,,,,,,,NBEATSModel,,,16,15.0,clean,19.944233978353136,True,dysts_data released test trajectory,,,True
+dysts,SprottA/ppp15/noisy,SprottA,,,,30,,,,,,,RNNModel,,,16,15.0,noisy,53.735852496556,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,SprottA/ppp100/clean,SprottA,,,,200,,,,,,,TransformerModel,,,16,100.0,clean,49.44826978746682,True,dysts_data released test trajectory,,,False
+dysts,SprottA/ppp100/noisy,SprottA,,,,200,,,,,,,FourTheta,,,16,100.0,noisy,84.12375318403139,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,SprottB/ppp15/clean,SprottB,,,,30,,,,,,,TransformerModel,,,16,15.0,clean,81.31080671206195,True,dysts_data released test trajectory,,,True
+dysts,SprottB/ppp15/noisy,SprottB,,,,30,,,,,,,NBEATSModel,,,16,15.0,noisy,103.06144377726048,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,SprottB/ppp100/clean,SprottB,,,,200,,,,,,,NBEATSModel,,,16,100.0,clean,127.18640125197847,True,dysts_data released test trajectory,,,False
+dysts,SprottB/ppp100/noisy,SprottB,,,,200,,,,,,,Prophet,,,16,100.0,noisy,134.06242983065698,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,SprottC/ppp15/clean,SprottC,,,,30,,,,,,,RNNModel,,,16,15.0,clean,73.57489402128151,True,dysts_data released test trajectory,,,True
+dysts,SprottC/ppp15/noisy,SprottC,,,,30,,,,,,,RandomForest,,,16,15.0,noisy,116.87002768899386,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,SprottC/ppp100/clean,SprottC,,,,200,,,,,,,Prophet,,,16,100.0,clean,101.02345652429203,True,dysts_data released test trajectory,,,False
+dysts,SprottC/ppp100/noisy,SprottC,,,,200,,,,,,,Prophet,,,16,100.0,noisy,102.9090909366406,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,SprottD/ppp15/clean,SprottD,,,,30,,,,,,,NBEATSModel,,,16,15.0,clean,25.776633688589495,True,dysts_data released test trajectory,,,True
+dysts,SprottD/ppp15/noisy,SprottD,,,,30,,,,,,,RNNModel,,,16,15.0,noisy,62.00190775526998,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,SprottD/ppp100/clean,SprottD,,,,200,,,,,,,NBEATSModel,,,16,100.0,clean,13.443602990314272,True,dysts_data released test trajectory,,,False
+dysts,SprottD/ppp100/noisy,SprottD,,,,200,,,,,,,TransformerModel,,,16,100.0,noisy,48.936189540325046,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,SprottDelay/ppp15/clean,SprottDelay,,,,30,,,,,,,ARIMA,,,16,15.0,clean,7.445466106402638,True,dysts_data released test trajectory,,,True
+dysts,SprottDelay/ppp15/noisy,SprottDelay,,,,30,,,,,,,ARIMA,,,16,15.0,noisy,7.302790406421327,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,SprottDelay/ppp100/clean,SprottDelay,,,,200,,,,,,,LinearRegressionModel,,,16,100.0,clean,18.966470768185548,True,dysts_data released test trajectory,,,False
+dysts,SprottDelay/ppp100/noisy,SprottDelay,,,,200,,,,,,,AutoARIMA,,,16,100.0,noisy,23.03430922180704,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,SprottE/ppp15/clean,SprottE,,,,30,,,,,,,TransformerModel,,,16,15.0,clean,58.581623297985786,True,dysts_data released test trajectory,,,True
+dysts,SprottE/ppp15/noisy,SprottE,,,,30,,,,,,,NBEATSModel,,,16,15.0,noisy,86.46961641749141,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,SprottE/ppp100/clean,SprottE,,,,200,,,,,,,TCNModel,,,16,100.0,clean,108.45135264495384,True,dysts_data released test trajectory,,,False
+dysts,SprottE/ppp100/noisy,SprottE,,,,200,,,,,,,RNNModel,,,16,100.0,noisy,114.25827605223023,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,SprottF/ppp15/clean,SprottF,,,,30,,,,,,,RNNModel,,,16,15.0,clean,71.3058174865443,True,dysts_data released test trajectory,,,True
+dysts,SprottF/ppp15/noisy,SprottF,,,,30,,,,,,,RNNModel,,,16,15.0,noisy,58.207067253932024,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,SprottF/ppp100/clean,SprottF,,,,200,,,,,,,RNNModel,,,16,100.0,clean,49.1769905709611,True,dysts_data released test trajectory,,,False
+dysts,SprottF/ppp100/noisy,SprottF,,,,200,,,,,,,NBEATSModel,,,16,100.0,noisy,118.96930759477048,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,SprottG/ppp15/clean,SprottG,,,,30,,,,,,,NBEATSModel,,,16,15.0,clean,14.596166541886802,True,dysts_data released test trajectory,,,True
+dysts,SprottG/ppp15/noisy,SprottG,,,,30,,,,,,,RNNModel,,,16,15.0,noisy,46.37899036444799,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,SprottG/ppp100/clean,SprottG,,,,200,,,,,,,TransformerModel,,,16,100.0,clean,30.690071892029792,True,dysts_data released test trajectory,,,False
+dysts,SprottG/ppp100/noisy,SprottG,,,,200,,,,,,,NBEATSModel,,,16,100.0,noisy,41.51495521266348,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,SprottH/ppp15/clean,SprottH,,,,30,,,,,,,NBEATSModel,,,16,15.0,clean,50.855082040489286,True,dysts_data released test trajectory,,,True
+dysts,SprottH/ppp15/noisy,SprottH,,,,30,,,,,,,RNNModel,,,16,15.0,noisy,110.07181089974145,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,SprottH/ppp100/clean,SprottH,,,,200,,,,,,,NBEATSModel,,,16,100.0,clean,95.54872800696968,True,dysts_data released test trajectory,,,False
+dysts,SprottH/ppp100/noisy,SprottH,,,,200,,,,,,,NBEATSModel,,,16,100.0,noisy,105.6285207812518,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,SprottI/ppp15/clean,SprottI,,,,30,,,,,,,NBEATSModel,,,16,15.0,clean,14.99118044555595,True,dysts_data released test trajectory,,,True
+dysts,SprottI/ppp15/noisy,SprottI,,,,30,,,,,,,RNNModel,,,16,15.0,noisy,46.4083862349257,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,SprottI/ppp100/clean,SprottI,,,,200,,,,,,,NBEATSModel,,,16,100.0,clean,39.74303891669269,True,dysts_data released test trajectory,,,False
+dysts,SprottI/ppp100/noisy,SprottI,,,,200,,,,,,,FFT,,,16,100.0,noisy,65.69186214415316,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,SprottJ/ppp15/clean,SprottJ,,,,30,,,,,,,NBEATSModel,,,16,15.0,clean,19.889473807826384,True,dysts_data released test trajectory,,,True
+dysts,SprottJ/ppp15/noisy,SprottJ,,,,30,,,,,,,FFT,,,16,15.0,noisy,77.31843625628441,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,SprottJ/ppp100/clean,SprottJ,,,,200,,,,,,,NBEATSModel,,,16,100.0,clean,25.052404315189303,True,dysts_data released test trajectory,,,False
+dysts,SprottJ/ppp100/noisy,SprottJ,,,,200,,,,,,,RandomForest,,,16,100.0,noisy,79.47077097890461,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,SprottJerk/ppp15/clean,SprottJerk,,,,30,,,,,,,NBEATSModel,,,16,15.0,clean,50.85799088546834,True,dysts_data released test trajectory,,,True
+dysts,SprottJerk/ppp15/noisy,SprottJerk,,,,30,,,,,,,LinearRegressionModel,,,16,15.0,noisy,82.50213989479721,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,SprottJerk/ppp100/clean,SprottJerk,,,,200,,,,,,,NBEATSModel,,,16,100.0,clean,27.031092075834284,True,dysts_data released test trajectory,,,False
+dysts,SprottJerk/ppp100/noisy,SprottJerk,,,,200,,,,,,,NBEATSModel,,,16,100.0,noisy,49.63798866005812,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,SprottK/ppp15/clean,SprottK,,,,30,,,,,,,RNNModel,,,16,15.0,clean,9.364234119389653,True,dysts_data released test trajectory,,,True
+dysts,SprottK/ppp15/noisy,SprottK,,,,30,,,,,,,TransformerModel,,,16,15.0,noisy,48.539408278994856,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,SprottK/ppp100/clean,SprottK,,,,200,,,,,,,NBEATSModel,,,16,100.0,clean,3.7807121158192314,True,dysts_data released test trajectory,,,False
+dysts,SprottK/ppp100/noisy,SprottK,,,,200,,,,,,,NBEATSModel,,,16,100.0,noisy,52.46423566143192,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,SprottL/ppp15/clean,SprottL,,,,30,,,,,,,NBEATSModel,,,16,15.0,clean,19.342384550483516,True,dysts_data released test trajectory,,,True
+dysts,SprottL/ppp15/noisy,SprottL,,,,30,,,,,,,RNNModel,,,16,15.0,noisy,32.96663908384763,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,SprottL/ppp100/clean,SprottL,,,,200,,,,,,,NBEATSModel,,,16,100.0,clean,22.602556150482133,True,dysts_data released test trajectory,,,False
+dysts,SprottL/ppp100/noisy,SprottL,,,,200,,,,,,,NBEATSModel,,,16,100.0,noisy,39.64139008975196,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,SprottM/ppp15/clean,SprottM,,,,30,,,,,,,NBEATSModel,,,16,15.0,clean,15.657768091240182,True,dysts_data released test trajectory,,,True
+dysts,SprottM/ppp15/noisy,SprottM,,,,30,,,,,,,RNNModel,,,16,15.0,noisy,47.54029588829056,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,SprottM/ppp100/clean,SprottM,,,,200,,,,,,,NBEATSModel,,,16,100.0,clean,20.120179166920142,True,dysts_data released test trajectory,,,False
+dysts,SprottM/ppp100/noisy,SprottM,,,,200,,,,,,,TransformerModel,,,16,100.0,noisy,49.045851341648515,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,SprottMore/ppp15/clean,SprottMore,,,,30,,,,,,,RandomForest,,,16,15.0,clean,58.77488130347653,True,dysts_data released test trajectory,,,True
+dysts,SprottMore/ppp15/noisy,SprottMore,,,,30,,,,,,,NBEATSModel,,,16,15.0,noisy,71.28616523084318,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,SprottMore/ppp100/clean,SprottMore,,,,200,,,,,,,RNNModel,,,16,100.0,clean,88.78282052624222,True,dysts_data released test trajectory,,,False
+dysts,SprottMore/ppp100/noisy,SprottMore,,,,200,,,,,,,RNNModel,,,16,100.0,noisy,95.72173470493296,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,SprottN/ppp15/clean,SprottN,,,,30,,,,,,,NBEATSModel,,,16,15.0,clean,6.610770737232005,True,dysts_data released test trajectory,,,True
+dysts,SprottN/ppp15/noisy,SprottN,,,,30,,,,,,,NBEATSModel,,,16,15.0,noisy,49.53843452698152,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,SprottN/ppp100/clean,SprottN,,,,200,,,,,,,NBEATSModel,,,16,100.0,clean,29.786466997051708,True,dysts_data released test trajectory,,,False
+dysts,SprottN/ppp100/noisy,SprottN,,,,200,,,,,,,NBEATSModel,,,16,100.0,noisy,51.324676833745706,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,SprottO/ppp15/clean,SprottO,,,,30,,,,,,,NBEATSModel,,,16,15.0,clean,11.344331562097002,True,dysts_data released test trajectory,,,True
+dysts,SprottO/ppp15/noisy,SprottO,,,,30,,,,,,,RNNModel,,,16,15.0,noisy,36.72973634863717,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,SprottO/ppp100/clean,SprottO,,,,200,,,,,,,NBEATSModel,,,16,100.0,clean,11.548908976109121,True,dysts_data released test trajectory,,,False
+dysts,SprottO/ppp100/noisy,SprottO,,,,200,,,,,,,RandomForest,,,16,100.0,noisy,42.48071561592599,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,SprottP/ppp15/clean,SprottP,,,,30,,,,,,,NBEATSModel,,,16,15.0,clean,5.867194525710482,True,dysts_data released test trajectory,,,True
+dysts,SprottP/ppp15/noisy,SprottP,,,,30,,,,,,,NBEATSModel,,,16,15.0,noisy,58.922819637905185,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,SprottP/ppp100/clean,SprottP,,,,200,,,,,,,RNNModel,,,16,100.0,clean,24.92809213472517,True,dysts_data released test trajectory,,,False
+dysts,SprottP/ppp100/noisy,SprottP,,,,200,,,,,,,TransformerModel,,,16,100.0,noisy,59.213614216746336,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,SprottQ/ppp15/clean,SprottQ,,,,30,,,,,,,NBEATSModel,,,16,15.0,clean,26.919580249091148,True,dysts_data released test trajectory,,,True
+dysts,SprottQ/ppp15/noisy,SprottQ,,,,30,,,,,,,RNNModel,,,16,15.0,noisy,49.89123696499536,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,SprottQ/ppp100/clean,SprottQ,,,,200,,,,,,,NBEATSModel,,,16,100.0,clean,22.439715830209988,True,dysts_data released test trajectory,,,False
+dysts,SprottQ/ppp100/noisy,SprottQ,,,,200,,,,,,,RNNModel,,,16,100.0,noisy,30.549589820242062,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,SprottR/ppp15/clean,SprottR,,,,30,,,,,,,NBEATSModel,,,16,15.0,clean,19.716418711163637,True,dysts_data released test trajectory,,,True
+dysts,SprottR/ppp15/noisy,SprottR,,,,30,,,,,,,RNNModel,,,16,15.0,noisy,52.611211168221104,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,SprottR/ppp100/clean,SprottR,,,,200,,,,,,,NBEATSModel,,,16,100.0,clean,40.514473620964445,True,dysts_data released test trajectory,,,False
+dysts,SprottR/ppp100/noisy,SprottR,,,,200,,,,,,,NBEATSModel,,,16,100.0,noisy,82.67502333752674,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,SprottS/ppp15/clean,SprottS,,,,30,,,,,,,RNNModel,,,16,15.0,clean,11.187006274671836,True,dysts_data released test trajectory,,,True
+dysts,SprottS/ppp15/noisy,SprottS,,,,30,,,,,,,RNNModel,,,16,15.0,noisy,63.21442251814295,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,SprottS/ppp100/clean,SprottS,,,,200,,,,,,,NBEATSModel,,,16,100.0,clean,60.611336402163865,True,dysts_data released test trajectory,,,False
+dysts,SprottS/ppp100/noisy,SprottS,,,,200,,,,,,,NBEATSModel,,,16,100.0,noisy,72.09810972886527,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,SprottTorus/ppp15/clean,SprottTorus,,,,30,,,,,,,NBEATSModel,,,16,15.0,clean,11.577048025602464,True,dysts_data released test trajectory,,,True
+dysts,SprottTorus/ppp15/noisy,SprottTorus,,,,30,,,,,,,RNNModel,,,16,15.0,noisy,16.515188595808798,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,SprottTorus/ppp100/clean,SprottTorus,,,,200,,,,,,,AutoARIMA,,,16,100.0,clean,38.01723612197729,True,dysts_data released test trajectory,,,False
+dysts,SprottTorus/ppp100/noisy,SprottTorus,,,,200,,,,,,,TransformerModel,,,16,100.0,noisy,33.346551199785175,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,StickSlipOscillator/ppp15/clean,StickSlipOscillator,,,,30,,,,,,,LinearRegressionModel,,,16,15.0,clean,2.5288086215789445,True,dysts_data released test trajectory,,,True
+dysts,StickSlipOscillator/ppp15/noisy,StickSlipOscillator,,,,30,,,,,,,RNNModel,,,16,15.0,noisy,4.158237491541511,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,StickSlipOscillator/ppp100/clean,StickSlipOscillator,,,,200,,,,,,,FourTheta,,,16,100.0,clean,1.6671283505639507,True,dysts_data released test trajectory,,,False
+dysts,StickSlipOscillator/ppp100/noisy,StickSlipOscillator,,,,200,,,,,,,NBEATSModel,,,16,100.0,noisy,6.7250952587970865,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,SwingingAtwood/ppp15/clean,SwingingAtwood,,,,30,,,,,,,LinearRegressionModel,,,16,15.0,clean,21.08630579656432,True,dysts_data released test trajectory,,,True
+dysts,SwingingAtwood/ppp15/noisy,SwingingAtwood,,,,30,,,,,,,RNNModel,,,16,15.0,noisy,22.42622359269096,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,SwingingAtwood/ppp100/clean,SwingingAtwood,,,,200,,,,,,,AutoARIMA,,,16,100.0,clean,20.930230813216667,True,dysts_data released test trajectory,,,False
+dysts,SwingingAtwood/ppp100/noisy,SwingingAtwood,,,,200,,,,,,,RandomForest,,,16,100.0,noisy,20.29374010571734,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,Thomas/ppp15/clean,Thomas,,,,30,,,,,,,NBEATSModel,,,16,15.0,clean,50.61654201100012,True,dysts_data released test trajectory,,,True
+dysts,Thomas/ppp15/noisy,Thomas,,,,30,,,,,,,NBEATSModel,,,16,15.0,noisy,89.2521346293517,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,Thomas/ppp100/clean,Thomas,,,,200,,,,,,,NBEATSModel,,,16,100.0,clean,109.49642120063233,True,dysts_data released test trajectory,,,False
+dysts,Thomas/ppp100/noisy,Thomas,,,,200,,,,,,,TransformerModel,,,16,100.0,noisy,82.17305426980157,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,ThomasLabyrinth/ppp15/clean,ThomasLabyrinth,,,,30,,,,,,,FourTheta,,,16,15.0,clean,97.07718947880885,True,dysts_data released test trajectory,,,True
+dysts,ThomasLabyrinth/ppp15/noisy,ThomasLabyrinth,,,,30,,,,,,,AutoARIMA,,,16,15.0,noisy,91.74291260249315,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,ThomasLabyrinth/ppp100/clean,ThomasLabyrinth,,,,200,,,,,,,NBEATSModel,,,16,100.0,clean,92.44026424564315,True,dysts_data released test trajectory,,,False
+dysts,ThomasLabyrinth/ppp100/noisy,ThomasLabyrinth,,,,200,,,,,,,Prophet,,,16,100.0,noisy,98.5374639933415,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,Torus/ppp15/clean,Torus,,,,30,,,,,,,LinearRegressionModel,,,16,15.0,clean,0.008672082014632893,True,dysts_data released test trajectory,,,True
+dysts,Torus/ppp15/noisy,Torus,,,,30,,,,,,,RandomForest,,,16,15.0,noisy,1.6452399364720478,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,Torus/ppp100/clean,Torus,,,,200,,,,,,,LinearRegressionModel,,,16,100.0,clean,0.0011053492778774307,True,dysts_data released test trajectory,,,False
+dysts,Torus/ppp100/noisy,Torus,,,,200,,,,,,,NBEATSModel,,,16,100.0,noisy,0.9384132292050682,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,Tsucs2/ppp15/clean,Tsucs2,,,,30,,,,,,,RandomForest,,,16,15.0,clean,92.47185981709175,True,dysts_data released test trajectory,,,True
+dysts,Tsucs2/ppp15/noisy,Tsucs2,,,,30,,,,,,,LinearRegressionModel,,,16,15.0,noisy,104.06733009039738,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,Tsucs2/ppp100/clean,Tsucs2,,,,200,,,,,,,NBEATSModel,,,16,100.0,clean,85.68342275041896,True,dysts_data released test trajectory,,,False
+dysts,Tsucs2/ppp100/noisy,Tsucs2,,,,200,,,,,,,NBEATSModel,,,16,100.0,noisy,91.78962557851403,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,TurchinHanski/ppp15/clean,TurchinHanski,,,,30,,,,,,,NBEATSModel,,,16,15.0,clean,9.460174092748428,True,dysts_data released test trajectory,,,True
+dysts,TurchinHanski/ppp15/noisy,TurchinHanski,,,,30,,,,,,,ARIMA,,,16,15.0,noisy,47.944822452301416,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,TurchinHanski/ppp100/clean,TurchinHanski,,,,200,,,,,,,TransformerModel,,,16,100.0,clean,41.507598845475314,True,dysts_data released test trajectory,,,False
+dysts,TurchinHanski/ppp100/noisy,TurchinHanski,,,,200,,,,,,,TransformerModel,,,16,100.0,noisy,46.845605332924436,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,VallisElNino/ppp15/clean,VallisElNino,,,,30,,,,,,,RNNModel,,,16,15.0,clean,29.941140337796384,True,dysts_data released test trajectory,,,True
+dysts,VallisElNino/ppp15/noisy,VallisElNino,,,,30,,,,,,,Theta,,,16,15.0,noisy,89.94483619958633,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,VallisElNino/ppp100/clean,VallisElNino,,,,200,,,,,,,NBEATSModel,,,16,100.0,clean,57.02425517040349,True,dysts_data released test trajectory,,,False
+dysts,VallisElNino/ppp100/noisy,VallisElNino,,,,200,,,,,,,NBEATSModel,,,16,100.0,noisy,65.15645229417832,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,VossDelay/ppp15/clean,VossDelay,,,,30,,,,,,,RandomForest,,,16,15.0,clean,97.97202485489298,True,dysts_data released test trajectory,,,True
+dysts,VossDelay/ppp15/noisy,VossDelay,,,,30,,,,,,,FFT,,,16,15.0,noisy,115.70553853531116,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,VossDelay/ppp100/clean,VossDelay,,,,200,,,,,,,NBEATSModel,,,16,100.0,clean,49.80316940195829,True,dysts_data released test trajectory,,,False
+dysts,VossDelay/ppp100/noisy,VossDelay,,,,200,,,,,,,TransformerModel,,,16,100.0,noisy,79.134162431309,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,WangSun/ppp15/clean,WangSun,,,,30,,,,,,,ARIMA,,,16,15.0,clean,100.44330044983994,True,dysts_data released test trajectory,,,True
+dysts,WangSun/ppp15/noisy,WangSun,,,,30,,,,,,,RandomForest,,,16,15.0,noisy,71.76516107403546,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,WangSun/ppp100/clean,WangSun,,,,200,,,,,,,TCNModel,,,16,100.0,clean,118.20070539723446,True,dysts_data released test trajectory,,,False
+dysts,WangSun/ppp100/noisy,WangSun,,,,200,,,,,,,RNNModel,,,16,100.0,noisy,124.9188407553421,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,WindmiReduced/ppp15/clean,WindmiReduced,,,,30,,,,,,,RNNModel,,,16,15.0,clean,5.679098162884564,True,dysts_data released test trajectory,,,True
+dysts,WindmiReduced/ppp15/noisy,WindmiReduced,,,,30,,,,,,,NBEATSModel,,,16,15.0,noisy,5.795058629650997,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,WindmiReduced/ppp100/clean,WindmiReduced,,,,200,,,,,,,NBEATSModel,,,16,100.0,clean,4.943152114859579,True,dysts_data released test trajectory,,,False
+dysts,WindmiReduced/ppp100/noisy,WindmiReduced,,,,200,,,,,,,NBEATSModel,,,16,100.0,noisy,4.582000686972054,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,YuWang/ppp15/clean,YuWang,,,,30,,,,,,,RNNModel,,,16,15.0,clean,67.93183503318448,True,dysts_data released test trajectory,,,True
+dysts,YuWang/ppp15/noisy,YuWang,,,,30,,,,,,,NBEATSModel,,,16,15.0,noisy,82.35180492112315,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,YuWang/ppp100/clean,YuWang,,,,200,,,,,,,NBEATSModel,,,16,100.0,clean,96.44924845991608,True,dysts_data released test trajectory,,,False
+dysts,YuWang/ppp100/noisy,YuWang,,,,200,,,,,,,NBEATSModel,,,16,100.0,noisy,65.24963280980451,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,YuWang2/ppp15/clean,YuWang2,,,,30,,,,,,,AutoARIMA,,,16,15.0,clean,36.28079990599681,True,dysts_data released test trajectory,,,True
+dysts,YuWang2/ppp15/noisy,YuWang2,,,,30,,,,,,,TransformerModel,,,16,15.0,noisy,59.78737770986478,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,YuWang2/ppp100/clean,YuWang2,,,,200,,,,,,,NBEATSModel,,,16,100.0,clean,46.77498278986082,True,dysts_data released test trajectory,,,False
+dysts,YuWang2/ppp100/noisy,YuWang2,,,,200,,,,,,,NBEATSModel,,,16,100.0,noisy,37.49414337349711,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+dysts,ZhouChen/ppp15/clean,ZhouChen,,,,30,,,,,,,NBEATSModel,,,16,15.0,clean,35.32658595672419,True,dysts_data released test trajectory,,,True
+dysts,ZhouChen/ppp15/noisy,ZhouChen,,,,30,,,,,,,FFT,,,16,15.0,noisy,113.35159687968253,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,True
+dysts,ZhouChen/ppp100/clean,ZhouChen,,,,200,,,,,,,FFT,,,16,100.0,clean,65.62768098387276,True,dysts_data released test trajectory,,,False
+dysts,ZhouChen/ppp100/noisy,ZhouChen,,,,200,,,,,,,FFT,,,16,100.0,noisy,73.5221722921619,False,recreated: clean test trajectory + 20% additive noise (qaio.dysts_noisy),,,False
+synthetic,white_noise,white_noise,,H,24.0,24,10.0,,5.0,1200.0,1200.0,1200.0,,,,0,,,,,,{},unpredictable floor,True
+synthetic,random_walk,random_walk,,H,24.0,24,10.0,,5.0,1200.0,1200.0,1200.0,,,,0,,,,,,{},unit root,True
+synthetic,ar1_phi0.3,ar1,,H,24.0,24,10.0,,5.0,1200.0,1200.0,1200.0,,,,0,,,,,,"{""phi"": 0.3}",persistence,True
+synthetic,ar1_phi0.6,ar1,,H,24.0,24,10.0,,5.0,1200.0,1200.0,1200.0,,,,0,,,,,,"{""phi"": 0.6}",persistence,True
+synthetic,ar1_phi0.9,ar1,,H,24.0,24,10.0,,5.0,1200.0,1200.0,1200.0,,,,0,,,,,,"{""phi"": 0.9}",persistence,True
+synthetic,ar1_phi0.99,ar1,,H,24.0,24,10.0,,5.0,1200.0,1200.0,1200.0,,,,0,,,,,,"{""phi"": 0.99}",persistence,True
+synthetic,ar2_P12,ar2,,H,24.0,24,10.0,,5.0,1200.0,1200.0,1200.0,,,,0,,,,,,"{""r"": 0.95, ""period"": 12}",quasi-periodicity,True
+synthetic,ar2_P50,ar2,,H,24.0,24,10.0,,5.0,1200.0,1200.0,1200.0,,,,0,,,,,,"{""r"": 0.95, ""period"": 50}",quasi-periodicity,True
+synthetic,sines_K1_snr10.0,sines,,H,24.0,24,10.0,,5.0,1200.0,1200.0,1200.0,,,,0,,,,,,"{""K"": 1, ""snr"": 10.0, ""periods"": [24.0]}",spectral content,True
+synthetic,sines_K1_snr1.0,sines,,H,24.0,24,10.0,,5.0,1200.0,1200.0,1200.0,,,,0,,,,,,"{""K"": 1, ""snr"": 1.0, ""periods"": [24.0]}",spectral content,True
+synthetic,sines_K3_snr10.0,sines,,H,24.0,24,10.0,,5.0,1200.0,1200.0,1200.0,,,,0,,,,,,"{""K"": 3, ""snr"": 10.0, ""periods"": [24.0, 50.0, 7.5]}",spectral content,True
+synthetic,sines_K3_snr1.0,sines,,H,24.0,24,10.0,,5.0,1200.0,1200.0,1200.0,,,,0,,,,,,"{""K"": 3, ""snr"": 1.0, ""periods"": [24.0, 50.0, 7.5]}",spectral content,True
+synthetic,msar_p0.95,msar,,H,24.0,24,10.0,,5.0,1200.0,1200.0,1200.0,,,,0,,,,,,"{""phi"": [0.9, -0.5], ""sigma"": [1.0, 1.5], ""stay"": 0.95}",regime changes,True
+synthetic,msar_p0.99,msar,,H,24.0,24,10.0,,5.0,1200.0,1200.0,1200.0,,,,0,,,,,,"{""phi"": [0.9, -0.5], ""sigma"": [1.0, 1.5], ""stay"": 0.99}",regime changes,True
+synthetic,setar_a,setar,,H,24.0,24,10.0,,5.0,1200.0,1200.0,1200.0,,,,0,,,,,,"{""phi_low"": 0.9, ""phi_high"": -0.5, ""threshold"": 0.0}",nonlinear mean,True
+synthetic,setar_b,setar,,H,24.0,24,10.0,,5.0,1200.0,1200.0,1200.0,,,,0,,,,,,"{""phi_low"": 0.3, ""phi_high"": 0.95, ""threshold"": 0.0}",nonlinear mean,True
+synthetic,garch_a,garch,,H,24.0,24,10.0,,5.0,1200.0,1200.0,1200.0,,,,0,,,,,,"{""omega"": 0.05, ""alpha"": 0.1, ""beta"": 0.85}",heteroscedasticity,True
+synthetic,garch_b,garch,,H,24.0,24,10.0,,5.0,1200.0,1200.0,1200.0,,,,0,,,,,,"{""omega"": 0.01, ""alpha"": 0.05, ""beta"": 0.94}",heteroscedasticity,True
+synthetic,arfima_d0.2,arfima,,H,24.0,24,10.0,,5.0,1200.0,1200.0,1200.0,,,,0,,,,,,"{""d"": 0.2}",long memory,True
+synthetic,arfima_d0.4,arfima,,H,24.0,24,10.0,,5.0,1200.0,1200.0,1200.0,,,,0,,,,,,"{""d"": 0.4}",long memory,True

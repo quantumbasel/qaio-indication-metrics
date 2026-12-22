@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ETS",
+ "config": "m4_monthly/M/short",
+ "family": "real_world",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 12,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.8695164317550053,
+  "CRPS": 0.0987245438048445,
+  "sMAPE": 0.12881290085302036,
+  "MSE": 1720550.8316038405,
+  "MAE": 599.907125374852
+ },
+ "test_metrics": {
+  "MASE": 0.9408075663817186,
+  "CRPS": 0.1070325180765559,
+  "sMAPE": 0.15470719924374404,
+  "MSE": 1605203.1323501642,
+  "MAE": 654.2791997131552
+ },
+ "status": "ok",
+ "secs_total": 64.4
+}

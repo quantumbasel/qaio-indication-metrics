@@ -1,0 +1,38 @@
+{
+ "run": "smoke_sim_noisy",
+ "plan_hash": "f1919a65b413db3a0af108070965723dbd58a75b249eb2dba5309e7d5e4abff7",
+ "target": "simulator",
+ "noise_model": "forte-enterprise-1",
+ "fake": false,
+ "finished": "2026-11-22T17:23:20+00:00",
+ "convention_tvd": {
+  "conv/0": 0.05423547977775647,
+  "conv/1": 0.08723828376103385,
+  "conv/2": 0.0665446924897336,
+  "conv/3": 0.06238870056992926
+ },
+ "convention_tvd_max": 0.08723828376103385,
+ "prob_err_max": 0.037120208231885624,
+ "prob_err_worst_circuit": "M3_qelm/w0002/v01",
+ "models": {
+  "M3_qelm": {
+   "feature_err_max": 0.09021446041936976,
+   "prediction_rmse_vs_exact_model": 0.2382597208670838,
+   "rmse_target_run": 0.39426578719024985,
+   "rmse_target_exact": 0.3767622465181964
+  },
+  "M1_reupload_per_qubit": {
+   "feature_err_max": 0.1678514127070827,
+   "prediction_rmse_vs_exact_model": 0.22991076658770154,
+   "rmse_target_run": 0.40766194628365643,
+   "rmse_target_exact": 0.4315385516820043
+  }
+ },
+ "feature_err_max": 0.1678514127070827,
+ "execution_ms_total": null,
+ "receipt_rule": {
+  "prob_err_max_le": 0.002,
+  "feature_err_max_le": 0.015
+ },
+ "passed": false
+}

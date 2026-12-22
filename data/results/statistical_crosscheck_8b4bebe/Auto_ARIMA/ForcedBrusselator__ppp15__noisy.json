@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ARIMA",
+ "config": "ForcedBrusselator/ppp15/noisy",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.4146659080633212,
+  "CRPS": 0.16756588020700272,
+  "sMAPE": 0.19559142534731444,
+  "MSE": 0.01378621688811618,
+  "MAE": 0.08291206717947937
+ },
+ "test_metrics": {
+  "MASE": 0.34029471323801413,
+  "CRPS": 0.14423705000604745,
+  "sMAPE": 0.16516598551385084,
+  "MSE": 0.010141278672791972,
+  "MAE": 0.07001559609346795
+ },
+ "status": "ok",
+ "secs_total": 15.5
+}

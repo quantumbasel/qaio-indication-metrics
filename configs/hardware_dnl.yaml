@@ -1,0 +1,27 @@
+# NOT USED in this study (dropped 2026-11-20, fifth review): tuning (p, t) and a bias correction without test
+# information would need validation windows on the device, which the device time does not allow. Kept for
+# later work. Former plan: conditional secondary hardware analysis, used only if the QPU probe shows that
+# IonQ's built-in debiasing returns per-variant counts at no extra device time; then DNL is applied to the
+# SAME shots as hardware_primary by re-running the post-processing offline:
+#   python -m qaio.qpu report configs/qpu/study<s>_qpu.yaml --execution-config configs/hardware_dnl.yaml --per-variant-counts
+# (per_variant_counts stays false in this file; the flag is recorded). Otherwise DNL is not run (reported).
+# Manual 25-variant submission is dropped (25x device time). p and t are tuned on validation windows only
+# (grid fixed in advance), never on test windows.
+name: hardware_dnl
+readout: z_zz
+backend:
+  kind: forte_onprem
+  shots: 1000
+  native_gates: true
+  options:
+    # Access granted 2026-11-02 (see docs/LEARNINGS.md 1.0). API keys only from environment variables,
+    # never in this repo: IONQ_API_KEY (simulator), IONQ_QPU_API_KEY (QPU, guard G4). Base URL: the run
+    # files in configs/qpu/ (api_base, to be confirmed by the simulator rehearsal).
+    ionq_console: https://cloud.ch.ionq.com
+    ionq_backend: qpu.forte-enterprise-1
+    max_two_qubit_gates: 30    # per-qubit M1 and M3; setting = best simulation trial within budget   # "Forte Enterprise 1", Basel; 36 qubits, all-to-all
+    ionq_project_id: REDACTED-IONQ-PROJECT-ID
+mitigation:
+  debias: {mode: ionq_builtin, n_variants: 25, seed: 0, per_variant_counts: false}
+  aggregation: {method: dnl, p: 1.0, t: 0}     # placeholder; replaced by the validation-tuned values
+  bias_correction: {enabled: true, reference: validation}

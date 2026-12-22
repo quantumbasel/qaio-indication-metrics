@@ -1,0 +1,30 @@
+{
+ "model": "Window_Mean",
+ "config": "kdd_cup_2018/H/short",
+ "family": "real_world",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {},
+ "val_metrics": {
+  "MASE": 1.3163539604257308,
+  "CRPS": 0.4991362958493651,
+  "sMAPE": 0.6278115520976708,
+  "MSE": 1328.790327404662,
+  "MAE": 22.470227777506157
+ },
+ "test_metrics": {
+  "MASE": 1.1325262560230835,
+  "CRPS": 0.5981076824413045,
+  "sMAPE": 0.5807469273774611,
+  "MSE": 4959.46504276036,
+  "MAE": 26.852805458694586
+ },
+ "status": "ok",
+ "secs_total": 2.0
+}

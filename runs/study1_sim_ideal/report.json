@@ -1,0 +1,82 @@
+{
+ "run": "study1_sim_ideal",
+ "plan_hash": "78c44fb4d1d18cd597604878e35dcb27d02778841c7688b64b85fe142b59aaa2",
+ "target": "simulator",
+ "noise_model": null,
+ "fake": false,
+ "finished": "2026-11-25T14:39:13+00:00",
+ "convention_tvd": {
+  "conv/0": 0.0009814780023363772,
+  "conv/1": 0.0008964845839748783,
+  "conv/2": 0.001027469993286814,
+  "conv/3": 0.0009428073748204659
+ },
+ "convention_tvd_max": 0.001027469993286814,
+ "prob_err_max": 0.0008593328131426825,
+ "prob_err_worst_circuit": "m4_weekly/W/short/M1_reupload_per_qubit/w00181/v00",
+ "models": {
+  "jena_weather/D/short|M1_reupload_per_qubit": {
+   "n_windows": 10,
+   "feature_err_max": 0.004494111013756907,
+   "feature_err_rms": 0.0011883086813724787,
+   "MASE_run": 1.4261799649763853,
+   "MASE_exact": 1.428225588420701
+  },
+  "jena_weather/D/short|M3_qelm": {
+   "n_windows": 10,
+   "feature_err_max": 0.0014422899395936106,
+   "feature_err_rms": 0.0004408333498515835,
+   "MASE_run": 1.4432008387170718,
+   "MASE_exact": 1.4424755711949755
+  },
+  "temperature_rain/D/short|M1_reupload_per_qubit": {
+   "n_windows": 10,
+   "feature_err_max": 0.0009555235841993137,
+   "feature_err_rms": 0.00029964419668501924,
+   "MASE_run": 1.4764433789771625,
+   "MASE_exact": 1.4759671255307363
+  },
+  "temperature_rain/D/short|M3_qelm": {
+   "n_windows": 10,
+   "feature_err_max": 0.001651698176334787,
+   "feature_err_rms": 0.0004644168581740634,
+   "MASE_run": 1.5475158251924896,
+   "MASE_exact": 1.5432468822501253
+  },
+  "bizitobs_l2c/5T/short|M1_reupload_per_qubit": {
+   "n_windows": 10,
+   "feature_err_max": 0.0010345045661895869,
+   "feature_err_rms": 0.0003520798275111577,
+   "MASE_run": 0.2113269059117253,
+   "MASE_exact": 0.21128201445407888
+  },
+  "bizitobs_l2c/5T/short|M3_qelm": {
+   "n_windows": 10,
+   "feature_err_max": 0.0033716953641340364,
+   "feature_err_rms": 0.0005779748873431071,
+   "MASE_run": 0.21589738419073215,
+   "MASE_exact": 0.21687346581291736
+  },
+  "m4_weekly/W/short|M1_reupload_per_qubit": {
+   "n_windows": 10,
+   "feature_err_max": 0.005129321621099303,
+   "feature_err_rms": 0.0009454462047919655,
+   "MASE_run": 2.192324304224357,
+   "MASE_exact": 2.195306285142304
+  },
+  "m4_weekly/W/short|M3_qelm": {
+   "n_windows": 10,
+   "feature_err_max": 0.0009816689048594007,
+   "feature_err_rms": 0.00031903933768470303,
+   "MASE_run": 1.5363428712276985,
+   "MASE_exact": 1.5461996813833125
+  }
+ },
+ "feature_err_max": 0.005129321621099303,
+ "execution_ms_total": null,
+ "receipt_rule": {
+  "prob_err_max_le": 0.002,
+  "feature_err_max_le": 0.015
+ },
+ "passed": true
+}

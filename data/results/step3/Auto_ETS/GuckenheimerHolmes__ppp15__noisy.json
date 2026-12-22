@@ -1,0 +1,33 @@
+{
+ "model": "Auto_ETS",
+ "config": "GuckenheimerHolmes/ppp15/noisy",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.747041592479741,
+  "CRPS": 1.4161448010009337,
+  "sMAPE": 1.7171521784369035,
+  "MSE": 0.3477327473174484,
+  "MAE": 0.4847381146042359
+ },
+ "test_metrics": {
+  "MASE": 0.8370570454598857,
+  "CRPS": 2.795365163426135,
+  "sMAPE": 1.4004030241352055,
+  "MSE": 0.33332365818178117,
+  "MAE": 0.5177522190315833
+ },
+ "status": "ok",
+ "secs_total": 0.1
+}

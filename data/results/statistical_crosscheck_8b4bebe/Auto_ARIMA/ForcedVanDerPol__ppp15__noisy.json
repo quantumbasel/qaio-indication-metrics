@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ARIMA",
+ "config": "ForcedVanDerPol/ppp15/noisy",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 1.1830057319327176,
+  "CRPS": 0.5761178963366439,
+  "sMAPE": 1.181319424127502,
+  "MSE": 1.887702860094752,
+  "MAE": 1.1514207507667558
+ },
+ "test_metrics": {
+  "MASE": 0.8712623630244861,
+  "CRPS": 0.4317778196539511,
+  "sMAPE": 0.9902773279616812,
+  "MSE": 1.1162209956709332,
+  "MAE": 0.9403405040989546
+ },
+ "status": "ok",
+ "secs_total": 10.8
+}

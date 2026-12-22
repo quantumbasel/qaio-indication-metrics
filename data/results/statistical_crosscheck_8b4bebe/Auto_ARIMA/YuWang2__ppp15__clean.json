@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ARIMA",
+ "config": "YuWang2/ppp15/clean",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.30560278245939426,
+  "CRPS": 0.4221451142795793,
+  "sMAPE": 0.8888881817898134,
+  "MSE": 0.4178863764588664,
+  "MAE": 0.567617058605794
+ },
+ "test_metrics": {
+  "MASE": 0.5526766822981951,
+  "CRPS": 0.6089385082439693,
+  "sMAPE": 1.4714235318646878,
+  "MSE": 1.317873264508344,
+  "MAE": 0.9691036475556615
+ },
+ "status": "ok",
+ "secs_total": 7.5
+}

@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ETS",
+ "config": "solar/10T/short",
+ "family": "real_world",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 144,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.08568133914057542,
+  "CRPS": 6.78667203660235,
+  "sMAPE": 2.0,
+  "MSE": 2.8716869139645853,
+  "MAE": 0.263612577515283
+ },
+ "test_metrics": {
+  "MASE": 1.5185081562241958,
+  "CRPS": 1.0109946758512207,
+  "sMAPE": 1.6102762856167752,
+  "MSE": 57.16181267013494,
+  "MAE": 3.678325226976333
+ },
+ "status": "ok",
+ "secs_total": 524.5
+}

@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ARIMA",
+ "config": "GenesioTesi/ppp15/noisy",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.5346675326529198,
+  "CRPS": 1.9014309505365654,
+  "sMAPE": 1.5860601018962337,
+  "MSE": 0.06647177214353554,
+  "MAE": 0.20830151792070742
+ },
+ "test_metrics": {
+  "MASE": 0.4868958701991719,
+  "CRPS": 0.2911780175779108,
+  "sMAPE": 0.4954468171771606,
+  "MSE": 0.043330322981332055,
+  "MAE": 0.15809889777055214
+ },
+ "status": "ok",
+ "secs_total": 12.1
+}

@@ -1,0 +1,23 @@
+# HARDWARE STUDY, stage 3 of 3 (D2 staging, decided 2026-11-19): synthetic configurations, first 30 windows.
+# Configurations: data/manifest/hardware_configs.csv (D1, frozen). Models: the hardware setting of the
+# per-qubit M1 and M3 (best Step-3 trial with <= 30 two-qubit gates), saved by Step 3 as <cfg>.hw.pkl.
+# Order per stage: study3_sim_ideal (rehearsal, free; receipt unlocks the QPU run with the same plan hash)
+# -> study3_qpu -> study3_sim_noisy. Runs only after the freeze (guard G6) and on Step-3 results.
+name: study3_qpu
+target: qpu.forte-enterprise-1
+noise_model: null
+hardware: true
+api_key_env: IONQ_QPU_API_KEY   # guard G4
+api_base: https://api.ionq.co/v0.4   # confirmed by the simulator rehearsal before the freeze; otherwise --api-base
+shots: 1000
+execution_config: configs/hardware_primary.yaml   # built-in debiasing per the probe (D2)
+include_convention_circuits: false
+source:
+  kind: study
+  models: [M1_reupload_per_qubit, M3_qelm]
+  windows: [0, 30]          # slice of each configuration's seeded window order
+  configs:
+    - garch_b
+    - ar1_phi0.99
+limits: {max_circuits: 120, max_total_shots: 120000, max_estimated_minutes: 90}   # safety limit; set from the probe with --max-estimated-minutes
+rehearsal: study3_sim_ideal

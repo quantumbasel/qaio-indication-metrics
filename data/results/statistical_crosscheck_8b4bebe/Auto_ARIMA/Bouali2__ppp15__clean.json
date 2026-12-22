@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ARIMA",
+ "config": "Bouali2/ppp15/clean",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 1.9725284192662758,
+  "CRPS": 0.07643311400085975,
+  "sMAPE": 0.0754335946511218,
+  "MSE": 0.01329039588680009,
+  "MAE": 0.0769004657946172
+ },
+ "test_metrics": {
+  "MASE": 0.5879977124426571,
+  "CRPS": 0.1934732170297867,
+  "sMAPE": 0.05649458580673656,
+  "MSE": 0.002773125733862343,
+  "MAE": 0.04469320211485304
+ },
+ "status": "ok",
+ "secs_total": 6.9
+}

@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ETS",
+ "config": "saugeen/D/short",
+ "family": "real_world",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 1,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 14.964581203369494,
+  "CRPS": 1.0841616280903632,
+  "sMAPE": 0.7358624955091878,
+  "MSE": 5459.078094544124,
+  "MAE": 67.28577206243874
+ },
+ "test_metrics": {
+  "MASE": 4.312360925293427,
+  "CRPS": 0.7188650079645306,
+  "sMAPE": 0.5483619667149586,
+  "MSE": 1432.896679363336,
+  "MAE": 19.423921976926344
+ },
+ "status": "ok",
+ "secs_total": 1.2
+}

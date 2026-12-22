@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ETS",
+ "config": "TurchinHanski/ppp15/noisy",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.7684804660784823,
+  "CRPS": 0.9324624581353093,
+  "sMAPE": 1.3510920670378328,
+  "MSE": 0.33441128485772353,
+  "MAE": 0.4364919120277269
+ },
+ "test_metrics": {
+  "MASE": 0.6524554610105676,
+  "CRPS": 0.5357430463286406,
+  "sMAPE": 0.872342130204373,
+  "MSE": 0.18945217778894372,
+  "MAE": 0.3660916754050518
+ },
+ "status": "ok",
+ "secs_total": 0.1
+}

@@ -1,0 +1,15 @@
+model,parameter,share_at_cap,n,share_conn_all,share_conn_ring,share_s_0.1,share_s_0.3,share_s_1.0,feature_spread_median,share_trials_at_epoch_cap_mean
+M1_reupload_per_qubit,L,0.4095744680851064,188,0.5159574468085106,0.48404255319148937,,,,,
+M1_reupload_entangling,L,0.3882978723404255,188,0.5531914893617021,0.44680851063829785,,,,,
+M3_qelm,D,0.425531914893617,188,0.4946808510638298,0.5053191489361702,,,,,
+integer_grid_tensor_fourier_surrogate,L,0.35106382978723405,188,,,,,,,
+GAM_trained_freq,degree,0.324468085106383,188,,,,,,,
+GA2M_trained_freq,degree,0.2872340425531915,188,,,,,,,
+twin_M1_MLP21,hidden,0.4946808510638298,188,,,,,,,
+matched_twin_M1_MLP21,hidden,0.5531914893617021,188,,,,,,,
+M3_qelm,s,,188,,,0.39893617021276595,0.30319148936170215,0.2978723404255319,0.0983467960526339,
+M4_recurrent_qrc,s,,188,,,0.2712765957446808,0.425531914893617,0.30319148936170215,0.01862047389548225,
+M1_reupload_entangling,epochs,,188,,,,,,,0.08820921985815602
+M1_reupload_per_qubit,epochs,,188,,,,,,,0.11192375886524822
+matched_twin_M1_MLP21,epochs,,188,,,,,,,0.19001182033096925
+twin_M1_MLP21,epochs,,188,,,,,,,0.19193262411347514

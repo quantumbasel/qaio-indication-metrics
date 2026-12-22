@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ARIMA",
+ "config": "SprottP/ppp15/clean",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.7998506265059848,
+  "CRPS": 0.5790646176129022,
+  "sMAPE": 1.0272813368356801,
+  "MSE": 0.16914827217915818,
+  "MAE": 0.3180764719663499
+ },
+ "test_metrics": {
+  "MASE": 0.7520889677441877,
+  "CRPS": 0.4913781133078359,
+  "sMAPE": 0.9746145639157067,
+  "MSE": 0.13282077507397744,
+  "MAE": 0.2928497167429844
+ },
+ "status": "ok",
+ "secs_total": 12.4
+}

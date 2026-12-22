@@ -1,0 +1,32 @@
+{
+ "model": "Seasonal_Naive",
+ "config": "AnishchenkoAstakhov/ppp15/noisy",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 1.8936494291282562,
+  "CRPS": 2.2660693084040586,
+  "sMAPE": 1.7666027172667453,
+  "MSE": 9.355996520595054,
+  "MAE": 2.737681223715966
+ },
+ "test_metrics": {
+  "MASE": 0.7584711516025189,
+  "CRPS": 0.684314922628587,
+  "sMAPE": 1.0198968148935048,
+  "MSE": 1.8790363338855873,
+  "MAE": 0.9880612374511354
+ },
+ "status": "ok",
+ "secs_total": 0.0
+}

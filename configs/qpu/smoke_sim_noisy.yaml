@@ -1,0 +1,23 @@
+# Same circuits on IonQ's simulator with the forte-enterprise-1 noise model: a realistic preview of
+# feature errors before the QPU. Not a rehearsal (no receipt). noise_seed fixed for reproducibility.
+name: smoke_sim_noisy
+target: simulator
+noise_model: forte-enterprise-1   # IonQ noise model of our device
+hardware: false
+api_base: https://api.ionq.co/v0.4   # confirmed by the simulator rehearsal before the freeze; otherwise --api-base
+api_key_env: IONQ_API_KEY
+shots: 1000
+execution_config: configs/qpu_mechanics.yaml       # manual variants (mechanics test only)
+n_variants: 3                                      # smoke only (the study uses no manual variants)
+include_convention_circuits: true
+source:
+  kind: smoke
+  seed: 0
+  n_train: 60
+  n_test: 8
+  models:
+    M3_qelm: {c: 0.5, D: 1, conn: ring, seed: 0}             # 6 two-qubit gates
+    M1_reupload_per_qubit: {c: 0.5, L: 1, conn: all}         # 15 two-qubit gates
+limits: {max_circuits: 100, max_total_shots: 100000}
+rehearsal: null
+noise_seed: 20261118

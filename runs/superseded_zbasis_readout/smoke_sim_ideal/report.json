@@ -1,0 +1,38 @@
+{
+ "run": "smoke_sim_ideal",
+ "plan_hash": "12f59596f5dac6b4cd112a239faa1ee6bc11dc6e6607e724ced877362ab769d6",
+ "target": "simulator",
+ "noise_model": null,
+ "fake": false,
+ "finished": "2026-11-20T16:35:05+00:00",
+ "convention_tvd": {
+  "conv/0": 0.0009814780023363846,
+  "conv/1": 0.0008964845839748718,
+  "conv/2": 0.0010274699932868764,
+  "conv/3": 0.0009428073748204581
+ },
+ "convention_tvd_max": 0.0010274699932868764,
+ "prob_err_max": 0.0007137692858991684,
+ "prob_err_worst_circuit": "M3_qelm/w0004/v00",
+ "models": {
+  "M3_qelm": {
+   "feature_err_max": 0.005242849573302059,
+   "prediction_rmse_vs_exact_model": 0.0016381877985850877,
+   "rmse_target_run": 0.3028343413811586,
+   "rmse_target_exact": 0.3024288759096549
+  },
+  "M1_reupload_per_qubit": {
+   "feature_err_max": 0.0014464972939056686,
+   "prediction_rmse_vs_exact_model": 0.0032250569236988726,
+   "rmse_target_run": 0.7668015720986812,
+   "rmse_target_exact": 0.7655063068816901
+  }
+ },
+ "feature_err_max": 0.005242849573302059,
+ "execution_ms_total": null,
+ "receipt_rule": {
+  "prob_err_max_le": 0.002,
+  "feature_err_max_le": 0.015
+ },
+ "passed": true
+}

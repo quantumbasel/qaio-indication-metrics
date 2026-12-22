@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ARIMA",
+ "config": "ett2/D/short",
+ "family": "real_world",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 1,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 1.7096601293290707,
+  "CRPS": 0.1435182409421729,
+  "sMAPE": 0.230158331524138,
+  "MSE": 118158.24316569092,
+  "MAE": 234.0539003242084
+ },
+ "test_metrics": {
+  "MASE": 1.439151538404573,
+  "CRPS": 0.12375862471059008,
+  "sMAPE": 0.1497247692366217,
+  "MSE": 128713.41503950792,
+  "MAE": 222.45250231921253
+ },
+ "status": "ok",
+ "secs_total": 9.1
+}

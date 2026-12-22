@@ -1,0 +1,74 @@
+{
+ "model": "linear_on_lags",
+ "config": "covid_deaths/D/short",
+ "family": "real_world",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "inp": "z",
+  "lam": 0.01
+ },
+ "trials": [
+  {
+   "hp": {
+    "inp": "X",
+    "lam": 0.001,
+    "_cv_by_lam": [
+     2.593315452598765,
+     2.5919292529230624,
+     2.6001613857682173,
+     2.746379888021501,
+     3.0195526259818157,
+     3.510787152017836
+    ]
+   },
+   "score": 2.5919292529230624,
+   "criterion": "blocked_cv",
+   "secs": 0.006
+  },
+  {
+   "hp": {
+    "inp": "z",
+    "lam": 0.01,
+    "_cv_by_lam": [
+     2.398293440512665,
+     2.3962792404416233,
+     2.3942283803124083,
+     2.485230578309629,
+     2.7667743160429,
+     3.5072117873278783
+    ]
+   },
+   "score": 2.3942283803124083,
+   "criterion": "blocked_cv",
+   "secs": 0.013
+  }
+ ],
+ "val_mse_std": 5892474311.438201,
+ "n_tune": 5000,
+ "n_val": 266,
+ "n_final": 5266,
+ "secs_final_fit": 0.0,
+ "val_metrics": {
+  "MASE": 87.32078658635,
+  "CRPS": 1.422591409443032,
+  "sMAPE": 0.5622542562305824,
+  "MSE": 705909697.4000951,
+  "MAE": 2890.076095760403
+ },
+ "test_metrics": {
+  "MASE": 3.942701117707532e+302,
+  "CRPS": Infinity,
+  "sMAPE": 1.076524038020376,
+  "MSE": Infinity,
+  "MAE": Infinity
+ },
+ "status": "ok",
+ "secs_total": 0.3
+}

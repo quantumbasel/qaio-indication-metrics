@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ARIMA",
+ "config": "RabinovichFabrikant/ppp15/clean",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 1.0590837062352803,
+  "CRPS": 0.3076078409763827,
+  "sMAPE": 0.3996604989990839,
+  "MSE": 0.21195015081976873,
+  "MAE": 0.37200004543966103
+ },
+ "test_metrics": {
+  "MASE": 0.7517722892505692,
+  "CRPS": 0.18287429917313555,
+  "sMAPE": 0.2444810660690456,
+  "MSE": 0.12837378853698184,
+  "MAE": 0.29525354139641163
+ },
+ "status": "ok",
+ "secs_total": 1.8
+}

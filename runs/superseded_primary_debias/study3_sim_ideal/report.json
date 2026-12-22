@@ -1,0 +1,54 @@
+{
+ "run": "study3_sim_ideal",
+ "plan_hash": "847911ced08d35407d0173e21f8a1c84193828422f25bc69e4814b50e1108271",
+ "target": "simulator",
+ "noise_model": null,
+ "fake": false,
+ "finished": "2026-11-22T09:25:48+00:00",
+ "convention_tvd": {
+  "conv/0": 0.0009814780023363774,
+  "conv/1": 0.0008964845839748782,
+  "conv/2": 0.001027469993286814,
+  "conv/3": 0.0009428073748204659
+ },
+ "convention_tvd_max": 0.001027469993286814,
+ "prob_err_max": 0.000661083451635236,
+ "prob_err_worst_circuit": "ar1_phi0.99/M3_qelm/w00011/v00",
+ "models": {
+  "garch_b|M1_reupload_per_qubit": {
+   "n_windows": 30,
+   "feature_err_max": 0.0012329329452615556,
+   "feature_err_rms": 0.0002923802588677649,
+   "MASE_run": 0.7986151241735527,
+   "MASE_exact": 0.7986173710259966
+  },
+  "garch_b|M3_qelm": {
+   "n_windows": 30,
+   "feature_err_max": 0.002231141208444948,
+   "feature_err_rms": 0.0005736917003574803,
+   "MASE_run": 0.7980807025801934,
+   "MASE_exact": 0.7980807342894202
+  },
+  "ar1_phi0.99|M1_reupload_per_qubit": {
+   "n_windows": 30,
+   "feature_err_max": 0.002558183766070754,
+   "feature_err_rms": 0.00044800795020859144,
+   "MASE_run": 0.6388349146134402,
+   "MASE_exact": 0.6388795020291481
+  },
+  "ar1_phi0.99|M3_qelm": {
+   "n_windows": 30,
+   "feature_err_max": 0.002509726177268523,
+   "feature_err_rms": 0.00041360207283729696,
+   "MASE_run": 0.6384152747759922,
+   "MASE_exact": 0.6385158447576406
+  }
+ },
+ "feature_err_max": 0.002558183766070754,
+ "execution_ms_total": null,
+ "receipt_rule": {
+  "prob_err_max_le": 0.002,
+  "feature_err_max_le": 0.015
+ },
+ "passed": true
+}

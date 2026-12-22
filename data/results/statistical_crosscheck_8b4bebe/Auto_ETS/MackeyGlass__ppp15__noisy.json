@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ETS",
+ "config": "MackeyGlass/ppp15/noisy",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.9719591447355493,
+  "CRPS": 0.21622578533387513,
+  "sMAPE": 0.2628888706691774,
+  "MSE": 0.06612732170707811,
+  "MAE": 0.23245856991676728
+ },
+ "test_metrics": {
+  "MASE": 1.1293227069523835,
+  "CRPS": 0.2576374495902093,
+  "sMAPE": 0.3292796667804337,
+  "MSE": 0.1069837274303476,
+  "MAE": 0.27814110720689206
+ },
+ "status": "ok",
+ "secs_total": 0.2
+}

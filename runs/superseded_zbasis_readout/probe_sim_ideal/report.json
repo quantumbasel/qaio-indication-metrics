@@ -1,0 +1,150 @@
+{
+ "run": "probe_sim_ideal",
+ "plan_hash": "dbc9f63235b70f602ae2580b258c25ec146a8f74c7f947ae53c82733975b2b8e",
+ "target": "simulator",
+ "noise_model": null,
+ "fake": false,
+ "finished": "2026-11-20T18:38:16+00:00",
+ "convention_tvd": {
+  "conv/0": 0.0009814780023363772,
+  "conv/1": 0.0008964845839748781,
+  "conv/2": 0.001027469993286814,
+  "conv/3": 0.0009428073748204659
+ },
+ "convention_tvd_max": 0.001027469993286814,
+ "prob_err_max": 0.0001718917795616448,
+ "prob_err_worst_circuit": "conv/3",
+ "models": {
+  "probe00/M3_qelm/w0000/v00/s100": {
+   "feature_err_max": 0.0008143652279399838
+  },
+  "probe01/M3_qelm/w0000/v00/s1000": {
+   "feature_err_max": 0.0008143652279399838
+  },
+  "probe02/M1_reupload_per_qubit/w0000/v00/s1000": {
+   "feature_err_max": 0.0006075126205594694
+  },
+  "probe03/M3_qelm/w0000/v00/s1000/ionqdb": {
+   "feature_err_max": 0.0008143652279399838
+  },
+  "probe04/M3_qelm/w0000/v01/s40": {
+   "feature_err_max": 0.0008143652279399838
+  },
+  "probe05/M3_qelm/w0000/v02/s40": {
+   "feature_err_max": 0.0008143652279399838
+  },
+  "probe06/M3_qelm/w0000/v03/s40": {
+   "feature_err_max": 0.0008143652279399838
+  }
+ },
+ "probes": {
+  "circuits": [
+   {
+    "id": "probe00/M3_qelm/w0000/v00/s100",
+    "model": "M3_qelm",
+    "shots": 100,
+    "two_qubit_gates": 6,
+    "ionq_debiasing": false,
+    "feature_err_max": 0.0008143652279399838,
+    "feature_err_rms": 0.0003426526648175719,
+    "shot_noise_rms_expected": 0.1,
+    "execution_s": null,
+    "queue_s": 4.806,
+    "wall_s": 4.916,
+    "estimated_s": 11.304
+   },
+   {
+    "id": "probe01/M3_qelm/w0000/v00/s1000",
+    "model": "M3_qelm",
+    "shots": 1000,
+    "two_qubit_gates": 6,
+    "ionq_debiasing": false,
+    "feature_err_max": 0.0008143652279399838,
+    "feature_err_rms": 0.0003426526648175719,
+    "shot_noise_rms_expected": 0.03162277660168379,
+    "execution_s": null,
+    "queue_s": 5.692,
+    "wall_s": 5.776,
+    "estimated_s": 23.04
+   },
+   {
+    "id": "probe02/M1_reupload_per_qubit/w0000/v00/s1000",
+    "model": "M1_reupload_per_qubit",
+    "shots": 1000,
+    "two_qubit_gates": 15,
+    "ionq_debiasing": false,
+    "feature_err_max": 0.0006075126205594694,
+    "feature_err_rms": 0.00029345176260322907,
+    "shot_noise_rms_expected": 0.03162277660168379,
+    "execution_s": null,
+    "queue_s": 9.351,
+    "wall_s": 9.458,
+    "estimated_s": 31.14
+   },
+   {
+    "id": "probe03/M3_qelm/w0000/v00/s1000/ionqdb",
+    "model": "M3_qelm",
+    "shots": 1000,
+    "two_qubit_gates": 6,
+    "ionq_debiasing": true,
+    "feature_err_max": 0.0008143652279399838,
+    "feature_err_rms": 0.0003426526648175719,
+    "shot_noise_rms_expected": 0.03162277660168379,
+    "execution_s": null,
+    "queue_s": 10.142,
+    "wall_s": 10.232,
+    "estimated_s": 23.04
+   },
+   {
+    "id": "probe04/M3_qelm/w0000/v01/s40",
+    "model": "M3_qelm",
+    "shots": 40,
+    "two_qubit_gates": 6,
+    "ionq_debiasing": false,
+    "feature_err_max": 0.0008143652279399838,
+    "feature_err_rms": 0.0003426526648175719,
+    "shot_noise_rms_expected": 0.15811388300841897,
+    "execution_s": null,
+    "queue_s": 6.175,
+    "wall_s": 6.254,
+    "estimated_s": 10.5216
+   },
+   {
+    "id": "probe05/M3_qelm/w0000/v02/s40",
+    "model": "M3_qelm",
+    "shots": 40,
+    "two_qubit_gates": 6,
+    "ionq_debiasing": false,
+    "feature_err_max": 0.0008143652279399838,
+    "feature_err_rms": 0.0003426526648175719,
+    "shot_noise_rms_expected": 0.15811388300841897,
+    "execution_s": null,
+    "queue_s": 7.705,
+    "wall_s": 7.793,
+    "estimated_s": 10.5216
+   },
+   {
+    "id": "probe06/M3_qelm/w0000/v03/s40",
+    "model": "M3_qelm",
+    "shots": 40,
+    "two_qubit_gates": 6,
+    "ionq_debiasing": false,
+    "feature_err_max": 0.0008143652279399838,
+    "feature_err_rms": 0.0003426526648175719,
+    "shot_noise_rms_expected": 0.15811388300841897,
+    "execution_s": null,
+    "queue_s": 10.52,
+    "wall_s": 10.608,
+    "estimated_s": 10.5216
+   }
+  ],
+  "time_fits": {}
+ },
+ "feature_err_max": 0.0008143652279399838,
+ "execution_ms_total": null,
+ "receipt_rule": {
+  "prob_err_max_le": 0.002,
+  "feature_err_max_le": 0.015
+ },
+ "passed": true
+}

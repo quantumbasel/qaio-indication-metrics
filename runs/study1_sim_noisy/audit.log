@@ -1,0 +1,3 @@
+{"t": "2026-11-25T17:19:10+00:00", "user": "rajivkrishnakumar", "action": "submit_start", "target": "simulator", "n": 80, "plan_hash": "78c44fb4d1d18cd597604878e35dcb27d02778841c7688b64b85fe142b59aaa2", "commit": null, "overrides": {"execution_config": "configs/hardware_nodebias.yaml"}, "execution_config": "configs/hardware_nodebias.yaml", "shots": 1000}
+{"t": "2026-11-25T17:19:34+00:00", "user": "rajivkrishnakumar", "action": "submit_end", "n_submitted": 80}
+{"t": "2026-11-25T17:27:44+00:00", "user": "rajivkrishnakumar", "action": "postprocess", "passed": false, "feature_err_max": 0.24976898068998094}

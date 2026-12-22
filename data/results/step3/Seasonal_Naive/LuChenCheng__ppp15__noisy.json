@@ -1,0 +1,33 @@
+{
+ "model": "Seasonal_Naive",
+ "config": "LuChenCheng/ppp15/noisy",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 1.0144784798568718,
+  "CRPS": 0.5922733343840227,
+  "sMAPE": 0.8604675373094597,
+  "MSE": 50.67829464917035,
+  "MAE": 4.8099197593828045
+ },
+ "test_metrics": {
+  "MASE": 0.9653808353468172,
+  "CRPS": 0.5496063612709444,
+  "sMAPE": 0.8348234421724324,
+  "MSE": 64.51503447226604,
+  "MAE": 5.548694650332133
+ },
+ "status": "ok",
+ "secs_total": 0.0
+}

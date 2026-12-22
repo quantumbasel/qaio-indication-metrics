@@ -1,0 +1,7 @@
+{"t": "2026-11-24T13:43:17+00:00", "user": "rajivkrishnakumar", "action": "submit_start", "target": "qpu.forte-enterprise-1", "n": 7, "plan_hash": "b99a40dfa9011734b2480ea8f1b967a881c37855c7e1790075a0bf38b1262fa1", "commit": "8637b03326df402d3bdb4e4c8737742960ac54cb", "overrides": {}, "execution_config": "configs/hardware_primary.yaml", "shots": 1000}
+{"t": "2026-11-24T13:43:19+00:00", "user": "rajivkrishnakumar", "action": "submit_end", "n_submitted": 7}
+{"t": "2026-11-24T22:12:46+00:00", "user": "rajivkrishnakumar", "action": "submit_start", "target": "qpu.forte-enterprise-1", "n": 7, "plan_hash": "b99a40dfa9011734b2480ea8f1b967a881c37855c7e1790075a0bf38b1262fa1", "commit": "95a1e54f67a6b3da00a7cbca22bee25852df50e2", "overrides": {}, "execution_config": "configs/hardware_primary.yaml", "shots": 1000}
+{"t": "2026-11-24T22:12:47+00:00", "user": "rajivkrishnakumar", "action": "submit_end", "n_submitted": 7}
+{"t": "2026-11-25T14:19:46+00:00", "user": "rajivkrishnakumar", "action": "submit_start", "target": "qpu.forte-enterprise-1", "n": 7, "plan_hash": "b99a40dfa9011734b2480ea8f1b967a881c37855c7e1790075a0bf38b1262fa1", "commit": "dbb2aef188cfb2ac3289cd9b617a03894eba4b56", "overrides": {}, "execution_config": "configs/hardware_primary.yaml", "shots": 1000}
+{"t": "2026-11-25T14:19:47+00:00", "user": "rajivkrishnakumar", "action": "submit_end", "n_submitted": 7}
+{"t": "2026-11-25T14:32:18+00:00", "user": "rajivkrishnakumar", "action": "postprocess", "passed": false, "feature_err_max": 0.32545988534945025}

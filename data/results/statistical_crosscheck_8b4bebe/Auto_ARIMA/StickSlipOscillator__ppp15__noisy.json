@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ARIMA",
+ "config": "StickSlipOscillator/ppp15/noisy",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.6742278776886652,
+  "CRPS": 0.16327329060090337,
+  "sMAPE": 0.2157496681936954,
+  "MSE": 0.06079161499112942,
+  "MAE": 0.21323059807727324
+ },
+ "test_metrics": {
+  "MASE": 0.36605012585648283,
+  "CRPS": 0.09303167561628574,
+  "sMAPE": 0.13228593170457945,
+  "MSE": 0.021359746828435215,
+  "MAE": 0.12939351630379886
+ },
+ "status": "ok",
+ "secs_total": 6.0
+}

@@ -1,0 +1,16 @@
+{
+ "run": "probe_sim_ideal",
+ "plan_hash": "dbc9f63235b70f602ae2580b258c25ec146a8f74c7f947ae53c82733975b2b8e",
+ "target": "simulator",
+ "noise_model": null,
+ "fake": false,
+ "finished": "2026-11-20T18:38:16+00:00",
+ "passed": true,
+ "convention_tvd_max": 0.001027469993286814,
+ "prob_err_max": 0.0001718917795616448,
+ "feature_err_max": 0.0008143652279399838,
+ "receipt_rule": {
+  "prob_err_max_le": 0.002,
+  "feature_err_max_le": 0.015
+ }
+}

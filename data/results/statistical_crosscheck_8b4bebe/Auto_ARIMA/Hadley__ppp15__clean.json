@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ARIMA",
+ "config": "Hadley/ppp15/clean",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.5925381762723033,
+  "CRPS": 0.30996560875235885,
+  "sMAPE": 0.39994347278561265,
+  "MSE": 0.29861284155482937,
+  "MAE": 0.45472156110465783
+ },
+ "test_metrics": {
+  "MASE": 0.7035234492023404,
+  "CRPS": 0.3655782437240333,
+  "sMAPE": 0.5046693413552023,
+  "MSE": 0.496365540138942,
+  "MAE": 0.5989450116391404
+ },
+ "status": "ok",
+ "secs_total": 3.2
+}

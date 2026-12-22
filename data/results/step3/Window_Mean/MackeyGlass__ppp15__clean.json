@@ -1,0 +1,30 @@
+{
+ "model": "Window_Mean",
+ "config": "MackeyGlass/ppp15/clean",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {},
+ "val_metrics": {
+  "MASE": 0.8688715973746998,
+  "CRPS": 0.20991850321891178,
+  "sMAPE": 0.2247462916750149,
+  "MSE": 0.053977307083622646,
+  "MAE": 0.20022770447863472
+ },
+ "test_metrics": {
+  "MASE": 0.8329248396801893,
+  "CRPS": 0.21828283281353464,
+  "sMAPE": 0.2318425810415516,
+  "MSE": 0.06074695824397937,
+  "MAE": 0.1961434175570806
+ },
+ "status": "ok",
+ "secs_total": 0.0
+}

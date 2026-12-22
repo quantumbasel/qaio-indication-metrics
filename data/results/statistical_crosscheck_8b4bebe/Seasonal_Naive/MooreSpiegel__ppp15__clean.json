@@ -1,0 +1,32 @@
+{
+ "model": "Seasonal_Naive",
+ "config": "MooreSpiegel/ppp15/clean",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 1.1825628920833842,
+  "CRPS": 0.5653138109609226,
+  "sMAPE": 0.9363880656819136,
+  "MSE": 9.024077936507952,
+  "MAE": 2.184522883842389
+ },
+ "test_metrics": {
+  "MASE": 0.7113857619103413,
+  "CRPS": 0.46429353719321426,
+  "sMAPE": 0.5242995340679891,
+  "MSE": 4.928665097727492,
+  "MAE": 1.3846073552966118
+ },
+ "status": "ok",
+ "secs_total": 0.0
+}

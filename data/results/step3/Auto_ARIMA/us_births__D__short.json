@@ -1,0 +1,33 @@
+{
+ "model": "Auto_ARIMA",
+ "config": "us_births/D/short",
+ "family": "real_world",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 1,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 1.2916662827550787,
+  "CRPS": 0.06277641423334421,
+  "sMAPE": 0.08667321620288436,
+  "MSE": 1056573.4193542737,
+  "MAE": 862.5785756574643
+ },
+ "test_metrics": {
+  "MASE": 1.4426893505342118,
+  "CRPS": 0.06698751731368427,
+  "sMAPE": 0.09442808036882554,
+  "MSE": 1272248.8833961745,
+  "MAE": 979.5819429913404
+ },
+ "status": "ok",
+ "secs_total": 16.0
+}

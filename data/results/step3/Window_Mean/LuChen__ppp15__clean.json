@@ -1,0 +1,30 @@
+{
+ "model": "Window_Mean",
+ "config": "LuChen/ppp15/clean",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {},
+ "val_metrics": {
+  "MASE": 5.561556600174756,
+  "CRPS": 0.9999999822684974,
+  "sMAPE": 1.9864013892140622,
+  "MSE": 51.73956318039787,
+  "MAE": 5.938669735193253
+ },
+ "test_metrics": {
+  "MASE": 8.335564838763045,
+  "CRPS": 1.000877044952566,
+  "sMAPE": 1.9537984391362617,
+  "MSE": 52.687756508625675,
+  "MAE": 5.959797523617746
+ },
+ "status": "ok",
+ "secs_total": 0.0
+}

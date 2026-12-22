@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ARIMA",
+ "config": "MackeyGlass/ppp15/noisy",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.7146152971871473,
+  "CRPS": 0.13633878139555722,
+  "sMAPE": 0.1941676043617739,
+  "MSE": 0.04578848858529741,
+  "MAE": 0.17091093892631407
+ },
+ "test_metrics": {
+  "MASE": 0.7857884117326266,
+  "CRPS": 0.16506949292360196,
+  "sMAPE": 0.2217989221572033,
+  "MSE": 0.06054053157925136,
+  "MAE": 0.19353197941044614
+ },
+ "status": "ok",
+ "secs_total": 9.9
+}

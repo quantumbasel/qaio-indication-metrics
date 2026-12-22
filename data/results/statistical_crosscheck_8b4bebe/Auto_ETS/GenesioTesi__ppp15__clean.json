@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ETS",
+ "config": "GenesioTesi/ppp15/clean",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.5049379920827638,
+  "CRPS": 2.546498775453327,
+  "sMAPE": 1.4303596651093675,
+  "MSE": 0.0645879553856912,
+  "MAE": 0.1916722156624809
+ },
+ "test_metrics": {
+  "MASE": 1.847304097936593,
+  "CRPS": 1.0304903181103104,
+  "sMAPE": 1.1082695577414847,
+  "MSE": 0.48120300513387715,
+  "MAE": 0.5828273493561805
+ },
+ "status": "ok",
+ "secs_total": 0.1
+}

@@ -1,0 +1,390 @@
+{
+  "protocol": {
+    "train_len": 960,
+    "horizon": 24,
+    "n_windows": 10,
+    "series_len": 1200,
+    "n_realisations": 5,
+    "burn_in": 500,
+    "base_seed": 20261028,
+    "freq": "H",
+    "start": "2000-01-01 00:00:00",
+    "n_mc": 2000,
+    "window_origins": [
+      960,
+      984,
+      1008,
+      1032,
+      1056,
+      1080,
+      1104,
+      1128,
+      1152,
+      1176
+    ]
+  },
+  "settings": [
+    {
+      "name": "white_noise",
+      "family": "white_noise",
+      "params": {},
+      "probes": "unpredictable floor",
+      "file": "white_noise.npz",
+      "seeds": [
+        20261028,
+        20261029,
+        20261030,
+        20261031,
+        20261032
+      ]
+    },
+    {
+      "name": "random_walk",
+      "family": "random_walk",
+      "params": {},
+      "probes": "unit root",
+      "file": "random_walk.npz",
+      "seeds": [
+        20262028,
+        20262029,
+        20262030,
+        20262031,
+        20262032
+      ]
+    },
+    {
+      "name": "ar1_phi0.3",
+      "family": "ar1",
+      "params": {
+        "phi": 0.3
+      },
+      "probes": "persistence",
+      "file": "ar1_phi0.3.npz",
+      "seeds": [
+        20263028,
+        20263029,
+        20263030,
+        20263031,
+        20263032
+      ]
+    },
+    {
+      "name": "ar1_phi0.6",
+      "family": "ar1",
+      "params": {
+        "phi": 0.6
+      },
+      "probes": "persistence",
+      "file": "ar1_phi0.6.npz",
+      "seeds": [
+        20264028,
+        20264029,
+        20264030,
+        20264031,
+        20264032
+      ]
+    },
+    {
+      "name": "ar1_phi0.9",
+      "family": "ar1",
+      "params": {
+        "phi": 0.9
+      },
+      "probes": "persistence",
+      "file": "ar1_phi0.9.npz",
+      "seeds": [
+        20265028,
+        20265029,
+        20265030,
+        20265031,
+        20265032
+      ]
+    },
+    {
+      "name": "ar1_phi0.99",
+      "family": "ar1",
+      "params": {
+        "phi": 0.99
+      },
+      "probes": "persistence",
+      "file": "ar1_phi0.99.npz",
+      "seeds": [
+        20266028,
+        20266029,
+        20266030,
+        20266031,
+        20266032
+      ]
+    },
+    {
+      "name": "ar2_P12",
+      "family": "ar2",
+      "params": {
+        "r": 0.95,
+        "period": 12
+      },
+      "probes": "quasi-periodicity",
+      "file": "ar2_P12.npz",
+      "seeds": [
+        20267028,
+        20267029,
+        20267030,
+        20267031,
+        20267032
+      ]
+    },
+    {
+      "name": "ar2_P50",
+      "family": "ar2",
+      "params": {
+        "r": 0.95,
+        "period": 50
+      },
+      "probes": "quasi-periodicity",
+      "file": "ar2_P50.npz",
+      "seeds": [
+        20268028,
+        20268029,
+        20268030,
+        20268031,
+        20268032
+      ]
+    },
+    {
+      "name": "sines_K1_snr10.0",
+      "family": "sines",
+      "params": {
+        "K": 1,
+        "snr": 10.0,
+        "periods": [
+          24.0
+        ]
+      },
+      "probes": "spectral content",
+      "file": "sines_K1_snr10.0.npz",
+      "seeds": [
+        20269028,
+        20269029,
+        20269030,
+        20269031,
+        20269032
+      ]
+    },
+    {
+      "name": "sines_K1_snr1.0",
+      "family": "sines",
+      "params": {
+        "K": 1,
+        "snr": 1.0,
+        "periods": [
+          24.0
+        ]
+      },
+      "probes": "spectral content",
+      "file": "sines_K1_snr1.0.npz",
+      "seeds": [
+        20270028,
+        20270029,
+        20270030,
+        20270031,
+        20270032
+      ]
+    },
+    {
+      "name": "sines_K3_snr10.0",
+      "family": "sines",
+      "params": {
+        "K": 3,
+        "snr": 10.0,
+        "periods": [
+          24.0,
+          50.0,
+          7.5
+        ]
+      },
+      "probes": "spectral content",
+      "file": "sines_K3_snr10.0.npz",
+      "seeds": [
+        20271028,
+        20271029,
+        20271030,
+        20271031,
+        20271032
+      ]
+    },
+    {
+      "name": "sines_K3_snr1.0",
+      "family": "sines",
+      "params": {
+        "K": 3,
+        "snr": 1.0,
+        "periods": [
+          24.0,
+          50.0,
+          7.5
+        ]
+      },
+      "probes": "spectral content",
+      "file": "sines_K3_snr1.0.npz",
+      "seeds": [
+        20272028,
+        20272029,
+        20272030,
+        20272031,
+        20272032
+      ]
+    },
+    {
+      "name": "msar_p0.95",
+      "family": "msar",
+      "params": {
+        "phi": [
+          0.9,
+          -0.5
+        ],
+        "sigma": [
+          1.0,
+          1.5
+        ],
+        "stay": 0.95
+      },
+      "probes": "regime changes",
+      "file": "msar_p0.95.npz",
+      "seeds": [
+        20273028,
+        20273029,
+        20273030,
+        20273031,
+        20273032
+      ]
+    },
+    {
+      "name": "msar_p0.99",
+      "family": "msar",
+      "params": {
+        "phi": [
+          0.9,
+          -0.5
+        ],
+        "sigma": [
+          1.0,
+          1.5
+        ],
+        "stay": 0.99
+      },
+      "probes": "regime changes",
+      "file": "msar_p0.99.npz",
+      "seeds": [
+        20274028,
+        20274029,
+        20274030,
+        20274031,
+        20274032
+      ]
+    },
+    {
+      "name": "setar_a",
+      "family": "setar",
+      "params": {
+        "phi_low": 0.9,
+        "phi_high": -0.5,
+        "threshold": 0.0
+      },
+      "probes": "nonlinear mean",
+      "file": "setar_a.npz",
+      "seeds": [
+        20275028,
+        20275029,
+        20275030,
+        20275031,
+        20275032
+      ]
+    },
+    {
+      "name": "setar_b",
+      "family": "setar",
+      "params": {
+        "phi_low": 0.3,
+        "phi_high": 0.95,
+        "threshold": 0.0
+      },
+      "probes": "nonlinear mean",
+      "file": "setar_b.npz",
+      "seeds": [
+        20276028,
+        20276029,
+        20276030,
+        20276031,
+        20276032
+      ]
+    },
+    {
+      "name": "garch_a",
+      "family": "garch",
+      "params": {
+        "omega": 0.05,
+        "alpha": 0.1,
+        "beta": 0.85
+      },
+      "probes": "heteroscedasticity",
+      "file": "garch_a.npz",
+      "seeds": [
+        20277028,
+        20277029,
+        20277030,
+        20277031,
+        20277032
+      ]
+    },
+    {
+      "name": "garch_b",
+      "family": "garch",
+      "params": {
+        "omega": 0.01,
+        "alpha": 0.05,
+        "beta": 0.94
+      },
+      "probes": "heteroscedasticity",
+      "file": "garch_b.npz",
+      "seeds": [
+        20278028,
+        20278029,
+        20278030,
+        20278031,
+        20278032
+      ]
+    },
+    {
+      "name": "arfima_d0.2",
+      "family": "arfima",
+      "params": {
+        "d": 0.2
+      },
+      "probes": "long memory",
+      "file": "arfima_d0.2.npz",
+      "seeds": [
+        20279028,
+        20279029,
+        20279030,
+        20279031,
+        20279032
+      ]
+    },
+    {
+      "name": "arfima_d0.4",
+      "family": "arfima",
+      "params": {
+        "d": 0.4
+      },
+      "probes": "long memory",
+      "file": "arfima_d0.4.npz",
+      "seeds": [
+        20280028,
+        20280029,
+        20280030,
+        20280031,
+        20280032
+      ]
+    }
+  ]
+}

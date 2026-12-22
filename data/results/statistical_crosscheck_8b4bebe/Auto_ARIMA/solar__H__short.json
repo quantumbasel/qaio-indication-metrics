@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ARIMA",
+ "config": "solar/H/short",
+ "family": "real_world",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 1,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 3.339293303057954,
+  "CRPS": 0.8360415546613382,
+  "sMAPE": 1.5864289520253567,
+  "MSE": 3212.5777218415424,
+  "MAE": 43.930889911656095
+ },
+ "test_metrics": {
+  "MASE": 2.7551617062995404,
+  "CRPS": 0.9798450572548008,
+  "sMAPE": 1.564114145537282,
+  "MSE": 2085.502451411942,
+  "MAE": 35.590309322937244
+ },
+ "status": "ok",
+ "secs_total": 595.4
+}

@@ -1,0 +1,77 @@
+{
+ "run": "study2_qpu",
+ "plan_hash": "f0a259b36002469d071f84a7c507a5225f902b68422eb9371287ff73082ae4e1",
+ "target": "qpu.forte-enterprise-1",
+ "noise_model": null,
+ "fake": false,
+ "finished": "2026-11-28T17:33:16+00:00",
+ "convention_tvd": {},
+ "convention_tvd_max": 0.0,
+ "prob_err_max": 0.042910080962929864,
+ "prob_err_worst_circuit": "m4_weekly/W/short/M1_reupload_per_qubit/w00201/v00",
+ "models": {
+  "jena_weather/D/short|M1_reupload_per_qubit": {
+   "n_windows": 20,
+   "feature_err_max": 0.1134035038312246,
+   "feature_err_rms": 0.03425049983326543,
+   "MASE_run": 1.3016011936484186,
+   "MASE_exact": 1.2787183406266225
+  },
+  "jena_weather/D/short|M3_qelm": {
+   "n_windows": 20,
+   "feature_err_max": 0.17858160058558492,
+   "feature_err_rms": 0.050823686036121994,
+   "MASE_run": 1.1855352801478547,
+   "MASE_exact": 1.2582615735417664
+  },
+  "temperature_rain/D/short|M1_reupload_per_qubit": {
+   "n_windows": 20,
+   "feature_err_max": 0.1533106537106912,
+   "feature_err_rms": 0.04461566232524765,
+   "MASE_run": 1.7986015600508112,
+   "MASE_exact": 1.7970584417378026
+  },
+  "temperature_rain/D/short|M3_qelm": {
+   "n_windows": 20,
+   "feature_err_max": 0.23886991610850192,
+   "feature_err_rms": 0.05035049885268521,
+   "MASE_run": 2.5610966753129984,
+   "MASE_exact": 1.855022060462847
+  },
+  "bizitobs_l2c/5T/short|M1_reupload_per_qubit": {
+   "n_windows": 20,
+   "feature_err_max": 0.13434508191968242,
+   "feature_err_rms": 0.0459164011087588,
+   "MASE_run": 0.3856589884347457,
+   "MASE_exact": 0.33649804130519423
+  },
+  "bizitobs_l2c/5T/short|M3_qelm": {
+   "n_windows": 20,
+   "feature_err_max": 0.15545039886531686,
+   "feature_err_rms": 0.052325305736372785,
+   "MASE_run": 0.9557709608013362,
+   "MASE_exact": 0.3421132825214225
+  },
+  "m4_weekly/W/short|M1_reupload_per_qubit": {
+   "n_windows": 20,
+   "feature_err_max": 0.1346520633817866,
+   "feature_err_rms": 0.0567751913710238,
+   "MASE_run": 3.144165799279124,
+   "MASE_exact": 2.6898322890560054
+  },
+  "m4_weekly/W/short|M3_qelm": {
+   "n_windows": 20,
+   "feature_err_max": 0.1898816320782265,
+   "feature_err_rms": 0.0531852787768997,
+   "MASE_run": 12.075287721274988,
+   "MASE_exact": 2.2875416921385234
+  }
+ },
+ "feature_err_max": 0.23886991610850192,
+ "execution_ms_total": 4860477.0,
+ "receipt_rule": {
+  "prob_err_max_le": 0.002,
+  "feature_err_max_le": 0.015
+ },
+ "passed": false
+}

@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ETS",
+ "config": "kdd_cup_2018/D/short",
+ "family": "real_world",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 1,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 1.448109236386347,
+  "CRPS": 1.6625557698943354,
+  "sMAPE": 0.6165339676481709,
+  "MSE": 1357.6891739530258,
+  "MAE": 22.62820138676045
+ },
+ "test_metrics": {
+  "MASE": 1.5247378995866387,
+  "CRPS": 1.1696016738929127,
+  "sMAPE": 0.515936817903966,
+  "MSE": 3356.3818679901538,
+  "MAE": 23.683088044680137
+ },
+ "status": "ok",
+ "secs_total": 10.1
+}

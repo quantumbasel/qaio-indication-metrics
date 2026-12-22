@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ARIMA",
+ "config": "LuChen/ppp15/clean",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 3.310957370646324,
+  "CRPS": 0.5261473975487232,
+  "sMAPE": 0.6371488522862128,
+  "MSE": 21.190307960527164,
+  "MAE": 3.535463853942349
+ },
+ "test_metrics": {
+  "MASE": 1.6410454239165948,
+  "CRPS": 0.1677327159929228,
+  "sMAPE": 0.23246070932477803,
+  "MSE": 3.071829990171217,
+  "MAE": 1.1733216216039535
+ },
+ "status": "ok",
+ "secs_total": 6.9
+}

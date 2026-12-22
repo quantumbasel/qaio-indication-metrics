@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ARIMA",
+ "config": "BickleyJet/ppp15/clean",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.4116729154475107,
+  "CRPS": 0.08482519709004781,
+  "sMAPE": 0.13328918875207474,
+  "MSE": 0.017213743365677395,
+  "MAE": 0.10437073951441564
+ },
+ "test_metrics": {
+  "MASE": 0.2271520847689074,
+  "CRPS": 0.0431480924018486,
+  "sMAPE": 0.06333802750286234,
+  "MSE": 0.0045341035163080825,
+  "MAE": 0.05648936186039519
+ },
+ "status": "ok",
+ "secs_total": 15.4
+}

@@ -1,0 +1,33 @@
+{
+ "model": "Auto_ETS",
+ "config": "car_parts/M/short",
+ "family": "real_world",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 12,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 1.3763781150248948,
+  "CRPS": 1.3977959745644997,
+  "sMAPE": 1.771779336300318,
+  "MSE": 1.400483155117738,
+  "MAE": 0.6763922432634606
+ },
+ "test_metrics": {
+  "MASE": 1.1949701511557544,
+  "CRPS": 1.3183397786741577,
+  "sMAPE": 1.8088603426403753,
+  "MSE": 1.3705900320824929,
+  "MAE": 0.6113562517641853
+ },
+ "status": "ok",
+ "secs_total": 5.7
+}

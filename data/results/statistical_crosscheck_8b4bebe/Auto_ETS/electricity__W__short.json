@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ETS",
+ "config": "electricity/W/short",
+ "family": "real_world",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 1,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 1.1910232394830773,
+  "CRPS": 0.049190209335222806,
+  "sMAPE": 0.05892767207381163,
+  "MSE": 3437932161.1742234,
+  "MAE": 19377.083125389046
+ },
+ "test_metrics": {
+  "MASE": 1.936396782769002,
+  "CRPS": 0.06747289149566608,
+  "sMAPE": 0.09389093399494199,
+  "MSE": 11030765668.878002,
+  "MAE": 29032.776265443892
+ },
+ "status": "ok",
+ "secs_total": 2.9
+}

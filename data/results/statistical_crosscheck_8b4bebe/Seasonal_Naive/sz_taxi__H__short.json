@@ -1,0 +1,32 @@
+{
+ "model": "Seasonal_Naive",
+ "config": "sz_taxi/H/short",
+ "family": "real_world",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 24,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.6572372100102736,
+  "CRPS": 0.20822650808339133,
+  "sMAPE": 0.3604639608066209,
+  "MSE": 10.306165983235822,
+  "MAE": 2.236278779077628
+ },
+ "test_metrics": {
+  "MASE": 0.7363274204138636,
+  "CRPS": 0.2140782755915424,
+  "sMAPE": 0.3858703603567285,
+  "MSE": 11.955021730667918,
+  "MAE": 2.415862110658539
+ },
+ "status": "ok",
+ "secs_total": 0.5
+}

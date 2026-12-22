@@ -1,0 +1,16 @@
+{
+ "run": "smoke_sim_ideal",
+ "plan_hash": "12f59596f5dac6b4cd112a239faa1ee6bc11dc6e6607e724ced877362ab769d6",
+ "target": "simulator",
+ "noise_model": null,
+ "fake": false,
+ "finished": "2026-11-20T16:35:05+00:00",
+ "passed": true,
+ "convention_tvd_max": 0.0010274699932868764,
+ "prob_err_max": 0.0007137692858991684,
+ "feature_err_max": 0.005242849573302059,
+ "receipt_rule": {
+  "prob_err_max_le": 0.002,
+  "feature_err_max_le": 0.015
+ }
+}

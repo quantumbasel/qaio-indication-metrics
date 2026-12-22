@@ -1,0 +1,121 @@
+{
+ "model": "LightGBM",
+ "config": "YuWang2/ppp15/noisy",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "num_leaves": 7,
+  "learning_rate": 0.02
+ },
+ "trials": [
+  {
+   "hp": {
+    "num_leaves": 7,
+    "learning_rate": 0.02
+   },
+   "score": 0.1792982984448716,
+   "criterion": "validation",
+   "secs": 0.199
+  },
+  {
+   "hp": {
+    "num_leaves": 7,
+    "learning_rate": 0.05
+   },
+   "score": 0.19804237911677283,
+   "criterion": "validation",
+   "secs": 0.192
+  },
+  {
+   "hp": {
+    "num_leaves": 7,
+    "learning_rate": 0.1
+   },
+   "score": 0.25979382813572094,
+   "criterion": "validation",
+   "secs": 0.205
+  },
+  {
+   "hp": {
+    "num_leaves": 15,
+    "learning_rate": 0.02
+   },
+   "score": 0.1792982984448716,
+   "criterion": "validation",
+   "secs": 0.196
+  },
+  {
+   "hp": {
+    "num_leaves": 15,
+    "learning_rate": 0.05
+   },
+   "score": 0.19804237911677283,
+   "criterion": "validation",
+   "secs": 0.2
+  },
+  {
+   "hp": {
+    "num_leaves": 15,
+    "learning_rate": 0.1
+   },
+   "score": 0.25979382813572094,
+   "criterion": "validation",
+   "secs": 0.193
+  },
+  {
+   "hp": {
+    "num_leaves": 31,
+    "learning_rate": 0.02
+   },
+   "score": 0.1792982984448716,
+   "criterion": "validation",
+   "secs": 0.218
+  },
+  {
+   "hp": {
+    "num_leaves": 31,
+    "learning_rate": 0.05
+   },
+   "score": 0.19804237911677283,
+   "criterion": "validation",
+   "secs": 0.246
+  },
+  {
+   "hp": {
+    "num_leaves": 31,
+    "learning_rate": 0.1
+   },
+   "score": 0.25979382813572094,
+   "criterion": "validation",
+   "secs": 0.246
+  }
+ ],
+ "val_mse_std": 0.1792982984448716,
+ "n_tune": 106,
+ "n_val": 1,
+ "n_final": 106,
+ "secs_final_fit": 0.2,
+ "val_metrics": {
+  "MASE": 0.24725322142688805,
+  "CRPS": 0.45473751920348515,
+  "sMAPE": 0.6777479811514127,
+  "MSE": 0.312411185343086,
+  "MAE": 0.464277829461514
+ },
+ "test_metrics": {
+  "MASE": 0.43632907049304614,
+  "CRPS": 0.7461050308110776,
+  "sMAPE": 1.1248377151743834,
+  "MSE": 1.038831065194181,
+  "MAE": 0.7876486486946808
+ },
+ "status": "ok",
+ "secs_total": 2.2
+}

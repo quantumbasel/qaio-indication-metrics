@@ -1,0 +1,32 @@
+{
+ "model": "Seasonal_Naive",
+ "config": "bizitobs_l2c/5T/short",
+ "family": "real_world",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 288,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.6923841431004565,
+  "CRPS": 0.2703360685615586,
+  "sMAPE": 0.5436401139824549,
+  "MSE": 75.17269441785473,
+  "MAE": 7.4823511980828785
+ },
+ "test_metrics": {
+  "MASE": 0.9860210808038163,
+  "CRPS": 0.2658814346663217,
+  "sMAPE": 0.5068802622976952,
+  "MSE": 174.30969108187668,
+  "MAE": 9.685235118936925
+ },
+ "status": "ok",
+ "secs_total": 0.8
+}

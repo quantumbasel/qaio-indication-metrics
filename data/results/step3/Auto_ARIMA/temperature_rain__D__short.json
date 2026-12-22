@@ -1,0 +1,33 @@
+{
+ "model": "Auto_ARIMA",
+ "config": "temperature_rain/D/short",
+ "family": "real_world",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 1,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 2.067168549312661,
+  "CRPS": 0.5533732615430391,
+  "sMAPE": 1.3339509142387032,
+  "MSE": 186.60878996775256,
+  "MAE": 7.080742433158748
+ },
+ "test_metrics": {
+  "MASE": 1.7695486174562804,
+  "CRPS": 0.6976933540048222,
+  "sMAPE": 1.4095670386918706,
+  "MSE": 163.4770341062907,
+  "MAE": 6.743204886277116
+ },
+ "status": "ok",
+ "secs_total": 119.4
+}

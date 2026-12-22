@@ -1,0 +1,30 @@
+{
+ "model": "Window_Mean",
+ "config": "MacArthur/ppp15/clean",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {},
+ "val_metrics": {
+  "MASE": 0.8283823477038971,
+  "CRPS": 0.15281646303113694,
+  "sMAPE": 0.15476284069142973,
+  "MSE": 4.882398651194213,
+  "MAE": 1.8610543648401896
+ },
+ "test_metrics": {
+  "MASE": 1.1549302459416182,
+  "CRPS": 0.2421775759165693,
+  "sMAPE": 0.2383110140851638,
+  "MSE": 9.780505047945883,
+  "MAE": 2.6417295810911385
+ },
+ "status": "ok",
+ "secs_total": 0.0
+}

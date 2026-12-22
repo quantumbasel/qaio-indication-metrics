@@ -1,0 +1,30 @@
+{
+ "model": "Window_Mean",
+ "config": "ForcedFitzHughNagumo/ppp15/noisy",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {},
+ "val_metrics": {
+  "MASE": 1.0986539803053976,
+  "CRPS": 0.9914453848281164,
+  "sMAPE": 1.9365977139332997,
+  "MSE": 1.6847172598951523,
+  "MAE": 1.1836483644073212
+ },
+ "test_metrics": {
+  "MASE": 1.0966965312902746,
+  "CRPS": 0.9937746706728353,
+  "sMAPE": 1.9526713831710583,
+  "MSE": 1.805972944033188,
+  "MAE": 1.2292224579304458
+ },
+ "status": "ok",
+ "secs_total": 0.0
+}

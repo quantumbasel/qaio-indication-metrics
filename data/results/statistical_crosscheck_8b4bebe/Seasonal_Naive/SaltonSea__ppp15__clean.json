@@ -1,0 +1,32 @@
+{
+ "model": "Seasonal_Naive",
+ "config": "SaltonSea/ppp15/clean",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 1.0417914361808267,
+  "CRPS": 0.24773118930655003,
+  "sMAPE": 0.3243388602165932,
+  "MSE": 6316.9035850325345,
+  "MAE": 65.77230860392253
+ },
+ "test_metrics": {
+  "MASE": 1.1801344928090056,
+  "CRPS": 0.3011592258497717,
+  "sMAPE": 0.5494828555411133,
+  "MSE": 13805.231143261213,
+  "MAE": 106.49348754882813
+ },
+ "status": "ok",
+ "secs_total": 0.0
+}

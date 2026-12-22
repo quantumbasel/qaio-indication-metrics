@@ -1,0 +1,33 @@
+{
+ "model": "Auto_ARIMA",
+ "config": "restaurant/D/short",
+ "family": "real_world",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 1,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.8199748820414458,
+  "CRPS": 0.309623997635893,
+  "sMAPE": 0.44413769480441273,
+  "MSE": 247.51669700718787,
+  "MAE": 8.520584566551666
+ },
+ "test_metrics": {
+  "MASE": 0.841605571277212,
+  "CRPS": 0.3217937615060086,
+  "sMAPE": 0.4521519626601569,
+  "MSE": 232.54800993166,
+  "MAE": 8.904009936956806
+ },
+ "status": "ok",
+ "secs_total": 99.7
+}

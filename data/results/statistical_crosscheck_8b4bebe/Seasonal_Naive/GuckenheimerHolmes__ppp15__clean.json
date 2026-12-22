@@ -1,0 +1,32 @@
+{
+ "model": "Seasonal_Naive",
+ "config": "GuckenheimerHolmes/ppp15/clean",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 3.2667285428116384,
+  "CRPS": 3.7531885681062604,
+  "sMAPE": 1.3786299897836907,
+  "MSE": 3.9780812609151615,
+  "MAE": 1.6826187142481406
+ },
+ "test_metrics": {
+  "MASE": 0.22840535303525217,
+  "CRPS": 1.7791554276665746,
+  "sMAPE": 0.5863607494012021,
+  "MSE": 0.021101557684310764,
+  "MAE": 0.1188453743699938
+ },
+ "status": "ok",
+ "secs_total": 0.0
+}

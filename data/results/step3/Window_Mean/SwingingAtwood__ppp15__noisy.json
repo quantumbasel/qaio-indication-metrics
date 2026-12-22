@@ -1,0 +1,30 @@
+{
+ "model": "Window_Mean",
+ "config": "SwingingAtwood/ppp15/noisy",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {},
+ "val_metrics": {
+  "MASE": 0.7337901465392266,
+  "CRPS": 0.2328319365517148,
+  "sMAPE": 0.24742877145433131,
+  "MSE": 0.0007523370561401007,
+  "MAE": 0.02380963288040624
+ },
+ "test_metrics": {
+  "MASE": 0.8485128324200001,
+  "CRPS": 0.23975383498675873,
+  "sMAPE": 0.2839433880840241,
+  "MSE": 0.0007968503526085168,
+  "MAE": 0.021896242297564945
+ },
+ "status": "ok",
+ "secs_total": 0.0
+}

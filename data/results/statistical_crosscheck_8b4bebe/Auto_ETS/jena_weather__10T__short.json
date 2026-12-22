@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ETS",
+ "config": "jena_weather/10T/short",
+ "family": "real_world",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 144,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.5021697651903739,
+  "CRPS": 0.09759983055859539,
+  "sMAPE": 0.5854297704230158,
+  "MSE": 6264.3776496110495,
+  "MAE": 13.57882866548454
+ },
+ "test_metrics": {
+  "MASE": 0.36951474803010087,
+  "CRPS": 0.08260765774841078,
+  "sMAPE": 0.640828188041579,
+  "MSE": 1558.7268832666311,
+  "MAE": 9.658287466858777
+ },
+ "status": "ok",
+ "secs_total": 620.2
+}

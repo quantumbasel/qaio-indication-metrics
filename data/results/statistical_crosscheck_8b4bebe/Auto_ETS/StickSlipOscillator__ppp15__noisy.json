@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ETS",
+ "config": "StickSlipOscillator/ppp15/noisy",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.532385383002278,
+  "CRPS": 0.12360116821536622,
+  "sMAPE": 0.16247710117029104,
+  "MSE": 0.04034582238307105,
+  "MAE": 0.16837164018541795
+ },
+ "test_metrics": {
+  "MASE": 1.5413851336766702,
+  "CRPS": 0.4071578851855878,
+  "sMAPE": 0.7145272413814268,
+  "MSE": 0.3860808379296465,
+  "MAE": 0.5448577348748729
+ },
+ "status": "ok",
+ "secs_total": 0.2
+}

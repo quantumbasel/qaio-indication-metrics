@@ -1,0 +1,33 @@
+{
+ "model": "Auto_ETS",
+ "config": "HastingsPowell/ppp15/noisy",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.9651911278947874,
+  "CRPS": 0.09390034740595686,
+  "sMAPE": 0.12981777779237913,
+  "MSE": 0.01271524928583046,
+  "MAE": 0.08153795850738306
+ },
+ "test_metrics": {
+  "MASE": 0.8093827980671929,
+  "CRPS": 0.0885618127683603,
+  "sMAPE": 0.11847257775976258,
+  "MSE": 0.01238228911933965,
+  "MAE": 0.06684314362411173
+ },
+ "status": "ok",
+ "secs_total": 0.2
+}

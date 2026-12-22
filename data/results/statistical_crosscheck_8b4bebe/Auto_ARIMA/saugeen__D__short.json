@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ARIMA",
+ "config": "saugeen/D/short",
+ "family": "real_world",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 1,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 6.90586019386913,
+  "CRPS": 0.34071928018063896,
+  "sMAPE": 0.3717198044964665,
+  "MSE": 2396.161750870346,
+  "MAE": 31.051061742718264
+ },
+ "test_metrics": {
+  "MASE": 4.363230406825331,
+  "CRPS": 0.5849055573030651,
+  "sMAPE": 0.5738009100841795,
+  "MSE": 1481.826032843864,
+  "MAE": 19.649704321402798
+ },
+ "status": "ok",
+ "secs_total": 21.4
+}

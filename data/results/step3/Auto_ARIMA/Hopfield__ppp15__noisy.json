@@ -1,0 +1,33 @@
+{
+ "model": "Auto_ARIMA",
+ "config": "Hopfield/ppp15/noisy",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 1.2399273744119763,
+  "CRPS": 0.9671184542915245,
+  "sMAPE": 1.5414929196590195,
+  "MSE": 0.6916953541867628,
+  "MAE": 0.7172652254293954
+ },
+ "test_metrics": {
+  "MASE": 1.6167063283136187,
+  "CRPS": 1.0938476524334273,
+  "sMAPE": 1.5729277008605356,
+  "MSE": 1.0902347868752336,
+  "MAE": 0.8853185570449038
+ },
+ "status": "ok",
+ "secs_total": 5.7
+}

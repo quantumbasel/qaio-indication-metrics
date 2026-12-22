@@ -1,0 +1,30 @@
+{
+ "model": "Window_Mean",
+ "config": "SprottN/ppp15/clean",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {},
+ "val_metrics": {
+  "MASE": 0.9172884238968038,
+  "CRPS": 1.1259793990019893,
+  "sMAPE": 1.1899296576612024,
+  "MSE": 45.46454704930432,
+  "MAE": 5.732335188339154
+ },
+ "test_metrics": {
+  "MASE": 1.1988192712946717,
+  "CRPS": 0.9189309419604865,
+  "sMAPE": 1.2688234223965111,
+  "MSE": 73.34120260185288,
+  "MAE": 7.25191350976626
+ },
+ "status": "ok",
+ "secs_total": 0.0
+}

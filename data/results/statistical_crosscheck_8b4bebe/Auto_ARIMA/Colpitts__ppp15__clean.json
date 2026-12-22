@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ARIMA",
+ "config": "Colpitts/ppp15/clean",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.9562024680723962,
+  "CRPS": 0.0778523091392193,
+  "sMAPE": 0.10203109823115518,
+  "MSE": 1.8325912862508718,
+  "MAE": 0.9133526795567711
+ },
+ "test_metrics": {
+  "MASE": 0.7701880501005154,
+  "CRPS": 0.05939735206278496,
+  "sMAPE": 0.08225521923787671,
+  "MSE": 0.9030400759676115,
+  "MAE": 0.7873985759388413
+ },
+ "status": "ok",
+ "secs_total": 3.6
+}

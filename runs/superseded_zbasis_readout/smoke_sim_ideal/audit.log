@@ -1,0 +1,4 @@
+{"t": "2026-11-20T16:31:00+00:00", "user": "rajivkrishnakumar", "action": "submit_start", "target": "simulator", "n": 52, "plan_hash": "12f59596f5dac6b4cd112a239faa1ee6bc11dc6e6607e724ced877362ab769d6", "commit": null, "overrides": {}, "execution_config": "configs/qpu_mechanics.yaml", "shots": 1000}
+{"t": "2026-11-20T16:31:12+00:00", "user": "rajivkrishnakumar", "action": "submit_end", "n_submitted": 52}
+{"t": "2026-11-20T16:33:08+00:00", "user": "rajivkrishnakumar", "action": "postprocess", "passed": false, "feature_err_max": 0.005242849573302396}
+{"t": "2026-11-20T16:35:05+00:00", "user": "rcw-01eiukhjawpb2eq5nv5hravg", "action": "postprocess", "passed": true, "feature_err_max": 0.005242849573302059}

@@ -1,0 +1,33 @@
+{
+ "model": "Auto_ETS",
+ "config": "Colpitts/ppp15/noisy",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 1.5149088512599098,
+  "CRPS": 0.11354918411371474,
+  "sMAPE": 0.1605345327980576,
+  "MSE": 2.6574320657667823,
+  "MAE": 1.453031957326991
+ },
+ "test_metrics": {
+  "MASE": 0.8917666123765653,
+  "CRPS": 0.08534361424678717,
+  "sMAPE": 0.09699405919654976,
+  "MSE": 1.1415597646676838,
+  "MAE": 0.9307838207397964
+ },
+ "status": "ok",
+ "secs_total": 0.2
+}

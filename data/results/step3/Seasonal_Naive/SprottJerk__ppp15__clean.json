@@ -1,0 +1,33 @@
+{
+ "model": "Seasonal_Naive",
+ "config": "SprottJerk/ppp15/clean",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 1.8564989418657245,
+  "CRPS": 0.49302240696035327,
+  "sMAPE": 1.08596363440553,
+  "MSE": 5.510235306611573,
+  "MAE": 1.9026327525575957
+ },
+ "test_metrics": {
+  "MASE": 1.4723308972250515,
+  "CRPS": 0.3174954492689934,
+  "sMAPE": 0.7306477252491648,
+  "MSE": 1.478667514984154,
+  "MAE": 0.9773261656363805
+ },
+ "status": "ok",
+ "secs_total": 0.0
+}

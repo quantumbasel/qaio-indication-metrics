@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ARIMA",
+ "config": "JerkCircuit/ppp15/noisy",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.7977300201782019,
+  "CRPS": 0.4068028255624704,
+  "sMAPE": 0.6731441523559459,
+  "MSE": 0.21018316949192975,
+  "MAE": 0.3270516718264904
+ },
+ "test_metrics": {
+  "MASE": 0.5020999371134186,
+  "CRPS": 0.280700362034066,
+  "sMAPE": 0.6506798691534262,
+  "MSE": 0.09061457035174934,
+  "MAE": 0.22896857201226434
+ },
+ "status": "ok",
+ "secs_total": 6.9
+}

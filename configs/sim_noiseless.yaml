@@ -1,0 +1,7 @@
+# Exact statevector simulation (training, indicators, primary analysis)
+name: sim_noiseless
+readout: z_zz
+backend: {kind: statevector, shots: null}
+mitigation:
+  debias: {mode: none}
+  aggregation: {method: average}

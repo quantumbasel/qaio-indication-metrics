@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ETS",
+ "config": "ForcedVanDerPol/ppp15/noisy",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 1.649108650985495,
+  "CRPS": 1.0369268695250229,
+  "sMAPE": 1.241788587122805,
+  "MSE": 3.860030312459118,
+  "MAE": 1.6050792229987807
+ },
+ "test_metrics": {
+  "MASE": 1.639934511290202,
+  "CRPS": 1.0284722359974117,
+  "sMAPE": 1.1937573108879365,
+  "MSE": 4.910574870370865,
+  "MAE": 1.769956915942852
+ },
+ "status": "ok",
+ "secs_total": 0.1
+}

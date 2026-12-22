@@ -1,0 +1,89 @@
+{
+ "model": "twin_M4_echo_state_network",
+ "config": "m4_yearly/A/short",
+ "family": "real_world",
+ "provenance": {
+  "commit": "83367d920157e3ab3e2268bd4ba954fba9645dbd",
+  "dirty": [
+   "configs/hardware_dnl.yaml",
+   "configs/hardware_primary.yaml",
+   "configs/qpu/probe_qpu.yaml",
+   "configs/qpu/probe_sim_ideal.yaml",
+   "configs/qpu/smoke_sim_ideal.yaml",
+   "configs/qpu/smoke_sim_noisy.yaml",
+   "configs/qpu/study1_qpu.yaml",
+   "configs/qpu/study1_sim_ideal.yaml",
+   "configs/qpu/study1_sim_noisy.yaml",
+   "configs/qpu/study2_qpu.yaml",
+   "configs/qpu/study2_sim_ideal.yaml",
+   "configs/qpu/study2_sim_noisy.yaml",
+   "configs/qpu/study3_qpu.yaml",
+   "configs/qpu/study3_sim_ideal.yaml",
+   "configs/qpu/study3_sim_noisy.yaml",
+   "src/qaio/analysis.py",
+   "src/qaio/execution.py",
+   "src/qaio/qpu.py",
+   "src/qaio/step3.py"
+  ],
+  "frozen": false,
+  "tag_commit": null,
+  "frozen_paths_changed_since_tag": null,
+  "python": "3.11.17",
+  "dry_run": true,
+  "dry_trials": 2
+ },
+ "hp": {
+  "inp": "X",
+  "rho": 0.5,
+  "in_scale": 0.5,
+  "lam": 0.001,
+  "seed": 0
+ },
+ "trials": [
+  {
+   "hp": {
+    "inp": "X",
+    "rho": 0.5,
+    "in_scale": 0.5,
+    "lam": 0.001,
+    "seed": 0
+   },
+   "score": 0.9936857364518735,
+   "criterion": "blocked_cv",
+   "secs": 0.005
+  },
+  {
+   "hp": {
+    "inp": "X",
+    "rho": 0.9,
+    "in_scale": 0.5,
+    "lam": 0.01,
+    "seed": 0
+   },
+   "score": 0.9938840413645538,
+   "criterion": "blocked_cv",
+   "secs": 0.005
+  }
+ ],
+ "val_mse_std": 1.0164228660065802,
+ "n_tune": 3943,
+ "n_val": 300,
+ "n_final": 4243,
+ "secs_final_fit": 0.0,
+ "val_metrics": {
+  "MASE": 8.57619257374801,
+  "CRPS": 0.3356470899669957,
+  "sMAPE": 0.37441893440615254,
+  "MSE": 7152750.778871729,
+  "MAE": 1676.5445343839672
+ },
+ "test_metrics": {
+  "MASE": 8.018912606504708,
+  "CRPS": 0.3163133670093127,
+  "sMAPE": 0.326961283351229,
+  "MSE": 9434149.77401244,
+  "MAE": 1916.641977960737
+ },
+ "status": "ok",
+ "secs_total": 0.2
+}

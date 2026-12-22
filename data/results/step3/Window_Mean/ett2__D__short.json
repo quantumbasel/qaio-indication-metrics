@@ -1,0 +1,30 @@
+{
+ "model": "Window_Mean",
+ "config": "ett2/D/short",
+ "family": "real_world",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {},
+ "val_metrics": {
+  "MASE": 4.152731568139661,
+  "CRPS": 0.30293149761282523,
+  "sMAPE": 0.5868457814321185,
+  "MSE": 340591.25253788556,
+  "MAE": 476.08146168273595
+ },
+ "test_metrics": {
+  "MASE": 2.1171523737296716,
+  "CRPS": 0.18668001497698025,
+  "sMAPE": 0.22698494265953217,
+  "MSE": 250071.14500283203,
+  "MAE": 326.17754512098105
+ },
+ "status": "ok",
+ "secs_total": 0.0
+}

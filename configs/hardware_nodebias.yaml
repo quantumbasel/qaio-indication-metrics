@@ -1,0 +1,19 @@
+# Pre-registered FALLBACK of the primary hardware setting (D2, decided 2026-11-19): used instead of
+# hardware_primary.yaml if probe_qpu shows that IonQ's built-in debiasing adds more than 25% device time.
+# Select it for all runs of a stage (rehearsal, QPU, noisy simulation) with
+#   python -m qaio.qpu <cmd> configs/qpu/study<s>_<kind>.yaml --execution-config configs/hardware_nodebias.yaml
+# The plan hash covers the debiasing flag, so the rehearsal must use the same file. Reported as a limitation.
+name: hardware_nodebias
+readout: z_zz
+backend:
+  kind: forte_onprem
+  shots: 1000
+  native_gates: true
+  options:
+    ionq_console: https://cloud.ch.ionq.com
+    ionq_backend: qpu.forte-enterprise-1
+    max_two_qubit_gates: 30
+mitigation:
+  debias: {mode: none, n_variants: 1, seed: 0}
+  aggregation: {method: average}
+  bias_correction: {enabled: false}

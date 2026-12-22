@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ETS",
+ "config": "Hadley/ppp15/noisy",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 1.048029721659878,
+  "CRPS": 0.46342813259144744,
+  "sMAPE": 0.5854171911382765,
+  "MSE": 1.0540447439926837,
+  "MAE": 0.7884683643941207
+ },
+ "test_metrics": {
+  "MASE": 1.5995071750131369,
+  "CRPS": 0.776459976478378,
+  "sMAPE": 1.8904479323077306,
+  "MSE": 2.2848455829586696,
+  "MAE": 1.3750284515377942
+ },
+ "status": "ok",
+ "secs_total": 0.1
+}

@@ -1,0 +1,30 @@
+{
+ "model": "Window_Mean",
+ "config": "sz_taxi/15T/short",
+ "family": "real_world",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {},
+ "val_metrics": {
+  "MASE": 0.5842156176255727,
+  "CRPS": 0.284727808687175,
+  "sMAPE": 0.44704072385362426,
+  "MSE": 16.593893887371408,
+  "MAE": 2.889626019036038
+ },
+ "test_metrics": {
+  "MASE": 0.5976158685780742,
+  "CRPS": 0.2945290872563944,
+  "sMAPE": 0.43306917302619186,
+  "MSE": 19.342167572348018,
+  "MAE": 2.9046290392461875
+ },
+ "status": "ok",
+ "secs_total": 0.3
+}

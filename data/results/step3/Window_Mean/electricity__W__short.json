@@ -1,0 +1,30 @@
+{
+ "model": "Window_Mean",
+ "config": "electricity/W/short",
+ "family": "real_world",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {},
+ "val_metrics": {
+  "MASE": 1.944580818303515,
+  "CRPS": 0.0722301398121285,
+  "sMAPE": 0.10483112389521025,
+  "MSE": 5230885668.181738,
+  "MAE": 24422.125503839346
+ },
+ "test_metrics": {
+  "MASE": 2.120284621182134,
+  "CRPS": 0.099711240939722,
+  "sMAPE": 0.1056660582938068,
+  "MSE": 10987252887.19633,
+  "MAE": 34053.32184950609
+ },
+ "status": "ok",
+ "secs_total": 0.2
+}

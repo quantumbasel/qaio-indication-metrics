@@ -1,0 +1,33 @@
+{
+ "model": "Auto_ARIMA",
+ "config": "car_parts/M/short",
+ "family": "real_world",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 12,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 1.1991424521726872,
+  "CRPS": 1.3611374914400247,
+  "sMAPE": 1.7219275789369093,
+  "MSE": 1.290349525271578,
+  "MAE": 0.6299727587182651
+ },
+ "test_metrics": {
+  "MASE": 1.1101845774427055,
+  "CRPS": 1.2955610687542902,
+  "sMAPE": 1.765797958573406,
+  "MSE": 1.3178685169322706,
+  "MAE": 0.579119322283869
+ },
+ "status": "ok",
+ "secs_total": 79.1
+}

@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ARIMA",
+ "config": "BlinkingRotlet/ppp15/clean",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.8900055123526187,
+  "CRPS": 1.2675743447122605,
+  "sMAPE": 1.7350104328455558,
+  "MSE": 0.36941352216829576,
+  "MAE": 0.5716498034195094
+ },
+ "test_metrics": {
+  "MASE": 0.6713419935237328,
+  "CRPS": 0.5918243673072567,
+  "sMAPE": 1.0028468575971277,
+  "MSE": 0.14587923350571658,
+  "MAE": 0.3261548627131994
+ },
+ "status": "ok",
+ "secs_total": 9.7
+}

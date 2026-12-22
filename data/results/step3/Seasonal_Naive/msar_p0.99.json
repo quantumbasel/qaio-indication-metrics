@@ -1,0 +1,33 @@
+{
+ "model": "Seasonal_Naive",
+ "config": "msar_p0.99",
+ "family": "synthetic",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 24,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.9815183879047198,
+  "CRPS": 0.9832777021147321,
+  "sMAPE": 1.328492665739645,
+  "MSE": 7.239202196807088,
+  "MAE": 2.0291012821297043
+ },
+ "test_metrics": {
+  "MASE": 1.0532151628695041,
+  "CRPS": 1.0632665832788672,
+  "sMAPE": 1.4387846549779104,
+  "MSE": 7.43085393901466,
+  "MAE": 2.1999276072193847
+ },
+ "status": "ok",
+ "secs_total": 0.1
+}

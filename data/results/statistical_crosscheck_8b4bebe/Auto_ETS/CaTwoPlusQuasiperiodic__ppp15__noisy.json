@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ETS",
+ "config": "CaTwoPlusQuasiperiodic/ppp15/noisy",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 1.1512535130407398,
+  "CRPS": 0.19880290654133656,
+  "sMAPE": 0.1938937433954306,
+  "MSE": 0.007159916040778783,
+  "MAE": 0.05976291728253154
+ },
+ "test_metrics": {
+  "MASE": 1.2562489523177456,
+  "CRPS": 0.2001563329343861,
+  "sMAPE": 0.1865568484125584,
+  "MSE": 0.005754276491580361,
+  "MAE": 0.060471377869884005
+ },
+ "status": "ok",
+ "secs_total": 0.2
+}

@@ -1,0 +1,32 @@
+{
+ "model": "Seasonal_Naive",
+ "config": "ForcedFitzHughNagumo/ppp15/clean",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 1.8260383595112029,
+  "CRPS": 1.2566949090401884,
+  "sMAPE": 1.6564568598685245,
+  "MSE": 4.977583101725362,
+  "MAE": 1.9253078954915206
+ },
+ "test_metrics": {
+  "MASE": 1.1063260999694176,
+  "CRPS": 0.8014078294307986,
+  "sMAPE": 1.1003649622396423,
+  "MSE": 2.4768447248050114,
+  "MAE": 1.2005401832051574
+ },
+ "status": "ok",
+ "secs_total": 0.0
+}

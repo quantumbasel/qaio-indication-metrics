@@ -1,0 +1,3 @@
+{"t": "2026-11-22T09:17:49+00:00", "user": "rajivkrishnakumar", "action": "submit_start", "target": "simulator", "n": 124, "plan_hash": "847911ced08d35407d0173e21f8a1c84193828422f25bc69e4814b50e1108271", "commit": null, "overrides": {}, "execution_config": "configs/hardware_primary.yaml", "shots": 1000}
+{"t": "2026-11-22T09:18:10+00:00", "user": "rajivkrishnakumar", "action": "submit_end", "n_submitted": 124}
+{"t": "2026-11-22T09:25:49+00:00", "user": "rajivkrishnakumar", "action": "postprocess", "passed": true, "feature_err_max": 0.002558183766070754}

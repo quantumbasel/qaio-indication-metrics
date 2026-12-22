@@ -1,0 +1,33 @@
+{
+ "model": "Auto_ARIMA",
+ "config": "SaltonSea/ppp15/noisy",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.61352337717967,
+  "CRPS": 0.1324556330611955,
+  "sMAPE": 0.18523918916406376,
+  "MSE": 2033.4081900094823,
+  "MAE": 38.91732251057003
+ },
+ "test_metrics": {
+  "MASE": 0.41871880309993686,
+  "CRPS": 0.12907477110973406,
+  "sMAPE": 0.14536986860536913,
+  "MSE": 2821.640889303536,
+  "MAE": 36.58641563599067
+ },
+ "status": "ok",
+ "secs_total": 5.8
+}

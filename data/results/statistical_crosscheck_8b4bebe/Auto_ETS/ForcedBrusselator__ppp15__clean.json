@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ETS",
+ "config": "ForcedBrusselator/ppp15/clean",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.8137519959281263,
+  "CRPS": 0.35233592289939675,
+  "sMAPE": 0.4487645656837596,
+  "MSE": 0.04725199327307634,
+  "MAE": 0.16462861174087912
+ },
+ "test_metrics": {
+  "MASE": 0.5527510569255101,
+  "CRPS": 0.3382751363723804,
+  "sMAPE": 0.26001660187216635,
+  "MSE": 0.024115452881165574,
+  "MAE": 0.10993618567784627
+ },
+ "status": "ok",
+ "secs_total": 0.2
+}

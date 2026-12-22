@@ -1,0 +1,32 @@
+{
+ "model": "Seasonal_Naive",
+ "config": "arfima_d0.2",
+ "family": "synthetic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 24,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.9066036796777598,
+  "CRPS": 1.0134912461826973,
+  "sMAPE": 1.351119162868817,
+  "MSE": 1.928878699289397,
+  "MAE": 1.0683377413564206
+ },
+ "test_metrics": {
+  "MASE": 0.9768039213323471,
+  "CRPS": 1.0917938672326988,
+  "sMAPE": 1.4438048033438042,
+  "MSE": 2.0683979609484866,
+  "MAE": 1.1497217174756953
+ },
+ "status": "ok",
+ "secs_total": 0.1
+}

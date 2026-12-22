@@ -1,0 +1,32 @@
+{
+ "model": "Seasonal_Naive",
+ "config": "GenesioTesi/ppp15/noisy",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.2725935939013589,
+  "CRPS": 1.9375143997971866,
+  "sMAPE": 1.3505841798246008,
+  "MSE": 0.018210989717495515,
+  "MAE": 0.10619993906002492
+ },
+ "test_metrics": {
+  "MASE": 0.5478372987658147,
+  "CRPS": 0.3715705827672128,
+  "sMAPE": 0.6530541424265917,
+  "MSE": 0.044496557183790836,
+  "MAE": 0.17788705633720384
+ },
+ "status": "ok",
+ "secs_total": 0.0
+}

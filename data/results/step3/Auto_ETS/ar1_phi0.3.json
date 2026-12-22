@@ -1,0 +1,33 @@
+{
+ "model": "Auto_ETS",
+ "config": "ar1_phi0.3",
+ "family": "synthetic",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 24,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.7401389687900007,
+  "CRPS": 0.8286102198596326,
+  "sMAPE": 1.6326399621937122,
+  "MSE": 1.2556213240960548,
+  "MAE": 0.8847530256496788
+ },
+ "test_metrics": {
+  "MASE": 0.6916798317358908,
+  "CRPS": 0.803928850300765,
+  "sMAPE": 1.6901696449912558,
+  "MSE": 1.1105376511462388,
+  "MAE": 0.8230424139847357
+ },
+ "status": "ok",
+ "secs_total": 11.7
+}

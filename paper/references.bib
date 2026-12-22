@@ -1,0 +1,1036 @@
+% ---------------------------------------------------------------------------
+% references.bib -- QAIO 2027 submission
+% Entries marked "% VERIFY" were written from memory and must be checked
+% against the publisher record before submission.
+% ---------------------------------------------------------------------------
+
+% ---------------- Time-series benchmarks ----------------
+
+@article{aksu2024gifteval,
+  author  = {Aksu, Taha and Woo, Gerald and Liu, Juncheng and Liu, Xu and Liu, Chenghao and Savarese, Silvio and Xiong, Caiming and Sahoo, Doyen},
+  title   = {{GIFT-Eval}: A Benchmark for General Time Series Forecasting Model Evaluation},
+  journal = {arXiv preprint arXiv:2410.10393},
+  year    = {2024}
+}
+% Authors verified against arXiv 2410.10393v2 (11 Nov 2024) PDF, which is marked "Arxiv Preprint"; cited as a preprint (2026-11-24).
+
+@inproceedings{gilpin2021chaos,
+  author    = {Gilpin, William},
+  title     = {Chaos as an Interpretable Benchmark for Forecasting and Data-Driven Modelling},
+  booktitle = {Proceedings of the Neural Information Processing Systems Track on Datasets and Benchmarks},
+  volume    = {1},
+  year      = {2021},
+  url       = {https://openreview.net/forum?id=enYjtbjYJrf}
+}
+% Verified 2026-10-28 against NeurIPS Datasets & Benchmarks proceedings page and the camera-ready PDF + supplement. This is THE reference for dysts
+% (data, 131 systems, and the classical forecasting benchmark results we reuse). arXiv 2110.05266.
+
+@article{gilpin2023scale,
+  author  = {Gilpin, William},
+  title   = {Model Scale versus Domain Knowledge in Statistical Forecasting of Chaotic Systems},
+  journal = {Physical Review Research},
+  volume  = {5},
+  pages   = {043252},
+  year    = {2023}
+}
+% VERIFY.
+
+@inproceedings{zhang2025zeroshot,
+  author    = {Zhang, Yuanzhao and Gilpin, William},
+  title     = {Zero-Shot Forecasting of Chaotic Systems},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2025}
+}
+% Checked against the published PDF, 2026-11-24.
+@article{makridakis2020m4,
+  author  = {Makridakis, Spyros and Spiliotis, Evangelos and Assimakopoulos, Vassilios},
+  title   = {The {M4} Competition: 100,000 Time Series and 61 Forecasting Methods},
+  journal = {International Journal of Forecasting},
+  volume  = {36},
+  number  = {1},
+  pages   = {54--74},
+  year    = {2020},
+  doi     = {10.1016/j.ijforecast.2019.04.014}
+}
+
+@inproceedings{godahewa2021monash,
+  author    = {Godahewa, Rakshitha and Bergmeir, Christoph and Webb, Geoffrey I. and Hyndman, Rob J. and Montero-Manso, Pablo},
+  title     = {Monash Time Series Forecasting Archive},
+  booktitle = {Proceedings of the Neural Information Processing Systems Track on Datasets and Benchmarks},
+  year      = {2021}
+}
+
+@inproceedings{woo2024moirai,
+  author    = {Woo, Gerald and Liu, Chenghao and Kumar, Akshat and Xiong, Caiming and Savarese, Silvio and Sahoo, Doyen},
+  title     = {Unified Training of Universal Time Series Forecasting Transformers},
+  booktitle = {Proceedings of the 41st International Conference on Machine Learning (ICML)},
+  series    = {PMLR},
+  volume    = {235},
+  pages     = {53140--53164},
+  year      = {2024}
+}
+% Checked against the ACM DL record of the ICML'24 proceedings (article 2178, pp. 53140-53164), 2026-11-24; the abstract introduces LOTSA (27B observations, nine domains).
+
+@inproceedings{zhou2021informer,
+  author    = {Zhou, Haoyi and Zhang, Shanghang and Peng, Jieqi and Zhang, Shuai and Li, Jianxin and Xiong, Hui and Zhang, Wancai},
+  title     = {Informer: Beyond Efficient Transformer for Long Sequence Time-Series Forecasting},
+  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
+  year      = {2021}
+}
+
+@inproceedings{zeng2023dlinear,
+  author    = {Zeng, Ailing and Chen, Muxi and Zhang, Lei and Xu, Qiang},
+  title     = {Are Transformers Effective for Time Series Forecasting?},
+  booktitle = {Proceedings of the AAAI Conference on Artificial Intelligence},
+  year      = {2023}
+}
+
+@article{qiu2024tfb,
+  author  = {Qiu, Xiangfei and Hu, Jilin and Zhou, Lekui and Wu, Xingjian and Du, Junyang and Zhang, Buang and Guo, Chenjuan and Zhou, Aoying and Jensen, Christian S. and Sheng, Zhenli and Yang, Bin},
+  title   = {{TFB}: Towards Comprehensive and Fair Benchmarking of Time Series Forecasting Methods},
+  journal = {Proceedings of the VLDB Endowment},
+  volume  = {17},
+  number  = {9},
+  pages   = {2363--2377},
+  year    = {2024},
+  doi     = {10.14778/3665844.3665863}
+}
+
+% Checked against arXiv 2403.20150v4 (PVLDB reference format), 2026-11-24. Supports the "drop last" pitfall (Section 3, Fig. 4).
+
+@article{hewamalage2023pitfalls,
+  author  = {Hewamalage, Hansika and Ackermann, Klaus and Bergmeir, Christoph},
+  title   = {Forecast Evaluation for Data Scientists: Common Pitfalls and Best Practices},
+  journal = {Data Mining and Knowledge Discovery},
+  volume  = {37},
+  pages   = {788--832},
+  year    = {2023},
+  doi     = {10.1007/s10618-022-00894-5}
+}
+% Checked against the published PDF, 2026-11-22 (cited for evaluation pitfalls in general).
+
+@article{hyndman2006mase,
+  author  = {Hyndman, Rob J. and Koehler, Anne B.},
+  title   = {Another Look at Measures of Forecast Accuracy},
+  journal = {International Journal of Forecasting},
+  volume  = {22},
+  number  = {4},
+  pages   = {679--688},
+  year    = {2006}
+}
+
+@article{gneiting2007crps,
+  author  = {Gneiting, Tilmann and Raftery, Adrian E.},
+  title   = {Strictly Proper Scoring Rules, Prediction, and Estimation},
+  journal = {Journal of the American Statistical Association},
+  volume  = {102},
+  number  = {477},
+  pages   = {359--378},
+  year    = {2007}
+}
+
+@article{lubba2019catch22,
+  author  = {Lubba, Carl H. and Sethi, Sarab S. and Knaute, Philip and Schultz, Simon R. and Fulcher, Ben D. and Jones, Nick S.},
+  title   = {catch22: {CAnonical} Time-series {CHaracteristics}},
+  journal = {Data Mining and Knowledge Discovery},
+  volume  = {33},
+  pages   = {1821--1852},
+  year    = {2019}
+}
+
+% ---------------- Synthetic processes ----------------
+
+@book{box2015tsa,
+  author    = {Box, George E. P. and Jenkins, Gwilym M. and Reinsel, Gregory C. and Ljung, Greta M.},
+  title     = {Time Series Analysis: Forecasting and Control},
+  edition   = {5th},
+  publisher = {Wiley},
+  year      = {2015}
+}
+
+@article{hamilton1989regime,
+  author  = {Hamilton, James D.},
+  title   = {A New Approach to the Economic Analysis of Nonstationary Time Series and the Business Cycle},
+  journal = {Econometrica},
+  volume  = {57},
+  number  = {2},
+  pages   = {357--384},
+  year    = {1989}
+}
+
+@article{bollerslev1986garch,
+  author  = {Bollerslev, Tim},
+  title   = {Generalized Autoregressive Conditional Heteroskedasticity},
+  journal = {Journal of Econometrics},
+  volume  = {31},
+  number  = {3},
+  pages   = {307--327},
+  year    = {1986}
+}
+
+@article{hosking1981fractional,
+  author  = {Hosking, J. R. M.},
+  title   = {Fractional Differencing},
+  journal = {Biometrika},
+  volume  = {68},
+  number  = {1},
+  pages   = {165--176},
+  year    = {1981}
+}
+
+@book{tong1990nonlinear,
+  author    = {Tong, Howell},
+  title     = {Non-linear Time Series: A Dynamical System Approach},
+  publisher = {Oxford University Press},
+  year      = {1990}
+}
+
+% ---------------- Quantum ML: data-dependent indicators ----------------
+
+@article{huang2021power,
+  author  = {Huang, Hsin-Yuan and Broughton, Michael and Mohseni, Masoud and Babbush, Ryan and Boixo, Sergio and Neven, Hartmut and McClean, Jarrod R.},
+  title   = {Power of Data in Quantum Machine Learning},
+  journal = {Nature Communications},
+  volume  = {12},
+  pages   = {2631},
+  year    = {2021}
+}
+
+@article{schuld2021fourier,
+  author  = {Schuld, Maria and Sweke, Ryan and Meyer, Johannes Jakob},
+  title   = {Effect of Data Encoding on the Expressive Power of Variational Quantum-Machine-Learning Models},
+  journal = {Physical Review A},
+  volume  = {103},
+  number  = {3},
+  pages   = {032430},
+  year    = {2021}
+}
+
+@article{abbas2021power,
+  author  = {Abbas, Amira and Sutter, David and Zoufal, Christa and Lucchi, Aurelien and Figalli, Alessio and Woerner, Stefan},
+  title   = {The Power of Quantum Neural Networks},
+  journal = {Nature Computational Science},
+  volume  = {1},
+  pages   = {403--409},
+  year    = {2021}
+}
+
+% ---------------- Pre-registration ----------------
+
+@article{nosek2018preregistration,
+  author  = {Nosek, Brian A. and Ebersole, Charles R. and DeHaven, Alexander C. and Mellor, David T.},
+  title   = {The Preregistration Revolution},
+  journal = {Proceedings of the National Academy of Sciences},
+  volume  = {115},
+  number  = {11},
+  pages   = {2600--2606},
+  year    = {2018}
+}
+
+% ---------------- Added 2026-10-28: newer benchmarks and quantum forecasting benchmarks ----------------
+
+@inproceedings{shchur2025fevbench,
+  author    = {Shchur, Oleksandr and Ansari, Abdul Fatir and Turkmen, Caner and Stella, Lorenzo and Erickson, Nick and Guerron, Pablo and Bohlke-Schneider, Michael and Wang, Yuyang},
+  title     = {{fev-bench}: A Realistic Benchmark for Time Series Forecasting},
+  booktitle = {Advances in Neural Information Processing Systems (NeurIPS), Track on Evaluations and Datasets},
+  year      = {2026},
+  note      = {arXiv:2509.26468}
+}
+
+% Checked against arXiv 2509.26468v5 (4 Nov 2026, NeurIPS 2026 Evaluations and Datasets track), 2026-11-24: 100 tasks, 96 datasets, 46 with covariates.
+
+@article{qiao2026time,
+  author  = {Qiao, Zhongzheng and Pan, Sheng and Wang, Anni and Zhukova, Viktoriya and Liu, Yong and Jiang, Xudong and Wen, Qingsong and Long, Mingsheng and Jin, Ming and Liu, Chenghao},
+  title   = {It's {TIME}: Towards the Next Generation of Time Series Forecasting Benchmarks},
+  journal = {arXiv preprint arXiv:2602.12147},
+  year    = {2026}
+}
+
+@inproceedings{lai2026panda,
+  author    = {Lai, Jeffrey and Bao, Anthony and Gilpin, William},
+  title     = {Panda: A Pretrained Forecast Model for Chaotic Dynamics},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2026}
+}
+% Checked against the ICLR 2026 camera-ready PDF, 2026-11-24 (about 2x10^4 ODEs from 129 base systems by mutation and recombination).
+
+@article{fellner2026quantum,
+  author  = {Fellner, Tobias and Kreplin, David A. and Tovey, Samuel and Holm, Christian},
+  title   = {Quantum vs. Classical: A Comprehensive Benchmark Study for Predicting Time Series with Variational Quantum Machine Learning},
+  journal = {Machine Learning: Science and Technology},
+  volume  = {7},
+  pages   = {010501},
+  year    = {2026},
+  doi     = {10.1088/2632-2153/ae365f}
+}
+% Checked against the published PDF (Mach. Learn.: Sci. Technol. 7 (2026) 010501), 2026-11-22.
+
+@inproceedings{jones2024benchmarking,
+  author    = {Jones, Caitlin and Kraus, Nico and Bhardwaj, Pallavi and Adler, Maximilian and Schr{\"o}dl-Baumann, Michael and Zambrano Manrique, David},
+  title     = {Benchmarking Quantum Models for Time-Series Forecasting},
+  booktitle = {2024 IEEE International Conference on Quantum Computing and Engineering (QCE)},
+  volume    = {2},
+  year      = {2024},
+  doi       = {10.1109/QCE60285.2024.10246}
+}
+% Checked against the published PDF (IEEE QCE 2024, vol. 2), 2026-11-24. Supports: best classical models outperform the best quantum ones.
+
+% ---------------- Added: input pipeline ----------------
+
+@article{salinas2020deepar,
+  author  = {Salinas, David and Flunkert, Valentin and Gasthaus, Jan and Januschowski, Tim},
+  title   = {{DeepAR}: Probabilistic Forecasting with Autoregressive Recurrent Networks},
+  journal = {International Journal of Forecasting},
+  volume  = {36},
+  number  = {3},
+  pages   = {1181--1191},
+  year    = {2020}
+}
+
+@article{alexandrov2020gluonts,
+  author  = {Alexandrov, Alexander and Benidis, Konstantinos and Bohlke-Schneider, Michael and Flunkert, Valentin and Gasthaus, Jan and Januschowski, Tim and Maddix, Danielle C. and Rangapuram, Syama and Salinas, David and Schulz, Jasper and Stella, Lorenzo and T{\"u}rkmen, Ali Caner and Wang, Yuyang},
+  title   = {{GluonTS}: Probabilistic and Neural Time Series Modeling in Python},
+  journal = {Journal of Machine Learning Research},
+  volume  = {21},
+  number  = {116},
+  pages   = {1--6},
+  year    = {2020}
+}
+% Default lag sets: gluonts.time_feature.get_lags_for_frequency (checked in gluonts 0.15.1).
+
+@article{makridakis2022m5,
+  author  = {Makridakis, Spyros and Spiliotis, Evangelos and Assimakopoulos, Vassilios},
+  title   = {{M5} Accuracy Competition: Results, Findings, and Conclusions},
+  journal = {International Journal of Forecasting},
+  volume  = {38},
+  number  = {4},
+  pages   = {1346--1364},
+  year    = {2022}
+}
+% Checked against the published PDF, 2026-11-22: pages correct; the winning method combines recursive and non-recursive LightGBM models; cross-learning (global models) is Finding 3. It does not describe weekly rolling statistics.
+
+@book{hyndman2021fpp3,
+  author    = {Hyndman, Rob J. and Athanasopoulos, George},
+  title     = {Forecasting: Principles and Practice},
+  edition   = {3rd},
+  publisher = {OTexts},
+  address   = {Melbourne, Australia},
+  year      = {2021},
+  url       = {https://otexts.com/fpp3/}
+}
+% Seasonal periods by frequency also in R. J. Hyndman, "Seasonal periods", Hyndsight blog, 6 Nov 2014.
+
+@article{hong2016probabilistic,
+  author  = {Hong, Tao and Fan, Shu},
+  title   = {Probabilistic Electric Load Forecasting: A Tutorial Review},
+  journal = {International Journal of Forecasting},
+  volume  = {32},
+  number  = {3},
+  pages   = {914--938},
+  year    = {2016}
+}
+% Checked 2026-11-22: supports daily/weekly (calendar, day-of-week, hour-of-day, double-seasonal) cycles for electricity load only.
+
+@article{box1964transformations,
+  author  = {Box, George E. P. and Cox, David R.},
+  title   = {An Analysis of Transformations},
+  journal = {Journal of the Royal Statistical Society: Series B (Methodological)},
+  volume  = {26},
+  number  = {2},
+  pages   = {211--252},
+  year    = {1964}
+}
+
+@inproceedings{kim2022revin,
+  author    = {Kim, Taesung and Kim, Jinhee and Tae, Yunwon and Park, Cheonbok and Choi, Jang-Ho and Choo, Jaegul},
+  title     = {Reversible Instance Normalization for Accurate Time-Series Forecasting against Distribution Shift},
+  booktitle = {International Conference on Learning Representations (ICLR)},
+  year      = {2022}
+}
+
+@article{taieb2012review,
+  author  = {Ben Taieb, Souhaib and Bontempi, Gianluca and Atiya, Amir F. and Sorjamaa, Antti},
+  title   = {A Review and Comparison of Strategies for Multi-Step Ahead Time Series Forecasting Based on the {NN5} Forecasting Competition},
+  journal = {Expert Systems with Applications},
+  volume  = {39},
+  number  = {8},
+  pages   = {7067--7083},
+  year    = {2012}
+}
+
+% ---------------- Added 2026-10-30: quantum models, indicators, classical twins ----------------
+
+@article{bowles2024better,
+  author  = {Bowles, Joseph and Ahmed, Shahnawaz and Schuld, Maria},
+  title   = {Better than Classical? {T}he Subtle Art of Benchmarking Quantum Machine Learning Models},
+  journal = {arXiv preprint arXiv:2403.07059},
+  year    = {2024}
+}
+
+@article{ranillacortina2025qnn,
+  author  = {Ranilla-Cortina, S. and Aranda, D. A. and Ballesteros, J. and Bonilla, J. and Monrio, N. and Combarro, El{\'\i}as F. and Ranilla, J.},
+  title   = {Quantum Neural Network Architectures for Multivariate Time-Series Forecasting},
+  journal = {arXiv preprint arXiv:2510.21168},
+  year    = {2025}
+}
+% Checked against arXiv 2510.21168v1 (24 Oct 2025), 2026-11-24: only Combarro's first name is given in full; still a preprint.
+
+@article{hamhoum2025qrc,
+  author  = {Hamhoum, Wissal and Cherkaoui, Soumaya and Laprade, Jean-Frederic and Ahmad, Ola and Wang, Shengrui},
+  title   = {Multivariate Time Series Forecasting with Gate-Based Quantum Reservoir Computing on {NISQ} Hardware},
+  journal = {arXiv preprint arXiv:2510.13634},
+  year    = {2025}
+}
+
+@article{dao2026qelm,
+  author  = {Dao, Timoth{\'e}e and Yilmaz, Ege and Shehzad, Ibrahim and Pere, Christophe and Ghosh, Kumar and Wittmann, Isabelle and Brunschwiler, Thomas and Cortiana, Giorgio and O'Meara, Corey and Woerner, Stefan and Tacchino, Francesco},
+  title   = {Breaking Concentration Barriers for Quantum Extreme Learning on Digital Quantum Processors},
+  journal = {arXiv preprint arXiv:2603.13005},
+  year    = {2026}
+}
+% Checked against arXiv 2603.13005v1 (13 Mar 2026), 2026-11-24.
+
+@article{canatar2023bandwidth,
+  author  = {Canatar, Abdulkadir and Peters, Evan and Pehlevan, Cengiz and Wild, Stefan M. and Shaydulin, Ruslan},
+  title   = {Bandwidth Enables Generalization in Quantum Kernel Models},
+  journal = {Transactions on Machine Learning Research},
+  month   = jun,
+  year    = {2023},
+  url     = {https://openreview.net/forum?id=A1N2qp4yAq}
+}
+% Checked against the TMLR PDF (06/2023), 2026-11-23.
+
+@article{thanasilp2024concentration,
+  author  = {Thanasilp, Supanut and Wang, Samson and Cerezo, M. and Holmes, Zo{\"e}},
+  title   = {Exponential Concentration in Quantum Kernel Methods},
+  journal = {Nature Communications},
+  volume  = {15},
+  pages   = {5200},
+  year    = {2024},
+  doi     = {10.1038/s41467-024-49287-w}
+}
+% Checked against the published PDF, 2026-11-23.
+
+@article{perezsalinas2020reuploading,
+  author  = {P{\'e}rez-Salinas, Adri{\'a}n and Cervera-Lierta, Alba and Gil-Fuster, Elies and Latorre, Jos{\'e} I.},
+  title   = {Data Re-uploading for a Universal Quantum Classifier},
+  journal = {Quantum},
+  volume  = {4},
+  pages   = {226},
+  year    = {2020}
+}
+
+@article{jaderberg2024frequencies,
+  author  = {Jaderberg, Ben and Gentile, Antonio A. and Achari Berrada, Youssef and Shishenina, Elvira and Elfving, Vincent E.},
+  title   = {Let Quantum Neural Networks Choose Their Own Frequencies},
+  journal = {Physical Review A},
+  volume  = {109},
+  pages   = {042421},
+  year    = {2024},
+  doi     = {10.1103/PhysRevA.109.042421}
+}
+% Checked against the published PDF (published 22 Apr 2024), 2026-11-23.
+
+@article{havlicek2019supervised,
+  author  = {Havl{\'i}{\v{c}}ek, Vojt{\v{e}}ch and C{\'o}rcoles, Antonio D. and Temme, Kristan and Harrow, Aram W. and Kandala, Abhinav and Chow, Jerry M. and Gambetta, Jay M.},
+  title   = {Supervised Learning with Quantum-Enhanced Feature Spaces},
+  journal = {Nature},
+  volume  = {567},
+  pages   = {209--212},
+  year    = {2019}
+}
+
+@article{fujii2017qrc,
+  author  = {Fujii, Keisuke and Nakajima, Kohei},
+  title   = {Harnessing Disordered-Ensemble Quantum Dynamics for Machine Learning},
+  journal = {Physical Review Applied},
+  volume  = {8},
+  pages   = {024030},
+  year    = {2017}
+}
+
+@article{mujal2021qrc,
+  author  = {Mujal, Pere and Mart{\'i}nez-Pe{\~n}a, Rodrigo and Nokkala, Johannes and Garc{\'i}a-Beni, Jorge and Giorgi, Gian Luca and Soriano, Miguel C. and Zambrini, Roberta},
+  title   = {Opportunities in Quantum Reservoir Computing and Extreme Learning Machines},
+  journal = {Advanced Quantum Technologies},
+  volume  = {4},
+  number  = {8},
+  pages   = {2100027},
+  year    = {2021}
+}
+
+@article{mancilla2026fourier,
+  author  = {Mancilla, Javier and Tagliani, Tom{\'a}s},
+  title   = {The {F}ourier Wall: Why Public Tabular Datasets Refuse Quantum Advantage, and a Certified Recipe for Where It Lives},
+  journal = {arXiv preprint arXiv:2607.15815},
+  year    = {2026}
+}
+
+@article{xu2025spectral,
+  author  = {Xu, Yi-hang and Zhang, Dan-Bo and Yan, Junchi},
+  title   = {The Spectral Amplitude Principle for Dynamics of Quantum Neural Networks},
+  journal = {arXiv preprint arXiv:2409.06682},
+  year    = {2025}
+}
+% v3, 24 Dec 2025.
+
+@article{duffy2025spectral,
+  author  = {Duffy, Callum and Jastrzebski, Marcin},
+  title   = {Spectral Bias in Variational Quantum Machine Learning},
+  journal = {arXiv preprint arXiv:2506.22555},
+  year    = {2025}
+}
+
+@article{tanner2026review,
+  author  = {Tanner, John and Kam, Chon-Fai and Wang, Jingbo},
+  title   = {Non-Variational Supervised Quantum Kernel Methods: A Review},
+  journal = {arXiv preprint arXiv:2604.07896},
+  year    = {2026}
+}
+
+@article{sweke2025rff,
+  author  = {Sweke, Ryan and Recio-Armengol, Erik and Jerbi, Sofiene and Gil-Fuster, Elies and Fuller, Bryce and Eisert, Jens and Meyer, Johannes Jakob},
+  title   = {Potential and Limitations of Random {F}ourier Features for Dequantizing Quantum Machine Learning},
+  journal = {Quantum},
+  volume  = {9},
+  pages   = {1640},
+  year    = {2025}
+}
+
+@inproceedings{cristianini2001kta,
+  author    = {Cristianini, Nello and Shawe-Taylor, John and Elisseeff, Andr{\'e} and Kandola, Jaz},
+  title     = {On Kernel-Target Alignment},
+  booktitle = {Advances in Neural Information Processing Systems 14},
+  year      = {2002}
+}
+
+@book{hastie1990gam,
+  author    = {Hastie, Trevor J. and Tibshirani, Robert J.},
+  title     = {Generalized Additive Models},
+  publisher = {Chapman and Hall},
+  year      = {1990}
+}
+
+@inproceedings{lou2013ga2m,
+  author    = {Lou, Yin and Caruana, Rich and Gehrke, Johannes and Hooker, Giles},
+  title     = {Accurate Intelligible Models with Pairwise Interactions},
+  booktitle = {Proceedings of the 19th ACM SIGKDD International Conference on Knowledge Discovery and Data Mining},
+  year      = {2013}
+}
+
+@inproceedings{rahimi2007rff,
+  author    = {Rahimi, Ali and Recht, Benjamin},
+  title     = {Random Features for Large-Scale Kernel Machines},
+  booktitle = {Advances in Neural Information Processing Systems 20},
+  year      = {2007}
+}
+
+@inproceedings{ke2017lightgbm,
+  author    = {Ke, Guolin and Meng, Qi and Finley, Thomas and Wang, Taifeng and Chen, Wei and Ma, Weidong and Ye, Qiwei and Liu, Tie-Yan},
+  title     = {{LightGBM}: A Highly Efficient Gradient Boosting Decision Tree},
+  booktitle = {Advances in Neural Information Processing Systems 30},
+  year      = {2017}
+}
+
+@techreport{jaeger2001esn,
+  author      = {Jaeger, Herbert},
+  title       = {The ``Echo State'' Approach to Analysing and Training Recurrent Neural Networks},
+  institution = {German National Research Center for Information Technology},
+  number      = {GMD Report 148},
+  year        = {2001}
+}
+
+% ---------------- Added 2026-11-01: 2024-2026 indicator literature, global models ----------------
+
+@article{shen2026stock,
+  author  = {Shen, Junchi},
+  title   = {Quantum Kernels and the Cross-Section of Stock Returns: Anatomy of a Vanishing Advantage},
+  journal = {arXiv preprint arXiv:2607.20168},
+  year    = {2026}
+}
+
+@article{sakhnenko2025dataefficient,
+  author  = {Sakhnenko, Alona and Mendl, Christian B. and Lorenz, Jeanette M.},
+  title   = {Is Data-Efficient Learning Feasible with Quantum Models?},
+  journal = {arXiv preprint arXiv:2508.19437},
+  year    = {2025}
+}
+
+@inproceedings{kubler2021inductive,
+  author    = {K{\"u}bler, Jonas M. and Buchholz, Simon and Sch{\"o}lkopf, Bernhard},
+  title     = {The Inductive Bias of Quantum Kernels},
+  booktitle = {Advances in Neural Information Processing Systems 34},
+  year      = {2021}
+}
+
+@article{mhiri2025vanishing,
+  author  = {Mhiri, Hela and Monbroussou, Leo and Herrero-Gonzalez, Mario and Thabet, Slimane and Kashefi, Elham and Landman, Jonas},
+  title   = {Constrained and Vanishing Expressivity of Quantum {F}ourier Models},
+  journal = {Quantum},
+  volume  = {9},
+  pages   = {1847},
+  year    = {2025}
+}
+
+@article{barthe2024gradients,
+  author  = {Barthe, Alice and P{\'e}rez-Salinas, Adri{\'a}n},
+  title   = {Gradients and Frequency Profiles of Quantum Re-uploading Models},
+  journal = {Quantum},
+  volume  = {8},
+  pages   = {1523},
+  year    = {2024}
+}
+
+@article{gilfuster2024generalization,
+  author  = {Gil-Fuster, Elies and Eisert, Jens and Bravo-Prieto, Carlos},
+  title   = {Understanding Quantum Machine Learning Also Requires Rethinking Generalization},
+  journal = {Nature Communications},
+  volume  = {15},
+  pages   = {2277},
+  year    = {2024}
+}
+% VERIFY article number.
+
+@article{gilfuster2024trainability,
+  author  = {Gil-Fuster, Elies and Gyurik, Casper and P{\'e}rez-Salinas, Adri{\'a}n and Dunjko, Vedran},
+  title   = {On the Relation between Trainability and Dequantization of Variational Quantum Learning Models},
+  journal = {arXiv preprint arXiv:2406.07072},
+  year    = {2024}
+}
+% VERIFY final venue.
+
+@article{masotllima2025representability,
+  author  = {Masot-Llima, Sergi and Gil-Fuster, Elies and Bravo-Prieto, Carlos and Eisert, Jens and Guaita, Tommaso},
+  title   = {Prospects for Quantum Advantage in Machine Learning from the Representability of Functions},
+  journal = {arXiv preprint arXiv:2512.15661},
+  year    = {2025}
+}
+
+@article{schreiber2023surrogates,
+  author  = {Schreiber, Franz J. and Eisert, Jens and Meyer, Johannes Jakob},
+  title   = {Classical Surrogates for Quantum Learning Models},
+  journal = {Physical Review Letters},
+  volume  = {131},
+  pages   = {100803},
+  year    = {2023},
+  doi     = {10.1103/PhysRevLett.131.100803}
+}
+% Checked against the published PDF (published 7 Sep 2023), 2026-11-23.
+
+@article{nair2025local,
+  author  = {Nair, Sreeraj Rajindran and Ferrie, Christopher},
+  title   = {Local Surrogates for Quantum Machine Learning},
+  journal = {arXiv preprint arXiv:2506.09425},
+  year    = {2025}
+}
+
+@article{cindrak2026memory,
+  author  = {{\v{C}}indrak, Saud and Giebeler, Lara and G{\"o}tting, Niclas and Gies, Christopher and L{\"u}dge, Kathy},
+  title   = {Memory--Nonlinearity Trade-off across Quantum Reservoir Computing Frameworks},
+  journal = {arXiv preprint arXiv:2603.21371},
+  year    = {2026}
+}
+
+@article{cindrak2025krylov,
+  author  = {{\v{C}}indrak, Saud and Jaurigue, Lina and L{\"u}dge, Kathy},
+  title   = {Engineering Quantum Reservoirs through {K}rylov Complexity, Expressivity and Observability},
+  journal = {arXiv preprint arXiv:2409.12079},
+  year    = {2025}
+}
+
+@article{hulser2022ipc,
+  author  = {H{\"u}lser, Tobias and K{\"o}ster, Felix and L{\"u}dge, Kathy and Jaurigue, Lina},
+  title   = {Deriving Task Specific Performance from the Information Processing Capacity of a Reservoir Computer},
+  journal = {Nanophotonics},
+  volume  = {12},
+  number  = {5},
+  pages   = {937--947},
+  year    = {2023},
+  doi     = {10.1515/nanoph-2022-0415}
+}
+% Checked against the published PDF, 2026-11-22 (online Oct 2022, issue 2023).
+
+@article{ho2020robust,
+  author  = {Ho, Matthew and Gu, Mile and Elliott, Thomas J.},
+  title   = {Robust Inference of Memory Structure for Efficient Quantum Modeling of Stochastic Processes},
+  journal = {Physical Review A},
+  volume  = {101},
+  pages   = {032327},
+  year    = {2020}
+}
+% Checked against the published PDF (Phys. Rev. A 101, 032327, published 19 Mar 2020; published version of arXiv 1911.02767), 2026-11-22.
+
+@article{monteromanso2021global,
+  author  = {Montero-Manso, Pablo and Hyndman, Rob J.},
+  title   = {Principles and Algorithms for Forecasting Groups of Time Series: Locality and Globality},
+  journal = {International Journal of Forecasting},
+  volume  = {37},
+  number  = {4},
+  pages   = {1632--1653},
+  year    = {2021}
+}
+
+@article{hellstern2026vqcrbm,
+  author  = {Hellstern, Gerhard and Maheshwari, Danyal and Zaefferer, Martin and Braun, Martin and D{\"o}hler, Tanja},
+  title   = {Variational Quantum Conditional {B}oltzmann Machines for Time-Series Forecasting: Architectures, Symmetric Hyperparameter Evaluation, and a Nonlinear Benchmark},
+  journal = {arXiv preprint arXiv:2607.24065},
+  year    = {2026}
+}
+
+@article{kawanabe2026tdqelm,
+  author  = {Kawanabe and {\v{C}}indrak, Saud and L{\"u}dge, Kathy and Shirakashi and Shibuya and Imai},
+  title   = {Efficient Time-Series Prediction on {NISQ} Devices via Time-Delayed Quantum Extreme Learning Machine},
+  journal = {arXiv preprint arXiv:2602.21544},
+  year    = {2026}
+}
+% VERIFY first names of all authors.
+
+% ---------------- Added 2026-11-02: error mitigation ----------------
+
+@article{maksymov2023symmetrization,
+  author  = {Maksymov, Andrii and Nguyen, Jason and Nam, Yunseong and Markov, Igor},
+  title   = {Enhancing Quantum Computer Performance via Symmetrization},
+  journal = {arXiv preprint arXiv:2301.07233},
+  year    = {2023}
+}
+
+@article{knitter2026energy,
+  author  = {Knitter, Oliver and Kim, Sang Hyub and Wurzer, Maximilian and Mei, Jonathan and Girotto, Claudio and Horovitz, Karen and Chen, Chi and Yamada, Masako and Fl{\"o}ther, Frederik F. and Roetteler, Martin},
+  title   = {Measuring Accuracy and Energy-to-Solution of Quantum Fine-Tuning of Foundational {AI} Models},
+  journal = {arXiv preprint arXiv:2605.02798},
+  year    = {2026}
+}
+% Defines DNL (Debiasing with Non-Linear filtering) on IonQ Forte Enterprise (IonQ, QuantumBasel, Univ. Basel).
+% Self-citation consideration for blind review: QuantumBasel co-authors.
+
+@article{berthelier2026revin,
+  author  = {Berthelier, Gaspard and Nabil, Tahar and Le Naour, Etienne and Niamke, Richard and Perlaza, Samir and Neglia, Giovanni},
+  title   = {On the Role of Reversible Instance Normalization},
+  journal = {arXiv preprint arXiv:2603.11869},
+  year    = {2026}
+}
+% Checked against arXiv 2603.11869v1 (12 Mar 2026), 2026-11-24: preprint; appendix states constant windows have zero variance, cause exploding normalised values, and are removed.
+
+@article{rasul2023lagllama,
+  author  = {Rasul, Kashif and Ashok, Arjun and Williams, Andrew Robert and Ghonia, Hena and Bhagwatkar, Rishika and Khorasani, Arian and Darvishi Bayazi, Mohammad Javad and Adamopoulos, George and Riachi, Roland and Hassen, Nadhir and Bilo{\v{s}}, Marin and Garg, Sahil and Schneider, Anderson and Chapados, Nicolas and Drouin, Alexandre and Zantedeschi, Valentina and Nevmyvaka, Yuriy and Rish, Irina},
+  title   = {Lag-{L}lama: Towards Foundation Models for Probabilistic Time Series Forecasting},
+  journal = {arXiv preprint arXiv:2310.08278},
+  year    = {2023}
+}
+% Checked against arXiv 2310.08278v3 (8 Feb 2024), 2026-11-24: authors match; robust standardisation (median, IQR) of the context window x_{1:C}. Still a preprint.
+
+@article{canatar2021spectral,
+  author  = {Canatar, Abdulkadir and Bordelon, Blake and Pehlevan, Cengiz},
+  title   = {Spectral Bias and Task-Model Alignment Explain Generalization in Kernel Regression and Infinitely Wide Neural Networks},
+  journal = {Nature Communications},
+  volume  = {12},
+  pages   = {2914},
+  year    = {2021}
+}
+
+@inproceedings{bordelon2020spectrum,
+  author    = {Bordelon, Blake and Canatar, Abdulkadir and Pehlevan, Cengiz},
+  title     = {Spectrum Dependent Learning Curves in Kernel Regression and Wide Neural Networks},
+  booktitle = {Proceedings of the 37th International Conference on Machine Learning},
+  series    = {PMLR},
+  volume    = {119},
+  pages     = {1024--1034},
+  year      = {2020}
+}
+% Authors, title, venue and volume checked against the PMLR PDF (bordelon20a), 2026-11-24; the PDF prints no page numbers.
+
+@article{caro2021encoding,
+  author  = {Caro, Matthias C. and Gil-Fuster, Elies and Meyer, Johannes Jakob and Eisert, Jens and Sweke, Ryan},
+  title   = {Encoding-Dependent Generalization Bounds for Parametrized Quantum Circuits},
+  journal = {Quantum},
+  volume  = {5},
+  pages   = {582},
+  year    = {2021},
+  doi     = {10.22331/q-2021-11-17-582}
+}
+
+@article{caro2022generalization,
+  author  = {Caro, Matthias C. and Huang, Hsin-Yuan and Cerezo, M. and Sharma, Kunal and Sornborger, Andrew and Cincio, Lukasz and Coles, Patrick J.},
+  title   = {Generalization in Quantum Machine Learning from Few Training Data},
+  journal = {Nature Communications},
+  volume  = {13},
+  pages   = {4919},
+  year    = {2022},
+  doi     = {10.1038/s41467-022-32550-3}
+}
+% Both checked against the published PDFs, 2026-11-24: caro2021encoding (Quantum 5, 582; bounds polynomial in the number of data-encoding gates); caro2022generalization (Nat. Commun. 13, 4919; generalisation error at worst sqrt(T/N) for T trainable gates).
+
+@article{mcclean2018barren,
+  author  = {McClean, Jarrod R. and Boixo, Sergio and Smelyanskiy, Vadim N. and Babbush, Ryan and Neven, Hartmut},
+  title   = {Barren Plateaus in Quantum Neural Network Training Landscapes},
+  journal = {Nature Communications},
+  volume  = {9},
+  pages   = {4812},
+  year    = {2018}
+}
+
+@article{cerezo2021cost,
+  author  = {Cerezo, M. and Sone, Akira and Volkoff, Tyler and Cincio, Lukasz and Coles, Patrick J.},
+  title   = {Cost Function Dependent Barren Plateaus in Shallow Parametrized Quantum Circuits},
+  journal = {Nature Communications},
+  volume  = {12},
+  pages   = {1791},
+  year    = {2021}
+}
+
+@article{larocca2025barren,
+  author  = {Larocca, Mart{\'i}n and Thanasilp, Supanut and Wang, Samson and Sharma, Kunal and Biamonte, Jacob and Coles, Patrick J. and Cincio, Lukasz and McClean, Jarrod R. and Holmes, Zo{\"e} and Cerezo, M.},
+  title   = {Barren Plateaus in Variational Quantum Computing},
+  journal = {Nature Reviews Physics},
+  volume  = {7},
+  pages   = {174--189},
+  year    = {2025},
+  doi     = {10.1038/s42254-025-00813-9}
+}
+% Checked against the published PDF, 2026-11-22.
+
+@article{pere2026complexity,
+  author  = {Pere, Christophe},
+  title   = {Does Data Complexity Predict Quantum Advantage? {A} Framework, a Pre-Specified Test, and an Attribution of the Measured Edge},
+  journal = {arXiv preprint arXiv:2509.16410v2},
+  year    = {2026}
+}
+
+@article{rhrissorrakrai2026signature,
+  author  = {Rhrissorrakrai, Kahn and Utro, Filippo and Milinovich, Alex and Vasavada, Sandip and Rhoads, Daniel and Parida, Laxmi and Werneburg, Glenn T.},
+  title   = {Data Complexity Signature Predicts Quantum Projected Learning Benefit for Antibiotic Resistance},
+  journal = {arXiv preprint arXiv:2601.15483},
+  year    = {2026}
+}
+
+@article{adams2026materials,
+  author  = {Adams, Felix and Zhu, Daiwei and Steuerman, David W. and Kusne, A. Gilad and Takeuchi, Ichiro},
+  title   = {Quantum Kernel Machine Learning for Autonomous Materials Science},
+  journal = {arXiv preprint arXiv:2601.11775},
+  year    = {2026}
+}
+
+@article{egginger2024hyperparameter,
+  author  = {Egginger, Sebastian and Sakhnenko, Alona and Lorenz, Jeanette Miriam},
+  title   = {A Hyperparameter Study for Quantum Kernel Methods},
+  journal = {Quantum Machine Intelligence},
+  volume  = {6},
+  pages   = {44},
+  year    = {2024},
+  doi     = {10.1007/s42484-024-00172-1}
+}
+% Checked against the published PDF, 2026-11-23.
+
+@article{schnabel2025scrutiny,
+  author  = {Schnabel, Jan and Roth, Marco},
+  title   = {Quantum Kernel Methods under Scrutiny: A Benchmarking Study},
+  journal = {Quantum Machine Intelligence},
+  volume  = {7},
+  pages   = {58},
+  year    = {2025},
+  doi     = {10.1007/s42484-025-00273-5}
+}
+% Checked against the published PDF, 2026-11-23.
+
+% VERIFY: volume and pages
+@article{krunic2022ehr,
+  author  = {Krunic, Zoran and Fl{\"o}ther, Frederik F. and Seegan, George and Earnest-Noble, Nathan D. and Shehab, Omar},
+  title   = {Quantum Kernels for Real-World Predictions Based on Electronic Health Records},
+  journal = {IEEE Transactions on Quantum Engineering},
+  year    = {2022},
+  doi     = {10.1109/TQE.2022.3176806}
+}
+
+@article{sahebi2025dequantization,
+  author  = {Sahebi, Mehrad and Barthe, Alice and Suzuki, Yudai and Holmes, Zo{\"e} and Grossi, Michele},
+  title   = {On Dequantization of Supervised Quantum Machine Learning via Random {F}ourier Features},
+  journal = {arXiv preprint arXiv:2505.15902},
+  year    = {2025}
+}
+
+@article{leither2026qubits,
+  author  = {Leither, Sydney and Kubal, Michael and Johri, Sonika},
+  title   = {How Many Qubits Does a Machine Learning Problem Require?},
+  journal = {arXiv preprint arXiv:2508.20992v2},
+  year    = {2026}
+}
+
+% Checked against the published PDF (AMPPS 1(2) 259-269, doi 10.1177/2515245918770963), 2026-11-24.
+@article{lakens2018equivalence,
+  author  = {Lakens, Dani{\"e}l and Scheel, Anne M. and Isager, Peder M.},
+  title   = {Equivalence Testing for Psychological Research: A Tutorial},
+  journal = {Advances in Methods and Practices in Psychological Science},
+  volume  = {1},
+  number  = {2},
+  pages   = {259--269},
+  year    = {2018},
+  doi     = {10.1177/2515245918770963}
+}
+
+@book{cohen1988power,
+  author    = {Cohen, Jacob},
+  title     = {Statistical Power Analysis for the Behavioral Sciences},
+  edition   = {2nd},
+  publisher = {Lawrence Erlbaum Associates},
+  address   = {Hillsdale, NJ},
+  year      = {1988}
+}
+
+% Checked against the published PDF, 2026-11-24: r = 0.10/0.20/0.30 as relatively small/typical/relatively large.
+@article{gignac2016effect,
+  author  = {Gignac, Gilles E. and Szodorai, Eva T.},
+  title   = {Effect Size Guidelines for Individual Differences Researchers},
+  journal = {Personality and Individual Differences},
+  volume  = {102},
+  pages   = {74--78},
+  year    = {2016},
+  doi     = {10.1016/j.paid.2016.06.069}
+}
+
+@article{xiong2025qelm,
+  author  = {Xiong, Weijie and Facelli, Giorgio and Sahebi, Mehrad and Agnel, Owen and Chotibut, Thiparat and Thanasilp, Supanut and Holmes, Zo{\"e}},
+  title   = {On Fundamental Aspects of Quantum Extreme Learning Machines},
+  journal = {Quantum Machine Intelligence},
+  volume  = {7},
+  pages   = {20},
+  year    = {2025},
+  doi     = {10.1007/s42484-025-00239-7}
+}
+
+@article{xiong2025scrambling,
+  author  = {Xiong, Weijie and Holmes, Zo{\"e} and Angrisani, Armando and Suzuki, Yudai and Chotibut, Thiparat and Thanasilp, Supanut},
+  title   = {Role of Scrambling and Noise in Temporal Information Processing with Quantum Systems},
+  journal = {arXiv preprint arXiv:2505.10080},
+  year    = {2025}
+}
+
+@article{martinezpena2021phase,
+  author  = {Mart{\'i}nez-Pe{\~n}a, Rodrigo and Giorgi, Gian Luca and Nokkala, Johannes and Soriano, Miguel C. and Zambrini, Roberta},
+  title   = {Dynamical Phase Transitions in Quantum Reservoir Computing},
+  journal = {Physical Review Letters},
+  volume  = {127},
+  pages   = {100502},
+  year    = {2021},
+  doi     = {10.1103/PhysRevLett.127.100502}
+}
+% Checked against the published PDF, 2026-11-24: PRL 127, 100502; increased performance at the thermalisation transition for the tasks studied.
+
+% ---------------- Added 2026-11-22: literature check for the novelty claim ----------------
+% Metadata from the arXiv abstract pages / conference preprint read on 2026-11-22; versions not checked.
+@article{waller2026largescale,
+  author  = {Waller, Jack and Liang, Xing and Makris, Dimitrios and Nilavalan, Rajagopal},
+  title   = {Large-Scale Benchmarking of Quantum Neural Network Configurations for Financial Time Series Forecasting},
+  journal = {arXiv preprint arXiv:2610.12148},
+  year    = {2026}
+}  % Checked against arXiv 2610.12148v1 (8 Oct 2026), 2026-11-24.
+
+@article{chakraborty2026qtsf,
+  author  = {Chakraborty, Sanjay and Heintz, Fredrik},
+  title   = {A Quantum-Classical Hybrid Framework for Multivariate Time-Series Forecasting: Complexity-Fidelity Trade-offs and Limitations},
+  journal = {arXiv preprint arXiv:2607.16358},
+  year    = {2026}
+}
+
+@article{polche2026utility,
+  author  = {Polch{\'e}, Mackenson and Puram, Varun and Lal, Aditi and Golletz, Weronika and Arrow, Joan {\'E}tude and Sahgal, Vardaan and Ghosh, Kumar and Cortiana, Giorgio and O'Meara, Corey},
+  title   = {Hybrid Quantum-Classical Machine Learning Algorithms for Multi-Output Time-Series Forecasting at Utility Scale},
+  journal = {arXiv preprint arXiv:2605.24252},
+  year    = {2026}
+}  % checked against the v1 PDF (22 May 2026)
+
+@article{viqueira2026capacity,
+  author  = {Viqueira, Jos{\'e} Daniel and G{\'o}mez, Andr{\'e}s and Mera, David},
+  title   = {Benchmarking Memory and Nonlinear Processing Capacity of Quantum Recurrent Neural Networks for Time Series Prediction},
+  journal = {arXiv preprint arXiv:2611.21552},
+  year    = {2026}
+}
+
+@article{siraj2026matched,
+  author  = {Siraj B, Mohammed and Habib, Gousia and S, Ruban},
+  title   = {Matched but Not Better: An Equivalence-Tested Benchmark of Quantum Machine Learning on Six Clinical Datasets and the {QML-Health-READY} Reporting Framework},
+  journal = {arXiv preprint arXiv:2611.05442},
+  year    = {2026}
+}  % checked against the v1 PDF (3 Nov 2026): Mohammed Siraj B, Gousia Habib, Ruban S
+
+@inproceedings{purba2026structure,
+  author    = {Purba, S. and Al Mamun, M. A. and Obeid, Iyad and Picone, Joseph},
+  title     = {No Quantum Advantage Without Structure: A Controlled Benchmark of Quantum Machine Learning on Classical Data},
+  booktitle = {IEEE Signal Processing in Medicine and Biology Symposium (SPMB)},
+  year      = {2026}
+}  % Checked against the camera-ready PDF (paper_v10, IEEE SPMB 2026, 5 Dec 2026), 2026-11-24: the paper gives initials only. Supports: calls for a data-dependent measure predicting, before training, whether a dataset has structure a quantum model can exploit.
+
+@article{ogunade2026spectral,
+  author  = {Ogunade, Toheeb and Kassim, Taofeek and Osaro, Etinosa},
+  title   = {A Matched Spectral Benchmark of Quantum Inspired Feature Maps},
+  journal = {arXiv preprint arXiv:2605.24324},
+  year    = {2026}
+}
+
+@article{ahmad2026financial,
+  author  = {Ahmad, Rehan and Kashif, Muhammad and Innan, Nouhaila and Shafique, Muhammad},
+  title   = {Quantum vs. Classical Machine Learning: A Benchmark Study for Financial Prediction},
+  journal = {arXiv preprint arXiv:2601.03802},
+  year    = {2026}
+}  % checked against the v1 PDF (7 Jan 2026)
+
+@article{kakavand2026qsvm,
+  author  = {Kakavand, Siavash and Strohmeyer, Christoph and Schlotter, Michael},
+  title   = {Benchmarking Quantum Kernel Support Vector Machines Against Classical Baselines on Tabular Data: A Rigorous Empirical Study with Hardware Validation},
+  journal = {arXiv preprint arXiv:2604.18837},
+  year    = {2026}
+}  % checked against the v1 PDF (20 Apr 2026)
+
+@article{schuld2022advantage,
+  author  = {Schuld, Maria and Killoran, Nathan},
+  title   = {Is Quantum Advantage the Right Goal for Quantum Machine Learning?},
+  journal = {PRX Quantum},
+  volume  = {3},
+  pages   = {030101},
+  year    = {2022},
+  doi     = {10.1103/PRXQuantum.3.030101}
+}  % Checked against the published PDF (Perspective, published 14 July 2022), 2026-11-23.
+
+@article{cerezo2023simulability,
+  author  = {Cerezo, M. and Larocca, Mart{\'i}n and Garc{\'i}a-Mart{\'i}n, Diego and Diaz, N. L. and Braccia, Paolo and Fontana, Enrico and Rudolph, Manuel S. and Bermejo, Pablo and Ijaz, Aroosa and Thanasilp, Supanut and Anschuetz, Eric R. and Holmes, Zo{\"e}},
+  title   = {Does Provable Absence of Barren Plateaus Imply Classical Simulability?},
+  journal = {Nature Communications},
+  volume  = {16},
+  pages   = {7907},
+  year    = {2025},
+  doi     = {10.1038/s41467-025-63099-6}
+}  % Checked against the published PDF (Perspective; arXiv 2312.09121), 2026-11-23.
+
+@inproceedings{mittal2025dequantization,
+  author    = {Mittal, Sparsh and Kumar, Mintu and Chand, Yash and Krishnakumar, Rajiv and Kundu, Neel Kanth},
+  title     = {Experimental Validation of Dequantization of Hybrid Quantum Machine Learning Models Using Classical Surrogates},
+  booktitle = {2025 5th International Conference on AI-ML-Systems (AIMLSystems)},
+  publisher = {IEEE},
+  year      = {2025},
+  doi       = {10.1109/AIMLSYSTEMS67835.2025.11330280}
+}  % Checked against the published PDF, 2026-11-23. Cited in the third person (double-blind).
+
+@inproceedings{murauer2025feedback,
+  author    = {Murauer, Jakob and Krishnakumar, Rajiv and Tornow, Sabine and Geierhos, Michaela},
+  title     = {Feedback Connections in Quantum Reservoir Computing with Mid-Circuit Measurements},
+  booktitle = {2025 IEEE International Conference on Quantum Computing and Engineering (QCE)},
+  publisher = {IEEE},
+  year      = {2025},
+  doi       = {10.1109/QCE65121.2025.00182}
+}  % Checked against the published PDF, 2026-11-23. Cited in the third person (double-blind).
+
+@article{kim2026scaling,
+  author  = {Kim, Sang Hyub and Baglio, Julien and Krishnakumar, Rajiv and Chen, Chi and Knitter, Oliver and Mei, Jonathan and Girotto, Claudio and Yamada, Masako and Fl{\"o}ther, Frederik F. and Roetteler, Martin},
+  title   = {Towards Scaling Quantum Fine-Tuning of Foundational Time Series Models for Classification},
+  journal = {arXiv preprint arXiv:2609.05408},
+  year    = {2026}
+}  % Checked against the v1 PDF (4 Sep 2026), 2026-11-23. Cited in the third person (double-blind).
+
+@inproceedings{chen2022qlstm,
+  author    = {Chen, Samuel Yen-Chi and Yoo, Shinjae and Fang, Yao-Lung L.},
+  title     = {Quantum Long Short-Term Memory},
+  booktitle = {IEEE International Conference on Acoustics, Speech and Signal Processing (ICASSP)},
+  pages     = {8622--8626},
+  year      = {2022},
+  doi       = {10.1109/ICASSP43922.2022.9747369}
+}
+% Checked against the published PDF, 2026-11-29. Introduces the QLSTM.

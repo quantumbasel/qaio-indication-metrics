@@ -1,0 +1,33 @@
+{
+ "model": "Auto_ETS",
+ "config": "HenonHeiles/ppp15/clean",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 1.530907491162362,
+  "CRPS": 1.0091721181674034,
+  "sMAPE": 1.1738644145926884,
+  "MSE": 0.0972200422697092,
+  "MAE": 0.25842646474893
+ },
+ "test_metrics": {
+  "MASE": 1.7213208619439115,
+  "CRPS": 0.8140638009484836,
+  "sMAPE": 1.4447594827406136,
+  "MSE": 0.12749175815428584,
+  "MAE": 0.30275957078990107
+ },
+ "status": "ok",
+ "secs_total": 0.1
+}

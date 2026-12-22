@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ARIMA",
+ "config": "TurchinHanski/ppp15/clean",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.5763527124384559,
+  "CRPS": 0.49753078974582265,
+  "sMAPE": 0.8387446135378867,
+  "MSE": 0.13462502725024603,
+  "MAE": 0.31216030458722027
+ },
+ "test_metrics": {
+  "MASE": 0.5590201769445299,
+  "CRPS": 0.4359392919729986,
+  "sMAPE": 0.7606942274329486,
+  "MSE": 0.1321372124325578,
+  "MAE": 0.31025396777477
+ },
+ "status": "ok",
+ "secs_total": 2.6
+}

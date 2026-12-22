@@ -1,0 +1,33 @@
+{
+ "model": "Seasonal_Naive",
+ "config": "hospital/M/short",
+ "family": "real_world",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 12,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.92065787609873,
+  "CRPS": 0.0616707547687004,
+  "sMAPE": 0.20513964704577486,
+  "MSE": 5327.58,
+  "MAE": 21.301666666666666
+ },
+ "test_metrics": {
+  "MASE": 0.9436358393130073,
+  "CRPS": 0.06378364898174932,
+  "sMAPE": 0.20916280228619968,
+  "MSE": 5270.703055555556,
+  "MAE": 22.00583333333333
+ },
+ "status": "ok",
+ "secs_total": 0.5
+}

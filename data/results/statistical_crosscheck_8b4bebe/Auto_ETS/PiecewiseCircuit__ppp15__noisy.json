@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ETS",
+ "config": "PiecewiseCircuit/ppp15/noisy",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 1.5687959620656622,
+  "CRPS": 1.151563241512708,
+  "sMAPE": 1.3331234214935692,
+  "MSE": 6.88911599454015,
+  "MAE": 2.158333064560126
+ },
+ "test_metrics": {
+  "MASE": 2.0145512930915945,
+  "CRPS": 1.5510947261926025,
+  "sMAPE": 1.5098274732950616,
+  "MSE": 11.619254937244069,
+  "MAE": 2.9732665479533313
+ },
+ "status": "ok",
+ "secs_total": 0.1
+}

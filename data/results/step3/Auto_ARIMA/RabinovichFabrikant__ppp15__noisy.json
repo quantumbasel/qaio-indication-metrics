@@ -1,0 +1,33 @@
+{
+ "model": "Auto_ARIMA",
+ "config": "RabinovichFabrikant/ppp15/noisy",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.8379031015830407,
+  "CRPS": 0.3326975761107494,
+  "sMAPE": 0.3453013175747965,
+  "MSE": 0.14273561402444024,
+  "MAE": 0.3074195086108944
+ },
+ "test_metrics": {
+  "MASE": 0.9366062575156759,
+  "CRPS": 0.2388718683470566,
+  "sMAPE": 0.32826860806173674,
+  "MSE": 0.1892123863956078,
+  "MAE": 0.382024236300934
+ },
+ "status": "ok",
+ "secs_total": 0.8
+}

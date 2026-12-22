@@ -1,0 +1,30 @@
+{
+ "model": "Window_Mean",
+ "config": "RabinovichFabrikant/ppp15/noisy",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {},
+ "val_metrics": {
+  "MASE": 1.3354699055854653,
+  "CRPS": 0.530721422203226,
+  "sMAPE": 0.48374095871858436,
+  "MSE": 0.313659785527535,
+  "MAE": 0.4899725294775434
+ },
+ "test_metrics": {
+  "MASE": 0.7789714637613873,
+  "CRPS": 0.26227619296965876,
+  "sMAPE": 0.2666890842067168,
+  "MSE": 0.13695860706880256,
+  "MAE": 0.3177279418706894
+ },
+ "status": "ok",
+ "secs_total": 0.0
+}

@@ -1,0 +1,33 @@
+{
+ "model": "Auto_ARIMA",
+ "config": "Torus/ppp15/clean",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.4838997546297864,
+  "CRPS": 0.008325605261297988,
+  "sMAPE": 0.011318093495795654,
+  "MSE": 0.05197367610251471,
+  "MAE": 0.1979503053314501
+ },
+ "test_metrics": {
+  "MASE": 0.5060462206039338,
+  "CRPS": 0.010289518045827985,
+  "sMAPE": 0.013252607256070238,
+  "MSE": 0.055888353386157066,
+  "MAE": 0.2070283577036774
+ },
+ "status": "ok",
+ "secs_total": 4.5
+}

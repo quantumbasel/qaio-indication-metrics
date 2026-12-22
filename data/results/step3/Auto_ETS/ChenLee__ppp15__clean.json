@@ -1,0 +1,33 @@
+{
+ "model": "Auto_ETS",
+ "config": "ChenLee/ppp15/clean",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.6241447192116483,
+  "CRPS": 1.0427076539917306,
+  "sMAPE": 1.9536674742760705,
+  "MSE": 21.58325966849814,
+  "MAE": 2.623894703741229
+ },
+ "test_metrics": {
+  "MASE": 0.5209697584953802,
+  "CRPS": 1.0965340695382162,
+  "sMAPE": 1.8499195180725587,
+  "MSE": 14.97654106927695,
+  "MAE": 2.178224249116593
+ },
+ "status": "ok",
+ "secs_total": 0.1
+}

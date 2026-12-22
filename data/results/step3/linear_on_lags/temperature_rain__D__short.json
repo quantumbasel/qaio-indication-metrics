@@ -1,0 +1,74 @@
+{
+ "model": "linear_on_lags",
+ "config": "temperature_rain/D/short",
+ "family": "real_world",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "inp": "X",
+  "lam": 0.1
+ },
+ "trials": [
+  {
+   "hp": {
+    "inp": "X",
+    "lam": 0.1,
+    "_cv_by_lam": [
+     3.0061408236884324,
+     3.006126098385634,
+     3.00598354327075,
+     3.004936444364096,
+     3.005321096926326,
+     3.0203252513798327
+    ]
+   },
+   "score": 3.004936444364096,
+   "criterion": "blocked_cv",
+   "secs": 0.007
+  },
+  {
+   "hp": {
+    "inp": "z",
+    "lam": 0.1,
+    "_cv_by_lam": [
+     3.010208794136184,
+     3.0101937725075816,
+     3.010048875509025,
+     3.009025438452468,
+     3.0103023335144203,
+     3.023332859161871
+    ]
+   },
+   "score": 3.009025438452468,
+   "criterion": "blocked_cv",
+   "secs": 0.008
+  }
+ ],
+ "val_mse_std": 6.056054448894495,
+ "n_tune": 5000,
+ "n_val": 100,
+ "n_final": 5098,
+ "secs_final_fit": 0.0,
+ "val_metrics": {
+  "MASE": 2.0919979496295946,
+  "CRPS": 0.688560484825909,
+  "sMAPE": 1.325091650740206,
+  "MSE": 166.49275617283277,
+  "MAE": 7.083608058991334
+ },
+ "test_metrics": {
+  "MASE": 2.041950872044255,
+  "CRPS": 0.9485002440853931,
+  "sMAPE": 1.411311891394114,
+  "MSE": 176.13371133466077,
+  "MAE": 7.2215405278598
+ },
+ "status": "ok",
+ "secs_total": 2.0
+}

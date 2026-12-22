@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ARIMA",
+ "config": "garch_a",
+ "family": "synthetic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 1,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.6708290604706361,
+  "CRPS": 0.7630362679970826,
+  "sMAPE": 1.8689314588954986,
+  "MSE": 0.8227580692576332,
+  "MAE": 0.7453218982298438
+ },
+ "test_metrics": {
+  "MASE": 0.682695667100502,
+  "CRPS": 0.7893009174407822,
+  "sMAPE": 1.8777294657821093,
+  "MSE": 0.9505564364866302,
+  "MAE": 0.7540515300556203
+ },
+ "status": "ok",
+ "secs_total": 7.1
+}

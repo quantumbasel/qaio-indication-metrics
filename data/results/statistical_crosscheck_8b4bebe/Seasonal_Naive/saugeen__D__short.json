@@ -1,0 +1,32 @@
+{
+ "model": "Seasonal_Naive",
+ "config": "saugeen/D/short",
+ "family": "real_world",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 1,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 15.043362618772965,
+  "CRPS": 0.6074092849798797,
+  "sMAPE": 0.7381348277885992,
+  "MSE": 5505.62731457011,
+  "MAE": 67.63999970753987
+ },
+ "test_metrics": {
+  "MASE": 3.4130492934385144,
+  "CRPS": 0.6388152871715909,
+  "sMAPE": 0.42423750886290756,
+  "MSE": 994.7776463267976,
+  "MAE": 15.372500077883403
+ },
+ "status": "ok",
+ "secs_total": 0.1
+}

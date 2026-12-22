@@ -1,0 +1,33 @@
+{
+ "model": "Seasonal_Naive",
+ "config": "ForcedVanDerPol/ppp15/clean",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 1.189880358706175,
+  "CRPS": 0.5449320332738482,
+  "sMAPE": 0.7194816442639813,
+  "MSE": 2.1330815530421146,
+  "MAE": 1.0012622063358625
+ },
+ "test_metrics": {
+  "MASE": 0.8248603774414391,
+  "CRPS": 0.5093914607413164,
+  "sMAPE": 0.5667958075448,
+  "MSE": 1.587389800485973,
+  "MAE": 0.7698855817317962
+ },
+ "status": "ok",
+ "secs_total": 0.0
+}

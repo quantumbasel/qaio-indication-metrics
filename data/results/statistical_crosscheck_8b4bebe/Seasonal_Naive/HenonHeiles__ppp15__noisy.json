@@ -1,0 +1,32 @@
+{
+ "model": "Seasonal_Naive",
+ "config": "HenonHeiles/ppp15/noisy",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 1.5621332757632485,
+  "CRPS": 1.020569662869022,
+  "sMAPE": 1.239562205525542,
+  "MSE": 0.11651136091002254,
+  "MAE": 0.28574059130623936
+ },
+ "test_metrics": {
+  "MASE": 0.9770624778088147,
+  "CRPS": 0.46872712312101533,
+  "sMAPE": 1.0073167938857308,
+  "MSE": 0.04220750513088945,
+  "MAE": 0.17968057443698246
+ },
+ "status": "ok",
+ "secs_total": 0.0
+}

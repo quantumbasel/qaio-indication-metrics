@@ -1,0 +1,89 @@
+{
+ "model": "twin_M4_echo_state_network",
+ "config": "PiecewiseCircuit/ppp15/clean",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "83367d920157e3ab3e2268bd4ba954fba9645dbd",
+  "dirty": [
+   "configs/hardware_dnl.yaml",
+   "configs/hardware_primary.yaml",
+   "configs/qpu/probe_qpu.yaml",
+   "configs/qpu/probe_sim_ideal.yaml",
+   "configs/qpu/smoke_sim_ideal.yaml",
+   "configs/qpu/smoke_sim_noisy.yaml",
+   "configs/qpu/study1_qpu.yaml",
+   "configs/qpu/study1_sim_ideal.yaml",
+   "configs/qpu/study1_sim_noisy.yaml",
+   "configs/qpu/study2_qpu.yaml",
+   "configs/qpu/study2_sim_ideal.yaml",
+   "configs/qpu/study2_sim_noisy.yaml",
+   "configs/qpu/study3_qpu.yaml",
+   "configs/qpu/study3_sim_ideal.yaml",
+   "configs/qpu/study3_sim_noisy.yaml",
+   "src/qaio/analysis.py",
+   "src/qaio/execution.py",
+   "src/qaio/qpu.py",
+   "src/qaio/step3.py"
+  ],
+  "frozen": false,
+  "tag_commit": null,
+  "frozen_paths_changed_since_tag": null,
+  "python": "3.11.17",
+  "dry_run": true,
+  "dry_trials": 2
+ },
+ "hp": {
+  "inp": "X",
+  "rho": 1.2,
+  "in_scale": 0.25,
+  "lam": 1.0,
+  "seed": 0
+ },
+ "trials": [
+  {
+   "hp": {
+    "inp": "X",
+    "rho": 0.9,
+    "in_scale": 0.5,
+    "lam": 0.001,
+    "seed": 2
+   },
+   "score": 2.0469444674398143,
+   "criterion": "blocked_cv",
+   "secs": 0.001
+  },
+  {
+   "hp": {
+    "inp": "X",
+    "rho": 1.2,
+    "in_scale": 0.25,
+    "lam": 1.0,
+    "seed": 0
+   },
+   "score": 1.1394929844360342,
+   "criterion": "blocked_cv",
+   "secs": 0.001
+  }
+ ],
+ "val_mse_std": 0.8957632333893513,
+ "n_tune": 76,
+ "n_val": 1,
+ "n_final": 106,
+ "secs_final_fit": 0.0,
+ "val_metrics": {
+  "MASE": 1.3197770145970449,
+  "CRPS": 0.9973123293986438,
+  "sMAPE": 1.7415273957601234,
+  "MSE": 3.5226019589243123,
+  "MAE": 1.6281802997611623
+ },
+ "test_metrics": {
+  "MASE": 1.1212183664522557,
+  "CRPS": 1.0124653934630823,
+  "sMAPE": 1.6551227931411299,
+  "MSE": 3.2058852889513108,
+  "MAE": 1.5131709544381742
+ },
+ "status": "ok",
+ "secs_total": 0.0
+}

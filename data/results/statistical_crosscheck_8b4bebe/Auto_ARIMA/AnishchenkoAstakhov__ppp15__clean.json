@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ARIMA",
+ "config": "AnishchenkoAstakhov/ppp15/clean",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.8209466233346705,
+  "CRPS": 0.9182947227103561,
+  "sMAPE": 1.6035305739141745,
+  "MSE": 1.8310344951855246,
+  "MAE": 1.1428964096120884
+ },
+ "test_metrics": {
+  "MASE": 0.8460586966715092,
+  "CRPS": 0.7241083075852649,
+  "sMAPE": 1.5261961914135498,
+  "MSE": 1.8995914878881244,
+  "MAE": 1.0489608877552092
+ },
+ "status": "ok",
+ "secs_total": 6.7
+}

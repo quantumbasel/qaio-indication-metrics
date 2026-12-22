@@ -1,0 +1,33 @@
+{
+ "model": "Auto_ETS",
+ "config": "BlinkingRotlet/ppp15/noisy",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 1.2862446280341204,
+  "CRPS": 1.7079281087466498,
+  "sMAPE": 1.6643755552638875,
+  "MSE": 0.7665812231033006,
+  "MAE": 0.8031143419409875
+ },
+ "test_metrics": {
+  "MASE": 0.5787318405871175,
+  "CRPS": 0.5813712306332631,
+  "sMAPE": 0.8081147566351918,
+  "MSE": 0.10970849483673062,
+  "MAE": 0.28866279658722477
+ },
+ "status": "ok",
+ "secs_total": 0.1
+}

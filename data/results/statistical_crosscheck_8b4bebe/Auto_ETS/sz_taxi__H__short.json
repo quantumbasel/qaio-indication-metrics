@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ETS",
+ "config": "sz_taxi/H/short",
+ "family": "real_world",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 24,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.8023419276280548,
+  "CRPS": 1.714182258550255,
+  "sMAPE": 0.3797604386946485,
+  "MSE": 31.083936027936215,
+  "MAE": 2.9428129051582093
+ },
+ "test_metrics": {
+  "MASE": 0.8512898090744047,
+  "CRPS": 1.615815265705895,
+  "sMAPE": 0.3924244521256983,
+  "MSE": 27.9968227736881,
+  "MAE": 2.9526651455141524
+ },
+ "status": "ok",
+ "secs_total": 193.6
+}

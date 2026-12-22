@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ARIMA",
+ "config": "HenonHeiles/ppp15/noisy",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.8159011748806052,
+  "CRPS": 0.5700923702590084,
+  "sMAPE": 0.8498601838045459,
+  "MSE": 0.04118583996679965,
+  "MAE": 0.1492421215110028
+ },
+ "test_metrics": {
+  "MASE": 0.828259698274777,
+  "CRPS": 0.41268178054707216,
+  "sMAPE": 0.7130631984398936,
+  "MSE": 0.03388117880126489,
+  "MAE": 0.1523159283557445
+ },
+ "status": "ok",
+ "secs_total": 9.7
+}

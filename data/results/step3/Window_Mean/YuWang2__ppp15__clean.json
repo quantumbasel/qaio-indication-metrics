@@ -1,0 +1,30 @@
+{
+ "model": "Window_Mean",
+ "config": "YuWang2/ppp15/clean",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {},
+ "val_metrics": {
+  "MASE": 0.4971189630961803,
+  "CRPS": 0.9911809228296691,
+  "sMAPE": 1.8728381633841276,
+  "MSE": 1.340227679936214,
+  "MAE": 0.9233332279862625
+ },
+ "test_metrics": {
+  "MASE": 0.7640222041293003,
+  "CRPS": 1.1824924739294618,
+  "sMAPE": 1.6561789391946926,
+  "MSE": 2.3267037190938287,
+  "MAE": 1.3396923165933952
+ },
+ "status": "ok",
+ "secs_total": 0.0
+}

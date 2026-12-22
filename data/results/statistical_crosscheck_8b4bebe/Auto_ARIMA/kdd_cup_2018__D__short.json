@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ARIMA",
+ "config": "kdd_cup_2018/D/short",
+ "family": "real_world",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 1,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 1.1040732791027674,
+  "CRPS": 0.455943064517486,
+  "sMAPE": 0.5511976284762351,
+  "MSE": 789.6224863403272,
+  "MAE": 17.972827328315972
+ },
+ "test_metrics": {
+  "MASE": 1.179808959536372,
+  "CRPS": 0.39414159029946333,
+  "sMAPE": 0.45393034218992734,
+  "MSE": 3139.129036330289,
+  "MAE": 21.12457365786054
+ },
+ "status": "ok",
+ "secs_total": 90.5
+}

@@ -1,0 +1,32 @@
+{
+ "model": "Seasonal_Naive",
+ "config": "StickSlipOscillator/ppp15/clean",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 1.1104393832423822,
+  "CRPS": 0.24272562634209127,
+  "sMAPE": 0.38250915902119204,
+  "MSE": 0.145716660913941,
+  "MAE": 0.34393672744433085
+ },
+ "test_metrics": {
+  "MASE": 0.7547300830376932,
+  "CRPS": 0.20504387895869866,
+  "sMAPE": 0.28744775094564584,
+  "MSE": 0.09809112694407117,
+  "MAE": 0.2705717106660207
+ },
+ "status": "ok",
+ "secs_total": 0.0
+}

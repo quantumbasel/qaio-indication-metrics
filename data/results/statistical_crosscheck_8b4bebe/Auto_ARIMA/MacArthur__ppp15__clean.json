@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ARIMA",
+ "config": "MacArthur/ppp15/clean",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.8112245046431162,
+  "CRPS": 0.1143263707615972,
+  "sMAPE": 0.14852483837229316,
+  "MSE": 4.957354902246063,
+  "MAE": 1.8225073354303798
+ },
+ "test_metrics": {
+  "MASE": 1.1098351468854832,
+  "CRPS": 0.18668026778991648,
+  "sMAPE": 0.22839882827813024,
+  "MSE": 9.815254020289455,
+  "MAE": 2.53858131083201
+ },
+ "status": "ok",
+ "secs_total": 7.4
+}

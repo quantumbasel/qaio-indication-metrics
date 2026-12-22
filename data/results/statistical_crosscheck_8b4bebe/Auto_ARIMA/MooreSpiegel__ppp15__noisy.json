@@ -1,0 +1,32 @@
+{
+ "model": "Auto_ARIMA",
+ "config": "MooreSpiegel/ppp15/noisy",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.7984436716643367,
+  "CRPS": 0.4528188347379268,
+  "sMAPE": 0.8215951505974032,
+  "MSE": 5.478672737286279,
+  "MAE": 1.7530988782857693
+ },
+ "test_metrics": {
+  "MASE": 0.7294367731893033,
+  "CRPS": 0.4148458122766785,
+  "sMAPE": 0.7511441076622746,
+  "MSE": 4.15986570613612,
+  "MAE": 1.62926574740311
+ },
+ "status": "ok",
+ "secs_total": 8.4
+}

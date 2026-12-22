@@ -1,0 +1,30 @@
+{
+ "model": "Window_Mean",
+ "config": "jena_weather/D/short",
+ "family": "real_world",
+ "provenance": {
+  "commit": "c6278abe78bc38162cbf8a3b17527dec14948f6e",
+  "dirty": [],
+  "frozen": true,
+  "tag_commit": "2ae770c6e23b06fcb02ae98f316f2f98289be1de",
+  "frozen_paths_changed_since_tag": false,
+  "python": "3.11.11"
+ },
+ "hp": {},
+ "val_metrics": {
+  "MASE": 2.200607473235659,
+  "CRPS": 0.2080057548832291,
+  "sMAPE": 0.5032526983525404,
+  "MSE": 6431.969667383052,
+  "MAE": 36.25645806565263
+ },
+ "test_metrics": {
+  "MASE": 1.793591064464946,
+  "CRPS": 0.11560029462905014,
+  "sMAPE": 0.5559582858887727,
+  "MSE": 1481.2974513752213,
+  "MAE": 19.197494647664694
+ },
+ "status": "ok",
+ "secs_total": 0.0
+}

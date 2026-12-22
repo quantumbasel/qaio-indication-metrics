@@ -1,0 +1,32 @@
+{
+ "model": "Seasonal_Naive",
+ "config": "SprottS/ppp15/clean",
+ "family": "chaotic",
+ "provenance": {
+  "commit": "8b4bebe3ad35aac3c8d1da1adee678cae5b0789d",
+  "dirty": [],
+  "frozen": false,
+  "tag_commit": null,
+  "python": "3.11.11"
+ },
+ "hp": {
+  "season_length": 15,
+  "context": 1000
+ },
+ "val_metrics": {
+  "MASE": 0.8968191947281718,
+  "CRPS": 0.3985576876612053,
+  "sMAPE": 0.7314801485387513,
+  "MSE": 1.0947536476442459,
+  "MAE": 0.7983869791030884
+ },
+ "test_metrics": {
+  "MASE": 1.1028091832629383,
+  "CRPS": 0.6829132052107232,
+  "sMAPE": 1.3355861822478898,
+  "MSE": 2.4270770686355543,
+  "MAE": 1.2454429652619485
+ },
+ "status": "ok",
+ "secs_total": 0.0
+}
