@@ -48,6 +48,11 @@ assembly, 28 Oct 2026; `qaio-submitted` (`4a93467`), the submitted paper, 1 Dec 
 2. **Indication metrics:** compute indicators on training data only; choose configurations for Step 3; freeze the plan.
 3. **Quantum evaluation:** only after 1–2 and the analysis plan were frozen in a tagged commit (the Step-3 runner refuses real-data runs before the `prereg-frozen` tag exists).
 
+The freeze tag lives in the private repository and is not part of this snapshot. To rerun Step 3 from a clone of this
+repository, first check the freeze (`shasum -a 256 -c PREREG_FREEZE.sha256`, see above), then create the tag locally
+with `git tag prereg-frozen`; the runner then also refuses any later change to the frozen paths unless it is recorded
+as a deviation.
+
 ## Hardware runs
 Stages 1–2 ran on an IonQ Forte Enterprise (25–28 Nov 2026; 240 circuits, 127.4 min device time); stage 3 was not run (deviation D3).
 Plans, job logs, results and receipts are in `runs/`; the run log is [`runs/hardware_log.md`](runs/hardware_log.md).
