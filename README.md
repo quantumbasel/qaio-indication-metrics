@@ -62,7 +62,7 @@ your own IonQ project: put its ID in the configs and the API keys in the environ
 
 ## Licence
 - **Code** (`src/`, `scripts/`, `tests/`, `paper/build.sh`, `paper/figsrc/`): MIT licence, see [`LICENSE`](LICENSE).
-- **Data products, results, run records, configs and documentation** (`data/`, `runs/`, `configs/`, `docs/`, `PREREG_FREEZE.sha256`): CC BY 4.0, see [`LICENSE-DATA`](LICENSE-DATA).
+- **Data products, results, run records, configs and documentation** (`data/`, `runs/`, `configs/`, `docs/`, `PREREG_FREEZE.sha256`): CC BY 4.0, © 2026 QuantumBasel, see [`LICENSE-DATA`](LICENSE-DATA).
 - **Third-party material keeps its own licence:** results and metadata taken from GIFT-Eval (`data/baselines/gift_eval_*.csv`; [GIFT-Eval](https://github.com/SalesforceAIResearch/gift-eval)) and from dysts ([dysts](https://github.com/williamgilpin/dysts), [dysts_data](https://github.com/williamgilpin/dysts_data)), and the SCITEPRESS template files in `paper/` (`SCITEPRESS.sty`, `apalike.*`, `article.cls`, `orcid.eps`).
 - **The paper** (`paper/main.tex`, `paper/supplementary.tex`, `paper/references.bib`, figures) is included for reproducibility; its copyright is governed by the publisher's agreement (SCITEPRESS).
 
